@@ -1,0 +1,100 @@
+{% extends "layout.html" %}
+{% block content %}
+
+ <div class="barra_superior">
+       <h1 class="titulo_encabezado">Seleccione un área de trabajo</h1>
+          <div class="nav_logo">
+              <img src="/estaticos/img/iconos/cemaed_icono.ico" class="icono_menu">
+              <h3 class="h3_Cemaed">CeMAED</h3>
+          </div>
+          <nav class="menu">
+            <ul class="menu_principal">
+
+
+               <li class="menu-item">
+                <spam class="titulo_menu"> 🖥️ Homicidios</spam>
+                <ul class="submenu">
+
+                
+                <li><a href="{{ url_for('form_homicidio') }}" class="btn_selector">📝 Carga Homicidio</a></li>
+                <li><a href="{{ url_for('tabla_homicidio') }}" class="btn_selector">🔎 Ver Registros de Homicidios</a></li>
+                <li><a href="{{ url_for('estadisticas_homicidio') }}" class="btn_selector">👁️ Ver Estadísticas de Homicidios</a></li>
+                <li><a href="{{ url_for('graficos_homicidio') }}" class="btn_selector">📊 Gráficas de Homicidios</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <spam class="titulo_menu"> ⚙️ Consultas SQL</spam>
+                <ul class="submenu">
+                  <li><a href="{{ url_for('consultas') }}" class="btn_selector">📄 Realizar Consulta</a></li>
+                  <li><a href="{{ url_for('importar') }}" class="btn_selector">🗂️ Cargar un Archivo a la base</a></li>
+                  
+                  
+                </ul>
+              </li>
+                  <li><a href="{{ url_for('logout') }}" class="btn_selector salir">🔒 Cerrar sesión</a></li>
+
+            </ul>
+          </nav>
+        
+        
+        <div>
+   
+        </div>
+         
+  </div>
+  
+          
+        <div class="consultas_form">
+          <h2>Consultas SQL</h2>
+          <form method="post" action="{{ url_for('consultas') }}" class="form_sql">
+
+            <label for="base_datos" class="label_sql">Seleccione la base de datos:</label>
+            <select name="base_datos" id="base_datos" class="select_sql">
+              
+             <option value="homicidios_historicos.db" {% if base_datos == 'homicidios_historicos.db' %}selected{% endif %}>Homicidios Historicos</option>
+
+            </select>
+
+            <label for="consulta_sql" class="label_sql">Escriba su consulta SQL:</label>
+            <textarea name="consulta_sql" id="consulta_sql" rows="5" class="textarea_sql">{{ consulta_sql or '' }}</textarea>
+
+            <button type="submit" class="btn_consultas">▶ Ejecutar</button>
+          </form>
+        </div>  
+        
+
+{% if resultados %}
+  <div class="tabla_sql">
+    <table>
+      <thead>
+        <tr>
+          {% for col in columnas %}
+            <th>{{ col }}</th>
+          {% endfor %}
+        </tr>
+      </thead>
+      <tbody>
+        {% for fila in resultados %}
+          <tr>
+            {% for celda in fila %}
+              <td>{{ celda }}</td>
+            {% endfor %}
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Botón para exportar resultados -->
+  <form method="post" action="{{ url_for('exportar_csv') }}">
+    <input type="hidden" name="base_datos" value="{{ base_datos }}">
+    <input type="hidden" name="consulta_sql" value="{{ consulta_sql }}">
+    <button type="submit" class="btn_exportar">⬇ Exportar CSV</button>
+  </form>
+{% elif mensaje %}
+  <p class="mensaje_sql">{{ mensaje }}</p>
+{% endif %}
+
+
+
+{% endblock %}

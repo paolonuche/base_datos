@@ -1,0 +1,61 @@
+{% extends "layout.html" %}
+
+{% block title %}CeMAED{% endblock %}
+
+{% block content %}
+
+  <div class="barra_superior">
+       <h1 class="titulo_encabezado">Seleccione un área de trabajo</h1>
+          <div class="nav_logo">
+              <img src="/estaticos/img/iconos/cemaed_icono.ico" class="icono_menu">
+              <h3 class="h3_Cemaed">CeMAED</h3>
+          </div>
+          <nav class="menu">
+            <ul class="menu_principal">
+
+              <li class="menu-item">
+                <spam class="titulo_menu"> 🖥️ Homicidios</spam>
+                <ul class="submenu">
+
+                
+                <li><a href="{{ url_for('form_homicidio') }}" class="btn_selector">📝 Carga Homicidio</a></li>
+                <li><a href="{{ url_for('tabla_homicidio') }}" class="btn_selector">🔎 Ver Registros de Homicidios</a></li>
+                <li><a href="{{ url_for('estadisticas_homicidio') }}" class="btn_selector">👁️ Ver Estadísticas de Homicidios</a></li>
+                <li><a href="{{ url_for('graficos_homicidio') }}" class="btn_selector">📊 Gráficas de Homicidios</a></li>
+                </ul>
+              </li>
+
+              <li class="menu-item">
+                <spam class="titulo_menu"> ⚙️ Consultas SQL</spam>
+                <ul class="submenu">
+                  <li><a href="{{ url_for('consultas') }}" class="btn_selector">📄 Realizar Consulta</a></li>
+                  <li><a href="{{ url_for('importar') }}" class="btn_selector">🗂️ Cargar un Archivo a la base</a></li>
+                  
+                  
+                </ul>
+              </li>
+                  <li><a href="{{ url_for('logout') }}" class="btn_selector salir">🔒 Cerrar sesión</a></li>
+
+            </ul>
+          </nav>
+        
+        
+        <div>
+   
+        </div>
+         
+  </div>
+                <div class="explica">
+                   <p>
+                      La Dirección General de Análisis Estratégico del Delito y la Violencia (CeMAED) forma parte de la estructura de la Secretaría de Seguridad desde su formación en noviembre de 2013. Las funciones del área son la compilación y creación de registros delictuales, el análisis de datos y la elaboración de propuestas de acciones, medidas y planes de seguridad para todo el territorio del Partido de General Pueyrredon.
+                    </p>
+
+                    <p>
+                      El CeMAED mide permanentemente las distintas variables que tiene como fuente, realizando diversos análisis que plasma en múltiples publicaciones internas o de acceso público. Sus trabajos son referencia en la Argentina e incluso ha sido reconocido en otros países y forma parte de publicaciones internacionales especializadas. El órgano municipal también forma parte de la Red de Observatorios Locales de Violencias y Delitos y es expositor habitual en el núcleo temático de seguridad ciudadana de la red de Mercociudades.
+                    </p>
+                    
+                </div>
+  
+
+
+{% endblock %}

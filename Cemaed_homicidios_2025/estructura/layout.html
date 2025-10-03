@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}CeMAED{% endblock %}</title>
+
+    <!-- Ícono del sitio -->
+    <link rel="icon" href="{{ url_for('static', filename='img/iconos/cemaed_icono.ico') }}" type="image/x-icon">
+
+    <!-- CSS globales -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/acceso.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/formulario.css') }}">
+    
+
+    {% block extra_head %}{% endblock %}
+</head>
+<body>
+
+    {% block content %}{% endblock %}
+
+    <!-- JS global -->
+   <script src="{{ url_for('static', filename='js/funciones.js') }}"></script>
+   <script src="{{ url_for('static', filename='js/PRUEBA.js') }}"></script>
+</body>
+</html>

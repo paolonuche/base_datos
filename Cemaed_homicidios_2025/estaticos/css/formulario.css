@@ -1,0 +1,102 @@
+.form_titulo{
+  width: 50%;
+  text-align: center;
+    margin: 0 auto;
+    font-size: 20px;
+    margin-bottom: 30px;
+    margin-top: 90px;
+    font-weight: 900;
+    color: #ffff;
+    text-shadow:
+    1px 1px 2px rgba(0, 0, 0, 0.4),     /* Sombra suave para efecto hundido */
+   -1px -1px 0 rgba(255, 255, 255, 0.6); /* Luz desde arriba para simular volumen */
+    
+}
+
+::placeholder{
+  text-transform: capitalize;
+  font-size: 12PX;
+    color: #24436F;
+    text-shadow:
+    1px 1px 2px rgba(0, 0, 0, 0.4),     /* Sombra suave para efecto hundido */
+   -1px -1px 0 rgba(255, 255, 255, 0.6); /* Luz desde arriba para simular volumen */
+}
+
+.formulario {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px; /* Menor separación entre columnas */
+  padding: 12px;
+  background-color: rgba(228, 227, 227, 0.3);
+  backdrop-filter: blur(8px);
+  border-radius: 8px;
+  width: 80%; /* Achica el formulario */
+  margin: 0 auto; /* Centra el formulario */
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  
+}
+
+.caja_input {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.input,
+.textarea {
+  width: 90%; /* Se mantiene pequeño dentro de su celda */
+  padding: 10px;
+  font-size: 14px;
+  border: 2px solid #ccc;
+  border-radius: 4px;
+  background: #f9f9f9;
+  transition:0.5s all;
+  resize: none;
+  cursor: pointer;
+  color: #66246f;
+  font-weight: 900;
+  
+}
+
+.input:focus,
+.textarea:focus {
+  border:2px solid #24436F;
+  background: #e9e7e7;
+  outline: none;
+  color: #24436F;
+  font-weight: bold;
+
+}
+
+.textarea {
+  resize: vertical;
+  min-height: 40px;
+  resize: none;
+}
+
+.caja_boton {
+  grid-column: span 2;
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.cargar_formulario {
+  padding: 12px;
+  width: 50%;
+  background-color: #24436F;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 15px;
+  cursor: pointer;
+  transition:  0.5s ease;
+  box-shadow: 2px 3px 2px #00b3aa;
+  
+}
+
+.cargar_formulario:hover {
+  font-weight: 900;
+  color: #00b3aa;
+  box-shadow: 0px 0px 0px #00b3aa;
+}

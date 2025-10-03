@@ -1,0 +1,181 @@
+{% extends "layout.html" %}
+{% block content %}
+
+ <div class="barra_superior">
+       <h1 class="titulo_encabezado">Seleccione un área de trabajo</h1>
+          <div class="nav_logo">
+              <img src="/estaticos/img/iconos/cemaed_icono.ico" class="icono_menu">
+              <h3 class="h3_Cemaed">CeMAED</h3>
+          </div>
+          <nav class="menu">
+            <ul class="menu_principal">
+
+              <li class="menu-item">
+                <spam class="titulo_menu"> 🖥️ Homicidios</spam>
+                <ul class="submenu">
+
+                
+                <li><a href="{{ url_for('form_homicidio') }}" class="btn_selector">📝 Carga Homicidio</a></li>
+                <li><a href="{{ url_for('tabla_homicidio') }}" class="btn_selector">🔎 Ver Registros de Homicidios</a></li>
+                <li><a href="{{ url_for('estadisticas_homicidio') }}" class="btn_selector">👁️ Ver Estadísticas de Homicidios</a></li>
+                <li><a href="{{ url_for('graficos_homicidio') }}" class="btn_selector">📊 Gráficas de Homicidios</a></li>
+                </ul>
+              </li>
+
+              <li class="menu-item">
+                <spam class="titulo_menu"> ⚙️ Consultas SQL</spam>
+                <ul class="submenu">
+                  <li><a href="{{ url_for('consultas') }}" class="btn_selector">📄 Realizar Consulta</a></li>
+                  <li><a href="{{ url_for('importar') }}" class="btn_selector">🗂️ Cargar un Archivo a la base</a></li>
+                 
+                  
+                </ul>
+              </li>
+                  <li><a href="{{ url_for('logout') }}" class="btn_selector">🔒 Cerrar sesión</a></li>
+
+            </ul>
+          </nav>
+        
+        
+        <div>
+   
+        </div>
+         
+  </div>
+  
+
+
+    <div class="contenedor_tabla_derecha">
+        
+        <h5 class="titulo_filtro">Buscar en la tabla</h5>
+        <div class="div_BUscartabla">
+            <form method="post"  action="{{ url_for('filtrar_homicidios') }}">
+
+            <div class="campos_filtros">
+                <input type="text" placeholder="Nº Caso" class="campo_busqueda" name="buscar_num_homicidio">
+                <label for="" class="etiqueta_campo_filtro">N° Caso</label>
+            </div>
+            <div class="campos_filtros">
+                <input type="text" placeholder="Mes" class="campo_busqueda" name="buscar_mes_homicidio">
+                <label for="" class="etiqueta_campo_filtro">Mes</label>
+            </div>
+            <div class="campos_filtros">
+                <input type="text" placeholder="Año" class="campo_busqueda" name="buscar_anio_homicidio">
+                <label for="" class="etiqueta_campo_filtro">Año</label>
+            </div>
+            <div class="campos_filtros">
+                <input type="text" placeholder="Nombre y/o Apellido" class="campo_busqueda" name="buscar_nombre_homicidio">
+                <label for="" class="etiqueta_campo_filtro">Nombre y/o Apellido</label>
+            </div>
+            <div class="campos_filtros">
+                <textarea placeholder="buscar fragmento de texto" class="textarea_busqueda" name="buscar_texto_herido"></textarea>
+                <label for="" class="etiqueta_campo_filtro">campos de fragmentos</label>
+            </div>
+            <div class="caja_boton_filtros">
+                <button class="boton_buscarTabla" name="filtrar_homicidio">Filtrar</button>
+            </div>
+            <p class="aclaracion">👉Buscar por uno o más campos</p>
+        </div>
+            </form>
+        <table class="tabla_registros">
+            <h2 class="tituloh2">Registros de Homicidios Historicos</h2>
+        <thead>
+            <tr>
+                <th>Acciones</th>
+                <th>id_homicidio</th>
+                <th>Nº Caso</th>
+                <th>Fecha</th>
+                <th>Año</th>
+                <th>Mes</th>
+                <th>Hora Exacta</th>
+                <th>Lugar Hecho</th>
+                <th>Móvil</th>
+                <th>Subtipo Móvil</th>
+                <th>Callegeo</th>
+                <th>Medio Empleado</th>
+                <th>Nombre</th>
+                <th>Apellido</th>
+                <th>Edad</th>
+                <th>Rango Etáreo</th>
+                <th>Sexo</th>
+                <th>Participante</th>
+                <th>Fecha x Día</th>
+                <th>Día Semana</th>
+                <th>Fuente Policial</th>
+                <th>F. Medio</th>
+                <th>F. Judicial</th>
+                <th>F. M2</th>
+                <th>Cate 911</th>
+                <th>Análisis</th>
+                <th>PA Averiguar</th>
+                <th>Estación</th>
+                <th>Nombre + Apellido</th>
+                <th>Hora Exacta 2</th>
+                <th>Rango Estimado</th>
+                <th>Diurno/Nocturno</th>
+                <th>Fuente Hora</th>
+                <th>Dirección Víctima</th>
+                <th>Dirección Agresor</th>
+                <th>Observaciones</th>
+                <th>Vivienda</th>
+                <th>Fallecido Delincuente</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for registro in registros %}
+            <tr>
+                <td class="botonera_tabla" id="botonera_tabla">
+                    <a href="{{ url_for('edit_homicidio', id=registro['id_homicidio']) }}" class="modificar">✍️ Modificar</a>
+                    <a href="{{ url_for('eliminar_homicidio_route', id=registro.id_homicidio) }}" 
+                        onclick="return confirm('¿Seguro que deseas eliminar este registro?')" class="eliminar">🗑️ Eliminar</a>
+                </td>
+                <td>{{ registro.id_homicidio }}</td>
+                <td>{{ registro.numero_hecho }}</td>
+                <td>{{ registro.fecha }}</td>
+                <td>{{ registro.anio }}</td>
+                <td>{{ registro.mes }}</td>
+                <td>{{ registro.hora_exacta }}</td>
+                <td>{{ registro.lugar_hecho }}</td>
+                <td>{{ registro.movil_nombre }}</td>
+                <td>{{ registro.subtipo_movil }}</td>
+                <td>{{ registro.callegeo }}</td>
+                <td>{{ registro.medio_empleado }}</td>
+                <td>{{ registro.nombre }}</td>
+                <td>{{ registro.apellido }}</td>
+                <td>{{ registro.edad }}</td>
+                <td>{{ registro.rango_etareo }}</td>
+                <td>{{ registro.sexo }}</td>
+                <td>{{ registro.participante }}</td>
+                <td>{{ registro.fecha_x_dia }}</td>
+                <td>{{ registro.dia_semana }}</td>
+                <td>{{ registro.fuente_policial }}</td>
+                <td>{{ registro.f_medio }}</td>
+                <td>{{ registro.f_judicial }}</td>
+                <td>{{ registro.f_m2 }}</td>
+                <td>{{ registro.cate_911 }}</td>
+                <td>{{ registro.analisis }}</td>
+                <td>{{ registro.pa_averiguar }}</td>
+                <td>{{ registro.estacion }}</td>
+                <td>{{ registro.nombre_apellido }}</td>
+                <td>{{ registro.hora_exacta2 }}</td>
+                <td>{{ registro.rango_est }}</td>
+                <td>{{ registro.diurno_noct }}</td>
+                <td>{{ registro.fuente_hora }}</td>
+                <td>{{ registro.direccion_victima }}</td>
+                <td>{{ registro.direccion_agresor }}</td>
+                <td>{{ registro.observaciones }}</td>
+                <td>{{ registro.vivienda }}</td>
+                <td>{{ registro.fallecido_delincuente }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+            <dialog id="popupCelda">
+                <p id="contenidoCelda"></p>
+                <button id="cerrar_modal">✓ Ok</button>
+            </dialog>
+
+    </table>
+    </div>
+    
+
+{% endblock %}

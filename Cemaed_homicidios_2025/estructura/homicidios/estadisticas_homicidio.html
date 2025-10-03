@@ -1,0 +1,134 @@
+{% extends "layout.html" %}
+{% block content %}
+
+  <div class="barra_superior">
+       <h1 class="titulo_encabezado">Seleccione un área de trabajo</h1>
+          <div class="nav_logo">
+              <img src="/estaticos/img/iconos/cemaed_icono.ico" class="icono_menu">
+              <h3 class="h3_Cemaed">CeMAED</h3>
+          </div>
+          <nav class="menu">
+            <ul class="menu_principal">
+
+              <li class="menu-item">
+                <spam class="titulo_menu"> 🖥️ Homicidios</spam>
+                <ul class="submenu">
+
+                
+                <li><a href="{{ url_for('form_homicidio') }}" class="btn_selector">📝 Carga Homicidio</a></li>
+                <li><a href="{{ url_for('tabla_homicidio') }}" class="btn_selector">🔎 Ver Registros de Homicidios</a></li>
+                <li><a href="{{ url_for('estadisticas_homicidio') }}" class="btn_selector">👁️ Ver Estadísticas de Homicidios</a></li>
+                <li><a href="{{ url_for('graficos_homicidio') }}" class="btn_selector">📊 Gráficas de Homicidios</a></li>
+                </ul>
+              </li>
+
+              <li class="menu-item">
+                <spam class="titulo_menu"> ⚙️ Consultas SQL</spam>
+                <ul class="submenu">
+                  <li><a href="{{ url_for('consultas') }}" class="btn_selector">📄 Realizar Consulta</a></li>
+                  <li><a href="{{ url_for('importar') }}" class="btn_selector">🗂️ Cargar un Archivo a la base</a></li>
+                  
+                  
+                </ul>
+              </li>
+                  <li><a href="{{ url_for('logout') }}" class="btn_selector">🔒 Cerrar sesión</a></li>
+
+            </ul>
+          </nav>
+        
+        
+        <div>
+   
+        </div>
+         
+  </div>
+    
+      <h2 class="tituloh2">Estadísticas de Homicidios</h2>
+        <!----------------------------------->
+   <p class="explicacion">* 📊 Cifras de homicidios comparativas entre el año en curso y el anterior.🔄🗓️ Actualización automática según el año calendario.</p>
+  <!-------------------------------------------------->
+ <div class="cuadro_estadistico">
+    <!-- Año anterior -->
+    <div class="seccion_acumulado_anterior">
+        <h6 class="titulo_cuadro_estadistico">
+            Año anterior = {{ anio_anterior }} <!-- número del año anterior -->
+        </h6>
+        <span class="numero_acumulado_anio_anterior">
+            {{ acumulado_anio_anterior }} 
+            <!-- suma acumulada de homicidios del año anterior al actual 
+                 (ej: si estamos en agosto 2025, acá se muestran los homicidios de enero a agosto 2024) -->
+        </span> 
+        <span class="total_acumulado_anio_anterior">
+            {{ total_anio_anterior }}  
+            <!-- total de homicidios del año anterior completo -->
+        </span> 
+    </div>
+
+    <!-- Año actual -->
+    <div class="seccion_actual_anio">
+        <h6 class="titulo_cuadro_estadistico">
+            Año actual = {{ anio_actual }} <!-- número del año actual -->
+        </h6>
+        <span class="numero_acumulado_anio_actual">
+            {{ total_anio_actual }} 
+            <!-- total de homicidios del año en curso -->
+        </span> 
+    </div>
+
+    <!-- Mes anterior -->
+    <div class="mes_anterior">
+        <h6 class="titulo_cuadro_estadistico">
+            Mes anterior = {{ anio_mes_anterior }} {{ nombre_mes_anterior }}  
+            <!-- año y nombre del mes anterior (ej: si estamos en agosto 2025, acá va "julio 2025") -->
+        </h6>
+        <span class="numero_mes_anterior">
+            {{ total_mes_anterior }}  
+            <!-- total de homicidios del mes anterior -->
+        </span> 
+    </div>
+
+    <!-- Mes actual -->
+    <div class="mes_actual">
+        <h6 class="titulo_cuadro_estadistico">
+            Mes actual = {{ nombre_mes_actual }} <!-- nombre del mes actual -->
+        </h6>
+        <span class="numero_mes_actual">
+            {{ total_mes_actual }} 
+            <!-- total de homicidios del mes actual -->
+        </span> 
+    </div>
+    </div>
+        
+      <!---------------------------------------
+    <!-- filtros de la tala -->
+  
+   <div class="contenedor_estadisticas">
+    <h2>Estadísticas de Homicidios</h2>
+
+    <div class="div_BUscartabla">
+        <form method="GET">
+            <label for="anio" class="etiqueta_campo_filtro">Filtrar por Año:</label>
+            <input type="text" class="campo_busqueda" id="anio" name="anio" value="{{ anio|default('') }}" placeholder="Ej: 2025">
+            <button type="submit" class="boton_buscarTabla">Filtrar</button>
+        </form>
+    </div>
+
+    <div class="contenedor_cards">
+    {% if datos %}
+        {% for fila in datos %}
+        <div class="card_mes">
+            <h3>{{ fila.mes }} - {{ fila.anio }}</h3>
+            <p><strong>Total del Mes:</strong> {{ fila.total_mes }}</p>
+            <p><strong>Acumulado:</strong> {{ fila.acumulado }}</p>
+        </div>
+        {% endfor %}
+    {% else %}
+        <p>No hay datos para mostrar</p>
+    {% endif %}
+    </div>
+
+     <!------------------------->
+      
+
+      
+{% endblock %}

@@ -1,0 +1,95 @@
+CREATE TABLE casos (
+    id_homicidio INTEGER PRIMARY KEY AUTOINCREMENT,
+    numero_hecho TEXT,
+    fecha DATE,
+    anio INTEGER,
+    mes INTEGER,
+    hora_exacta TEXT,
+    hora_exacta2 TEXT,
+    diurno_noct TEXT,
+    lugar_hecho TEXT,
+    callegeo TEXT,
+    estacion TEXT,
+    observaciones TEXT
+);
+
+CREATE INDEX idx_casos_anio_mes ON casos(anio, mes);
+
+CREATE INDEX idx_casos_estacion ON casos(estacion);
+CREATE INDEX idx_casos_lugar ON casos(lugar_hecho);
+
+
+CREATE TABLE victimas (
+    id_victima INTEGER PRIMARY KEY AUTOINCREMENT,
+    id_caso INTEGER,
+    nombre TEXT,
+    apellido TEXT,
+    edad INTEGER,
+    rango_etareo TEXT,
+    sexo TEXT,
+    direccion_victima TEXT,
+    fallecido_delincuente TEXT,
+    FOREIGN KEY (id_caso) REFERENCES casos(id_homicidio)
+);
+
+
+
+CREATE TABLE participante (
+    id_agresor INTEGER PRIMARY KEY AUTOINCREMENT,
+    id_caso INTEGER,
+    nombre TEXT,
+    apellido TEXT,
+    direccion_agresor TEXT,
+    participante TEXT,
+    FOREIGN KEY (id_caso) REFERENCES casos(id_homicidio)
+);
+
+CREATE INDEX idx_agresores_tipo ON participante(participante);
+
+-- Filtrar por tipo de participante
+CREATE INDEX idx_participante_tipo_caso ON participante(participante, id_caso);
+
+
+
+CREATE TABLE moviles (
+    id_movil INTEGER PRIMARY KEY AUTOINCREMENT,
+    id_caso INTEGER,
+    movil_nombre TEXT,
+    subtipo_movil TEXT,
+    medio_empleado TEXT,
+    rango_est TEXT,
+    FOREIGN KEY (id_caso) REFERENCES casos(id_homicidio)
+);
+
+CREATE INDEX idx_moviles_caso ON moviles(id_caso);
+CREATE INDEX idx_moviles_tipo ON moviles(movil_nombre);
+
+
+CREATE TABLE fuentes (
+    id_fuente INTEGER PRIMARY KEY AUTOINCREMENT,
+    id_caso INTEGER,
+    fuente_policial TEXT,
+    f_medio TEXT,
+    f_judicial TEXT,
+    f_m2 TEXT,
+    fuente_hora TEXT,
+    cate_911 TEXT,
+    FOREIGN KEY (id_caso) REFERENCES casos(id_homicidio)
+);
+
+CREATE INDEX idx_fuentes_caso ON fuentes(id_caso);
+CREATE INDEX idx_fuentes_policial ON fuentes(fuente_policial);
+CREATE INDEX idx_fuentes_judicial ON fuentes(f_judicial);
+
+
+CREATE TABLE analisis (
+    id_analisis INTEGER PRIMARY KEY AUTOINCREMENT,
+    id_caso INTEGER,
+    analisis TEXT,
+    pa_averiguar INTEGER,
+    FOREIGN KEY (id_caso) REFERENCES casos(id_homicidio)
+);
+
+CREATE INDEX idx_analisis_caso ON analisis(id_caso);
+CREATE INDEX idx_analisis_pa ON analisis(pa_averiguar);
+

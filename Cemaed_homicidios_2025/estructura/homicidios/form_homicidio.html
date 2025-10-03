@@ -1,0 +1,175 @@
+{% extends "layout.html" %}
+{% block content %}
+
+
+ <div class="barra_superior">
+       <h1 class="titulo_encabezado">Seleccione un área de trabajo</h1>
+          <div class="nav_logo">
+              <img src="/estaticos/img/iconos/cemaed_icono.ico" class="icono_menu">
+              <h3 class="h3_Cemaed">CeMAED</h3>
+          </div>
+          <nav class="menu">
+            <ul class="menu_principal">
+
+              <li class="menu-item">
+                <spam class="titulo_menu"> 🖥️ Homicidios</spam>
+                <ul class="submenu">
+
+                
+                <li><a href="{{ url_for('form_homicidio') }}" class="btn_selector">📝 Carga Homicidio</a></li>
+                <li><a href="{{ url_for('tabla_homicidio') }}" class="btn_selector">🔎 Ver Registros de Homicidios</a></li>
+                <li><a href="{{ url_for('estadisticas_homicidio') }}" class="btn_selector">👁️ Ver Estadísticas de Homicidios</a></li>
+                <li><a href="{{ url_for('graficos_homicidio') }}" class="btn_selector">📊 Gráficas de Homicidios</a></li>
+                </ul>
+              </li>
+                          
+              <li class="menu-item">
+                <spam class="titulo_menu"> ⚙️ Consultas SQL</spam>
+                <ul class="submenu">
+                  <li><a href="{{ url_for('consultas') }}" class="btn_selector">📄 Realizar Consulta</a></li>
+                  <li><a href="{{ url_for('importar') }}" class="btn_selector">🗂️ Cargar un Archivo a la base</a></li>
+                  
+                </ul>
+              </li>
+                  <li><a href="{{ url_for('logout') }}" class="btn_selector">🔒 Cerrar sesión</a></li>
+
+            </ul>
+          </nav>
+        
+        
+        <div>
+   
+        </div>
+         
+  </div>
+        <p class="form_titulo">Formulario Homicidios</p>
+      <div class="cemaed">
+          
+          <form method="POST" class="formulario" id="formulario_homicidios" name="formulario_homicidios">
+            
+        <div class="caja_input">
+        <input type="text" class="input" name="numero_hecho" placeholder="Número de Caso" value="{{ registro.numero_hecho if registro else '' }}">
+        </div>
+          <div class="caja_input">
+            <input type="text" class="input" name="fecha" placeholder="Fecha" value="{{ registro.fecha if registro else '' }}">
+        </div>
+        <div class="caja_input">
+          <input type="text" class="input" name="anio" placeholder="Año" value="{{ registro.anio if registro else '' }}">
+        </div>
+          <div class="caja_input">
+            <input type="text" class="input" name="mes" placeholder="Mes" value="{{ registro.mes if registro else '' }}">
+        </div>
+        <div class="caja_input">
+          <input type="text" class="input" name="hora_exacta" placeholder="hora_exacta" value="{{ registro.hora_exacta if registro else '' }}">
+        </div>
+        <div class="caja_input">
+          <input type="text" class="input" id="lugar_hecho" name="lugar_hecho" placeholder="Lugar del Hecho" value="{{ registro.lugar_hecho if registro else '' }}">
+          <div class="sugerencias" id="lugar_hecho_desplegable"></div>
+        </div>
+        <div class="caja_input">
+          <input type="text" class="input" id="movil_nombre" name="movil_nombre" placeholder="Móvil Nombre" value="{{ registro.movil_nombre if registro else '' }}">
+          <div class="sugerencias" id="movil_nombre_desplegable"></div>
+        </div>
+        <div class="caja_input">
+          <input type="text" class="input" id="subtipo_movil" name="subtipo_movil" placeholder="Subtipo Móvil" value="{{ registro.subtipo_movil if registro else '' }}">
+          <div class="sugerencias" id="subtipo_movil_desplegable"></div>
+        </div>
+        <div class="caja_input">
+          <input type="text" class="input" name="callegeo" placeholder="callegeo" value="{{ registro.callegeo if registro else '' }}">
+        </div>
+        <div class="caja_input">
+          <input type="text" class="input" id="medio_empleado" name="medio_empleado" placeholder="Medio Empleado" value="{{ registro.medio_empleado if registro else '' }}">
+          <div class="sugerencias" id="medio_empleado_desplegable"></div>
+        </div>
+        <div class="caja_input">
+          <input type="text" class="input" name="nombre" placeholder="Nombre" value="{{ registro.nombre if registro else '' }}">
+        </div>
+        <div class="caja_input">
+          <input type="text" class="input" name="apellido" placeholder="Apellido" value="{{ registro.apellido if registro else '' }}">
+        </div>
+        <div class="caja_input">
+          <input type="text" class="input" name="edad" placeholder="Edad" value="{{ registro.edad if registro else '' }}">
+        </div>
+        <div class="caja_input">
+          <input type="text" class="input" id="rango_etareo" name="rango_etareo" placeholder="Rango Etáreo" value="{{ registro.rango_etareo if registro else '' }}">
+          <div class="sugerencias" id="rango_etareo_desplegable"></div>
+        </div>
+        <div class="caja_input">
+          <input type="text" class="input" id="sexo" name="sexo" placeholder="Sexo" value="{{ registro.sexo if registro else '' }}">
+          <div class="sugerencias" id="sexo_desplegable"></div>
+        </div>
+        <div class="caja_input">
+          <input type="text" class="input" id="participante" name="participante" placeholder="Participante" value="{{ registro.participante if registro else '' }}">
+          <div class="sugerencias" id="participante_desplegable"></div>
+        </div>
+        <div class="caja_input">
+          <input type="text" class="input" name="fecha_x_dia" placeholder="Fecha x Día" value="{{ registro.fecha_x_dia if registro else '' }}">
+        </div>
+        <div class="caja_input">
+          <input type="text" class="input" name="dia_semana" placeholder="Día Semana" value="{{ registro.dia_semana if registro else '' }}">
+        </div>
+        <div class="caja_input">
+          <textarea name="fuente_policial" placeholder="fuente_policial" class="textarea">{{ registro.fuente_policial | e if registro else '' }}</textarea>
+        </div>
+        <div class="caja_input">
+          <textarea name="f_medio" placeholder="f_medio" class="textarea">{{ registro.f_medio | e if registro else '' }}</textarea>
+        </div>
+        <div class="caja_input">
+          <input type="text" class="input" id="f_judicial" name="f_judicial" placeholder="F. Judicial" value="{{ registro.f_judicial if registro else '' }}">
+          <div class="sugerencias" id="f_judicial_desplegable"></div>
+        </div>
+        <div class="caja_input">
+          <textarea name="f_m2" placeholder="f_m2" class="textarea">{{ registro.f_m2 | e if registro else '' }}</textarea>
+        </div>
+        <div class="caja_input">
+          <textarea name="cate_911" placeholder="cate_911" class="textarea">{{ registro.cate_911 | e if registro else '' }}</textarea>
+        </div>
+        <div class="caja_input">
+          <textarea name="analisis" placeholder="analisis" class="textarea">{{ registro.analisis | e if registro else '' }}</textarea>
+        </div>
+        <div class="caja_input">
+          <textarea name="pa_averiguar" placeholder="pa_averiguar" class="textarea">{{ registro.pa_averiguar | e if registro else '' }}</textarea>
+        </div>
+        <div class="caja_input">
+          <input type="text" class="input" name="estacion" placeholder="Estación" value="{{ registro.estacion if registro else '' }}">
+        </div>
+        <div class="caja_input">
+          <input type="text" class="input" name="nombre_apellido" placeholder="Nombre + Apellido" value="{{ registro.nombre_apellido if registro else '' }}">
+        </div>
+        <div class="caja_input">
+          <input type="text" class="input" name="hora_exacta2" placeholder="Hora Exacta 2" value="{{ registro.hora_exacta2 if registro else '' }}">
+        </div>
+        <div class="caja_input">
+          <input type="text" class="input" name="rango_est" placeholder="Rango Est" value="{{ registro.rango_est if registro else '' }}">
+        </div>
+        <div class="caja_input">
+          <input type="text" class="input" name="diurno_noct" placeholder="Diurno/Nocturno" value="{{ registro.diurno_noct if registro else '' }}">
+        </div>
+        <div class="caja_input">
+          <input type="text" class="input" name="fuente_hora" placeholder="Fuente Hora" value="{{ registro.fuente_hora if registro else '' }}">
+        </div>
+        <div class="caja_input">
+          <input type="text" class="input" name="direccion_victima" placeholder="direccion_victima" value="{{ registro.direccion_victima if registro else '' }}">
+        </div>
+        <div class="caja_input">
+          <input type="text" class="input" name="direccion_agresor" placeholder="direccion_agresor" value="{{ registro.direccion_agresor if registro else '' }}">
+        </div>
+        <div class="caja_input">
+          <textarea name="observaciones" placeholder="observaciones" class="textarea">{{ registro.observaciones | e if registro else '' }}</textarea>
+        </div>
+        <div class="caja_input">
+        <input type="text" class="input" name="vivienda" placeholder="vivienda" value="{{ registro.vivienda if registro else '' }}">
+        </div>
+        <div class="caja_input">
+          <input type="text" class="input" name="fallecido_delincuente" placeholder="fallecido_delincuente" value="{{ registro.fallecido_delincuente if registro else '' }}">
+        </div>
+
+        <div class="caja_boton">
+            <button type="submit" class="cargar_formulario" id="cargar_homicidio">Guardar</button>
+        </div>
+          </form> 
+             </div>
+        
+
+
+{% endblock %}

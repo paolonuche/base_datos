@@ -1,0 +1,45 @@
+{% extends "layout.html" %}
+
+{% block title %}CeMAED{% endblock %}
+
+{% block content %}
+
+    <section class="centrar">
+        <div class="login_div">
+            
+          <img src="/estaticos/img/iconos/cemaed_icono.ico" class="icono_menu">
+          <h3 class="h3_Cemaed">CeMAED</h3>
+          
+            
+            <form action="{{ url_for('login') }}" method="post">
+            <div class="login_caja">
+            <input type="text" name="usuario" class="campo_login" placeholder=" ¿Cuál es tu usuario? "value="{{ request.form.usuario if request.method == 'POST' else '' }}" required>
+            <label for="usuario" class="etiqueta_login">👤 Usuario</label>
+            </div>
+
+            <div class="login_caja">
+                <input type="password" id="contrasena" name="contrasena" class="campo_login" placeholder=" ¿Cuál es tu contraseña? "value="{{ request.form.contrasena if request.method == 'POST' else '' }}" required>
+                <label for="contrasena" class="etiqueta_login">🔒 Contraseña</label>
+                
+            </div>
+
+            <div class="login_caja">
+                <input type="checkbox" id="mostrarPass" onclick="togglePassword()">
+                <label for="mostrarPass" class="mostrar_contraseña">Mostrar contraseña 👁️</label>
+            </div>
+
+            <div class="login_caja">
+                <button type="submit" class="btn_ingresar">Ingresar 🔑</button>
+            </div>
+            </form>
+
+            {% if error %}
+                <p class="error_login">{{ error }}</p>
+            {% endif %}
+        </div>
+    </section>
+
+    <footer class="pie">
+        Centro Municipal de Análisis Estratégico del Delito - Secretaría de Seguridad © 2025 Municipalidad de General Pueyrredon.
+    </footer>
+{% endblock %}

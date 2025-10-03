@@ -1,0 +1,1059 @@
+id_homicidio,numero_hecho,fecha,anio,mes,hora_exacta,lugar_hecho,movil_nombre,subtipo_movil,callegeo,medio_empleado,nombre,apellido,edad,rango_etareo,sexo,participante,fecha_x_dia,dia_semana,fuente_policial,f_medio,f_judicial,f_m2,cate_911,analisis,pa_averiguar,estacion,nombre_apellido,hora_exacta2,rango_est,diurno_noct,fuente_hora,direccion_victima,direccion_agresor,observaciones,vivienda,fallecido_delincuente
+461,130,10/09/2025,2025,9,3:00,comercio,,,,arma de fuego,Hugo,Jiménez,34,,Masculino,victima,10/09/2025,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,invierno,Hugo Jiménez,3:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+462,130,10/09/2025,2025,9,3:00,comercio,,,,arma de fuego,,,,,,agresor,10/09/2025,,,,,,,,,invierno,,3:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+459,129,03/09/2025,2025,9,2:30,domicilio particular,,,,arma de fuego,Camila,Becerra,26,,Femenino,victima,03/09/2025,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,invierno,Camila Becerra,2:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+460,129,03/09/2025,2025,9,2:30,vivienda,,,,arma de fuego,,,,,,agresor,03/09/2025,,,,,,,,,invierno,,2:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+457,128,25/08/2025,2025,8,2:00,domicilio particular,,,,arma de fuego,Esteban,Castro,29,,Masculino,victima,25/08/2025,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Esteban Castro,2:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+458,128,25/08/2025,2025,8,2:00,vivienda,,,,arma de fuego,,,,,,agresor,25/08/2025,,,,,,,,,invierno,,2:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+455,127,20/08/2025,2025,8,13:30,domicilio particular,,,,arma de fuego,Renata,Salas,21,,Femenino,victima,20/08/2025,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Renata Salas,13:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+456,127,20/08/2025,2025,8,13:30,vivienda,,,,arma de fuego,,,,,,agresor,20/08/2025,,,,,,,,,invierno,,13:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+453,126,14/08/2025,2025,8,13:00,comercio,,,,arma de fuego,Oscar,Morales,33,,Masculino,victima,14/08/2025,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Oscar Morales,13:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+454,126,14/08/2025,2025,8,13:00,comercio,,,,arma de fuego,,,,,,agresor,14/08/2025,,,,,,,,,invierno,,13:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+451,125,30/07/2025,2025,7,12:30,comercio,,,,arma de fuego,Isabela,Valenzuela,24,,Femenino,victima,30/07/2025,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Isabela Valenzuela,12:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+452,125,30/07/2025,2025,7,12:30,comercio,,,,arma de fuego,,,,,,agresor,30/07/2025,,,,,,,,,invierno,,12:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+449,124,25/07/2025,2025,7,12:00,via publica,,,,arma de fuego,Cristian,Soto,30,,Masculino,victima,25/07/2025,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Cristian Soto,12:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+450,124,25/07/2025,2025,7,12:00,via publica,,,,arma de fuego,,,,,,agresor,25/07/2025,,,,,,,,,invierno,,12:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+447,123,18/07/2025,2025,7,11:30,comercio,,,,arma impropia,Lucía,Pineda,27,,Femenino,victima,18/07/2025,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Lucía Pineda,11:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+448,123,18/07/2025,2025,7,11:30,comercio,,,,arma impropia,,,,,,agresor,18/07/2025,,,,,,,,,invierno,,11:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+445,122,05/07/2025,2025,7,11:00,via publica,,,,arma impropia,Alberto,Cordero,35,,Masculino,victima,05/07/2025,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Alberto Cordero,11:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+446,122,05/07/2025,2025,7,11:00,via publica,,,,arma impropia,,,,,,agresor,05/07/2025,,,,,,,,,invierno,,11:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+443,121,18/06/2025,2025,6,10:30,via publica,,,,arma impropia,Juliana,Peña,22,,Femenino,victima,18/06/2025,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,otoño,Juliana Peña,10:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+444,121,18/06/2025,2025,6,10:30,via publica,,,,arma impropia,,,,,,agresor,18/06/2025,,,,,,,,,otoño,,10:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+441,120,15/06/2025,2025,6,10:00,domicilio particular,,,,arma impropia,Ricardo,Salazar,26,,Masculino,victima,15/06/2025,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,otoño,Ricardo Salazar,10:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+442,120,15/06/2025,2025,6,10:00,vivienda,,,,arma impropia,,,,,,agresor,15/06/2025,,,,,,,,,otoño,,10:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+439,119,12/06/2025,2025,6,9:30,domicilio particular,,,,arma impropia,Teresa,Aguirre,31,,Femenino,victima,12/06/2025,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,otoño,Teresa Aguirre,9:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+440,119,12/06/2025,2025,6,9:30,vivienda,,,,arma impropia,,,,,,agresor,12/06/2025,,,,,,,,,otoño,,9:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+437,118,05/06/2025,2025,6,9:00,domicilio particular,,,,arma impropia,Samuel,Mendoza,29,,Masculino,victima,05/06/2025,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Samuel Mendoza,9:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+438,118,05/06/2025,2025,6,9:00,vivienda,,,,arma impropia,,,,,,agresor,05/06/2025,,,,,,,,,otoño,,9:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+435,117,30/05/2025,2025,5,8:30,domicilio particular,,,,arma de fuego,Mariana,Romero,28,,Femenino,victima,30/05/2025,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Mariana Romero,8:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+436,117,30/05/2025,2025,5,8:30,vivienda,,,,arma de fuego,,,,,,agresor,30/05/2025,,,,,,,,,otoño,,8:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+433,116,22/05/2025,2025,5,8:00,domicilio particular,,,,arma de fuego,Nicolás,Ortega,32,,Masculino,victima,22/05/2025,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Nicolás Ortega,8:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+434,116,22/05/2025,2025,5,8:00,vivienda,,,,arma de fuego,,,,,,agresor,22/05/2025,,,,,,,,,otoño,,8:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+431,115,20/05/2025,2025,5,7:30,via publica,,,,arma de fuego,Gabriela,Ruiz,23,,Femenino,victima,20/05/2025,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Gabriela Ruiz,7:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+432,115,20/05/2025,2025,5,7:30,via publica,,,,arma de fuego,,,,,,agresor,20/05/2025,,,,,,,,,otoño,,7:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+429,114,15/05/2025,2025,5,7:00,via publica,,,,arma de fuego,Diego,Vargas,25,,Masculino,victima,15/05/2025,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Diego Vargas,7:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+430,114,15/05/2025,2025,5,7:00,via publica,,,,arma de fuego,,,,,,agresor,15/05/2025,,,,,,,,,otoño,,7:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+427,113,22/04/2025,2025,4,6:30,via publica,,,,arma de fuego,Paula,Jiménez,30,,Femenino,victima,22/04/2025,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Paula Jiménez,6:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+428,113,22/04/2025,2025,4,6:30,via publica,,,,arma de fuego,,,,,,agresor,22/04/2025,,,,,,,,,otoño,,6:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+425,112,18/04/2025,2025,4,6:00,comercio,,,,arma de fuego,Fernando,Ramírez,34,,Masculino,victima,18/04/2025,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Fernando Ramírez,6:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+426,112,18/04/2025,2025,4,6:00,comercio,,,,arma de fuego,,,,,,agresor,18/04/2025,,,,,,,,,otoño,,6:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+423,111,15/04/2025,2025,4,5:30,via publica,,,,arma de fuego,Valentina,Castro,21,,Femenino,victima,15/04/2025,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Valentina Castro,5:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+424,111,15/04/2025,2025,4,5:30,via publica,,,,arma de fuego,,,,,,agresor,15/04/2025,,,,,,,,,otoño,,5:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+421,110,10/04/2025,2025,4,5:00,via publica,,,,arma de fuego,Andrés,Morales,33,,Masculino,victima,10/04/2025,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Andrés Morales,5:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+422,110,10/04/2025,2025,4,5:00,via publica,,,,arma de fuego,,,,,,agresor,10/04/2025,,,,,,,,,otoño,,5:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+419,109,28/03/2025,2025,3,4:30,comercio,,,,arma de fuego,Clara,Herrera,26,,Femenino,victima,28/03/2025,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Clara Herrera,4:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+420,109,28/03/2025,2025,3,4:30,comercio,,,,arma de fuego,,,,,,agresor,28/03/2025,,,,,,,,,otoño,,4:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+417,108,25/03/2025,2025,3,4:00,via publica,,,,arma de fuego,Miguel,Díaz,29,,Masculino,victima,25/03/2025,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Miguel Díaz,4:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+418,108,25/03/2025,2025,3,4:00,via publica,,,,arma de fuego,,,,,,agresor,25/03/2025,,,,,,,,,otoño,,4:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+415,107,12/03/2025,2025,3,3:30,comercio,,,,arma de fuego,Sofía,Torres,24,,Femenino,victima,12/03/2025,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Sofía Torres,3:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+416,107,12/03/2025,2025,3,3:30,comercio,,,,arma de fuego,,,,,,agresor,12/03/2025,,,,,,,,,verano,,3:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+413,106,05/03/2025,2025,3,3:00,via publica,,,,arma impropia,Javier,Fernández,31,,Masculino,victima,05/03/2025,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Javier Fernández,3:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+414,106,05/03/2025,2025,3,3:00,via publica,,,,arma impropia,,,,,,agresor,05/03/2025,,,,,,,,,verano,,3:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+411,105,28/02/2025,2025,2,2:30,via publica,,,,arma de fuego,Laura,López,27,,Femenino,victima,28/02/2025,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Laura López,2:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+412,105,28/02/2025,2025,2,2:30,via publica,,,,arma de fuego,,,,,,agresor,28/02/2025,,,,,,,,,verano,,2:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+409,104,22/02/2025,2025,2,2:00,comercio,,,,arma de fuego,Carlos,Sánchez,35,,Masculino,victima,22/02/2025,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Carlos Sánchez,2:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+410,104,22/02/2025,2025,2,2:00,comercio,,,,arma de fuego,,,,,,agresor,22/02/2025,,,,,,,,,verano,,2:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+407,103,18/02/2025,2025,2,1:30,via publica,,,,arma de fuego,Ana,Martínez,28,,Femenino,victima,18/02/2025,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,verano,Ana Martínez,1:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+408,103,18/02/2025,2025,2,1:30,via publica,,,,arma de fuego,,,,,,agresor,18/02/2025,,,,,,,,,verano,,1:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+405,102,10/02/2025,2025,2,1:00,via publica,,,,arma de fuego,Luis,Rodríguez,22,,Masculino,victima,10/02/2025,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,verano,Luis Rodríguez,1:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+406,102,10/02/2025,2025,2,1:00,via publica,,,,arma de fuego,,,,,,agresor,10/02/2025,,,,,,,,,verano,,1:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+403,101,12/01/2025,2025,1,12:30,via publica,,,,arma de fuego,María,Gómez,30,,Femenino,victima,12/01/2025,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,María Gómez,12:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+404,101,12/01/2025,2025,1,12:30,via publica,,,,arma de fuego,,,,,,agresor,12/01/2025,,,,,,,,,verano,,12:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+401,100,08/01/2025,2025,1,12:00,domicilio particular,,,calles,arma de fuego,Juan,Pérez,25,,Masculino,victima,08/01/2025,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,verano,Juan Pérez,12:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+402,100,08/01/2025,2025,1,12:00,vivienda,,,calles,arma de fuego,,,,,,agresor,08/01/2025,,,,,,,,,verano,,12:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+399,299,30/12/2024,2024,12,3:34,domicilio particular,,,,arma de fuego,Gloria,Oconnor,26,,Femenino,victima,30/12/2024,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,verano,Gloria Oconnor,3:34,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+400,299,30/12/2024,2024,12,3:34,vivienda,,,,arma de fuego,,,,,,agresor,30/12/2024,,,,,,,,,verano,,3:34,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+397,298,25/12/2024,2024,12,3:04,domicilio particular,,,,arma de fuego,Salvador,Dali,50,,Masculino,victima,25/12/2024,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,verano,Salvador Dali,3:04,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+398,298,25/12/2024,2024,12,3:04,vivienda,,,,arma de fuego,,,,,,agresor,25/12/2024,,,,,,,,,verano,,3:04,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+395,297,15/12/2024,2024,12,2:34,domicilio particular,,,,arma de fuego,Amanda,Blanca,52,,Femenino,victima,15/12/2024,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,primavera,Amanda Blanca,2:34,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+396,297,15/12/2024,2024,12,2:34,vivienda,,,,arma de fuego,,,,,,agresor,15/12/2024,,,,,,,,,primavera,,2:34,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+393,296,01/12/2024,2024,12,2:04,domicilio particular,,,,arma de fuego,Lucrecia,Madrid,20,,Femenino,victima,01/12/2024,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,primavera,Lucrecia Madrid,2:04,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+394,296,01/12/2024,2024,12,2:04,vivienda,,,,arma de fuego,,,,,,agresor,01/12/2024,,,,,,,,,primavera,,2:04,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+391,295,25/11/2024,2024,11,1:34,domicilio particular,,,,arma de fuego,Brunno,Ponce,23,,Masculino,victima,25/11/2024,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,primavera,Brunno Ponce,1:34,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+392,295,25/11/2024,2024,11,1:34,vivienda,,,,arma de fuego,,,,,,agresor,25/11/2024,,,,,,,,,primavera,,1:34,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+389,294,15/11/2024,2024,11,1:04,domicilio particular,,,,arma de fuego,Gloria,Clemente,62,,Femenino,victima,15/11/2024,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,primavera,Gloria Clemente,1:04,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+390,294,15/11/2024,2024,11,1:04,vivienda,,,,arma de fuego,,,,,,agresor,15/11/2024,,,,,,,,,primavera,,1:04,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+387,293,05/11/2024,2024,11,12:34,domicilio particular,,,,arma de fuego,Rosa,Rosalez,60,,Femenino,victima,05/11/2024,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,primavera,Rosa Rosalez,12:34,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+388,293,05/11/2024,2024,11,12:34,vivienda,,,,arma de fuego,,,,,,agresor,05/11/2024,,,,,,,,,primavera,,12:34,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+385,292,15/10/2024,2024,10,12:04,domicilio particular,,,,arma blanca,Carlos,Martel,32,,Masculino,victima,15/10/2024,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,primavera,Carlos Martel,12:04,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+386,292,15/10/2024,2024,10,12:04,vivienda,,,,arma blanca,,,,,,agresor,15/10/2024,,,,,,,,,primavera,,12:04,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+383,291,10/10/2024,2024,10,23:33,domicilio particular,,,,arma blanca,Lourdes,Naranjos,22,,Femenino,victima,10/10/2024,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,primavera,Lourdes Naranjos,23:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+384,291,10/10/2024,2024,10,23:33,vivienda,,,,arma blanca,,,,,,agresor,10/10/2024,,,,,,,,,primavera,,23:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+381,290,20/09/2024,2024,9,23:03,domicilio particular,,,,arma impropia,Jessica,Dakotta,41,,Femenino,victima,20/09/2024,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Jessica Dakotta,23:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+382,290,20/09/2024,2024,9,23:03,vivienda,,,,arma impropia,,,,,,agresor,20/09/2024,,,,,,,,,invierno,,23:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+379,289,10/09/2024,2024,9,22:33,domicilio particular,,,,arma blanca,Gabriela,Thomas,52,,Femenino,victima,10/09/2024,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Gabriela Thomas,22:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+380,289,10/09/2024,2024,9,22:33,vivienda,,,,arma blanca,,,,,,agresor,10/09/2024,,,,,,,,,invierno,,22:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+377,288,01/09/2024,2024,9,22:03,domicilio particular,,,,arma blanca,Emily,Johnson,18,,Femenino,victima,01/09/2024,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,invierno,Emily Johnson,22:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+378,288,01/09/2024,2024,9,22:03,vivienda,,,,arma blanca,,,,,,agresor,01/09/2024,,,,,,,,,invierno,,22:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+375,287,22/08/2024,2024,8,21:33,domicilio particular,,,,arma blanca,Xina,Ling,41,,Femenino,victima,22/08/2024,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Xina Ling,21:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+376,287,22/08/2024,2024,8,21:33,vivienda,,,,arma blanca,,,,,,agresor,22/08/2024,,,,,,,,,invierno,,21:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+373,286,20/08/2024,2024,8,21:03,domicilio particular,,,,arma blanca,Otto,Krausen,15,,Masculino,victima,20/08/2024,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Otto Krausen,21:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+374,286,20/08/2024,2024,8,21:03,vivienda,,,,arma blanca,,,,,,agresor,20/08/2024,,,,,,,,,invierno,,21:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+371,285,10/08/2024,2024,8,20:33,domicilio particular,,,,arma blanca,Vanina,Peralez,22,,Femenino,victima,10/08/2024,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Vanina Peralez,20:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+372,285,10/08/2024,2024,8,20:33,vivienda,,,,arma blanca,,,,,,agresor,10/08/2024,,,,,,,,,invierno,,20:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+367,283,05/08/2024,2024,8,19:33,domicilio particular,,,,arma de fuego,Diego,Rodillla,40,,Masculino,victima,05/08/2024,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Diego Rodillla,19:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+368,283,05/08/2024,2024,8,19:33,vivienda,,,,arma de fuego,,,,,,agresor,05/08/2024,,,,,,,,,invierno,,19:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+369,284,05/08/2024,2024,8,20:03,domicilio particular,,,,arma blanca,Luis,Cacco,26,,Masculino,victima,05/08/2024,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,invierno,Luis Cacco,20:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+370,284,05/08/2024,2024,8,20:03,vivienda,,,,arma blanca,,,,,,agresor,05/08/2024,,,,,,,,,invierno,,20:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+365,282,30/07/2024,2024,7,19:03,domicilio particular,,,,arma de fuego,Carlos,Gimenez,61,,Masculino,victima,30/07/2024,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Carlos Gimenez,19:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+366,282,30/07/2024,2024,7,19:03,vivienda,,,,arma de fuego,,,,,,agresor,30/07/2024,,,,,,,,,invierno,,19:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+363,281,15/07/2024,2024,7,6:33,comercio,,,,arma de fuego,Sonny,Vega,62,,Masculino,victima,15/07/2024,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,invierno,Sonny Vega,6:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+364,281,15/07/2024,2024,7,6:33,comercio,,,,arma de fuego,,,,,,agresor,15/07/2024,,,,,,,,,invierno,,6:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+361,280,14/07/2024,2024,7,6:03,domicilio particular,,,,arma de fuego,Teresa,Rios,26,,Femenino,victima,14/07/2024,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Teresa Rios,6:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+362,280,14/07/2024,2024,7,6:03,vivienda,,,,arma de fuego,,,,,,agresor,14/07/2024,,,,,,,,,invierno,,6:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+359,264,12/07/2024,2024,7,10:03,domicilio particular,,,,arma de fuego,Nicolás,Cordero,34,,Masculino,victima,12/07/2024,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Nicolás Cordero,10:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+360,264,12/07/2024,2024,7,10:03,vivienda,,,,arma de fuego,,,,,,agresor,12/07/2024,,,,,,,,,invierno,,10:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+357,279,30/06/2024,2024,6,5:33,domicilio particular,,,,arma de fuego,Estela,Mariz,33,,Femenino,victima,30/06/2024,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,invierno,Estela Mariz,5:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+358,279,30/06/2024,2024,6,5:33,vivienda,,,,arma de fuego,,,,,,agresor,30/06/2024,,,,,,,,,invierno,,5:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+353,277,05/06/2024,2024,6,16:33,comercio,,,,arma de fuego,Patricio,Kirkzen,36,,Masculino,victima,05/06/2024,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,otoño,Patricio Kirkzen,16:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+354,277,05/06/2024,2024,6,16:33,comercio,,,,arma de fuego,,,,,,agresor,05/06/2024,,,,,,,,,otoño,,16:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+355,278,05/06/2024,2024,6,5:03,domicilio particular,,,,arma de fuego,Carmen,San Diego,25,,Femenino,victima,05/06/2024,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,otoño,Carmen San Diego,5:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+356,278,05/06/2024,2024,6,5:03,vivienda,,,,arma de fuego,,,,,,agresor,05/06/2024,,,,,,,,,otoño,,5:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+351,276,29/05/2024,2024,5,4:03,via publica,,,,arma de fuego,Felix,Gato,23,,Masculino,victima,29/05/2024,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,otoño,Felix Gato,4:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+352,276,29/05/2024,2024,5,4:03,via publica,,,,arma de fuego,,,,,,agresor,29/05/2024,,,,,,,,,otoño,,4:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+349,275,25/05/2024,2024,5,15:33,via publica,,,,arma de fuego,Jimena,Cárdenas,35,,Masculino,victima,25/05/2024,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,otoño,Jimena Cárdenas,15:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+350,275,25/05/2024,2024,5,15:33,via publica,,,,arma de fuego,,,,,,agresor,25/05/2024,,,,,,,,,otoño,,15:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+347,274,20/05/2024,2024,5,3:03,comercio,,,,arma de fuego,Esteban,Ríos,24,,Masculino,victima,20/05/2024,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,otoño,Esteban Ríos,3:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+348,274,20/05/2024,2024,5,3:03,comercio,,,,arma de fuego,,,,,,agresor,20/05/2024,,,,,,,,,otoño,,3:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+345,273,15/04/2024,2024,4,14:33,domicilio particular,,,,arma de fuego,Delfina,Mendoza,25,,Femenino,victima,15/04/2024,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,otoño,Delfina Mendoza,14:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+346,273,15/04/2024,2024,4,14:33,vivienda,,,,arma de fuego,,,,,,agresor,15/04/2024,,,,,,,,,otoño,,14:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+343,263,11/04/2024,2024,4,9:33,domicilio particular,,,,arma de fuego,Valentina,Díaz,22,,Femenino,victima,11/04/2024,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,otoño,Valentina Díaz,9:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+344,263,11/04/2024,2024,4,9:33,vivienda,,,,arma de fuego,,,,,,agresor,11/04/2024,,,,,,,,,otoño,,9:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+341,272,10/04/2024,2024,4,2:03,domicilio particular,,,,arma de fuego,Sebastián,León,30,,Masculino,victima,10/04/2024,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,otoño,Sebastián León,2:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+342,272,10/04/2024,2024,4,2:03,vivienda,,,,arma de fuego,,,,,,agresor,10/04/2024,,,,,,,,,otoño,,2:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+339,271,25/03/2024,2024,3,13:33,domicilio particular,,,,arma de fuego,Valeria,Aguirre,29,,Femenino,victima,25/03/2024,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,otoño,Valeria Aguirre,13:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+340,271,25/03/2024,2024,3,13:33,vivienda,,,,arma de fuego,,,,,,agresor,25/03/2024,,,,,,,,,otoño,,13:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+337,270,20/03/2024,2024,3,13:03,domicilio particular,,,,arma de fuego,Ricardo,Torres,31,,Masculino,victima,20/03/2024,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,verano,Ricardo Torres,13:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+338,270,20/03/2024,2024,3,13:03,vivienda,,,,arma de fuego,,,,,,agresor,20/03/2024,,,,,,,,,verano,,13:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+335,269,05/03/2024,2024,3,12:33,domicilio particular,,,,arma de fuego,Clara,Salazar,22,,Femenino,victima,05/03/2024,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,verano,Clara Salazar,12:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+336,269,05/03/2024,2024,3,12:33,vivienda,,,,arma de fuego,,,,,,agresor,05/03/2024,,,,,,,,,verano,,12:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+333,268,20/02/2024,2024,2,12:03,domicilio particular,,,,arma de fuego,Gonzalo,Morales,26,,Masculino,victima,20/02/2024,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,verano,Gonzalo Morales,12:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+334,268,20/02/2024,2024,2,12:03,vivienda,,,,arma de fuego,,,,,,agresor,20/02/2024,,,,,,,,,verano,,12:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+331,267,15/02/2024,2024,2,11:33,domicilio particular,,,,arma de fuego,Gabriela,Hernández,27,,Femenino,victima,15/02/2024,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,verano,Gabriela Hernández,11:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+332,267,15/02/2024,2024,2,11:33,vivienda,,,,arma de fuego,,,,,,agresor,15/02/2024,,,,,,,,,verano,,11:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+329,266,02/02/2024,2024,2,11:03,domicilio particular,,,,arma de fuego,Andrés,Jiménez,30,,Masculino,victima,02/02/2024,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,verano,Andrés Jiménez,11:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+330,266,02/02/2024,2024,2,11:03,vivienda,,,,arma de fuego,,,,,,agresor,02/02/2024,,,,,,,,,verano,,11:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+327,265,15/01/2024,2024,1,10:33,domicilio particular,,,,arma de fuego,Laura,Valenzuela,28,,Femenino,victima,15/01/2024,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,verano,Laura Valenzuela,10:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+328,265,15/01/2024,2024,1,10:33,vivienda,,,,arma de fuego,,,,,,agresor,15/01/2024,,,,,,,,,verano,,10:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+325,262,10/01/2024,2024,1,9:03,comercio,,,,arma impropia,Pedro,López,24,,Masculino,victima,10/01/2024,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,verano,Pedro López,9:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+326,262,10/01/2024,2024,1,9:03,comercio,,,,arma impropia,,,,,,agresor,10/01/2024,,,,,,,,,verano,,9:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+321,260,05/01/2024,2024,1,8:03,comercio,,,,arma blanca,Delfina,Aguirre,33,,Femenino,victima,05/01/2024,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,verano,Delfina Aguirre,8:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+322,260,05/01/2024,2024,1,8:03,comercio,,,,arma blanca,,,,,,agresor,05/01/2024,,,,,,,,,verano,,8:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+323,261,05/01/2024,2024,1,8:33,comercio,,,,arma blanca,Iván,Ríos,25,,Masculino,victima,05/01/2024,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,verano,Iván Ríos,8:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+324,261,05/01/2024,2024,1,8:33,comercio,,,,arma blanca,,,,,,agresor,05/01/2024,,,,,,,,,verano,,8:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+319,259,30/12/2023,2023,12,7:33,domicilio particular,,,,arma blanca,Martín,Pérez,21,,Masculino,victima,30/12/2023,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,verano,Martín Pérez,7:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+320,259,30/12/2023,2023,12,7:33,vivienda,,,,arma blanca,,,,,,agresor,30/12/2023,,,,,,,,,verano,,7:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+317,258,27/12/2023,2023,12,7:03,domicilio particular,,,,arma impropia,Teresa,Ramírez,26,,Femenino,victima,27/12/2023,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,verano,Teresa Ramírez,7:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+318,258,27/12/2023,2023,12,7:03,vivienda,,,,arma impropia,,,,,,agresor,27/12/2023,,,,,,,,,verano,,7:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+315,257,20/12/2023,2023,12,6:33,domicilio particular,,,,arma impropia,Santiago,Herrera,35,,Masculino,victima,20/12/2023,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,primavera,Santiago Herrera,6:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+316,257,20/12/2023,2023,12,6:33,vivienda,,,,arma impropia,,,,,,agresor,20/12/2023,,,,,,,,,primavera,,6:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+313,256,18/11/2023,2023,11,6:03,domicilio particular,,,,arma de fuego,Jimena,González,28,,Masculino,victima,18/11/2023,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,primavera,Jimena González,6:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+314,256,18/11/2023,2023,11,6:03,vivienda,,,,arma de fuego,,,,,,agresor,18/11/2023,,,,,,,,,primavera,,6:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+311,255,15/11/2023,2023,11,5:33,via publica,,,,arma de fuego,Clara,Mendoza,27,,Femenino,victima,15/11/2023,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,primavera,Clara Mendoza,5:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+312,255,15/11/2023,2023,11,5:33,via publica,,,,arma de fuego,,,,,,agresor,15/11/2023,,,,,,,,,primavera,,5:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+309,254,10/11/2023,2023,11,5:03,via publica,,,,arma de fuego,Julián,Aguayo,30,,Masculino,victima,10/11/2023,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,primavera,Julián Aguayo,5:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+310,254,10/11/2023,2023,11,5:03,via publica,,,,arma de fuego,,,,,,agresor,10/11/2023,,,,,,,,,primavera,,5:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+307,253,25/10/2023,2023,10,4:33,via publica,,,,arma de fuego,Valeria,Ríos,29,,Femenino,victima,25/10/2023,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,primavera,Valeria Ríos,4:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+308,253,25/10/2023,2023,10,4:33,via publica,,,,arma de fuego,,,,,,agresor,25/10/2023,,,,,,,,,primavera,,4:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+305,252,12/10/2023,2023,10,4:03,comercio,,,,arma de fuego,Gabriela,Pérez,33,,Femenino,victima,12/10/2023,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,primavera,Gabriela Pérez,4:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+306,252,12/10/2023,2023,10,4:03,comercio,,,,arma de fuego,,,,,,agresor,12/10/2023,,,,,,,,,primavera,,4:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+303,251,05/10/2023,2023,10,3:33,domicilio particular,,,,arma de fuego,Esteban,López,22,,Masculino,victima,05/10/2023,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,primavera,Esteban López,3:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+304,251,05/10/2023,2023,10,3:33,vivienda,,,,arma de fuego,,,,,,agresor,05/10/2023,,,,,,,,,primavera,,3:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+301,250,30/09/2023,2023,9,3:03,domicilio particular,,,,arma de fuego,Delfina,Ramírez,24,,Femenino,victima,30/09/2023,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,primavera,Delfina Ramírez,3:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+302,250,30/09/2023,2023,9,3:03,vivienda,,,,arma de fuego,,,,,,agresor,30/09/2023,,,,,,,,,primavera,,3:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+299,249,25/09/2023,2023,9,2:33,comercio,,,,arma de fuego,Martín,Castro,25,,Masculino,victima,25/09/2023,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,primavera,Martín Castro,2:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+300,249,25/09/2023,2023,9,2:33,comercio,,,,arma de fuego,,,,,,agresor,25/09/2023,,,,,,,,,primavera,,2:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+297,248,05/09/2023,2023,9,2:03,domicilio particular,,,,arma de fuego,Rosa,Hernández,30,,Femenino,victima,05/09/2023,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Rosa Hernández,2:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+298,248,05/09/2023,2023,9,2:03,vivienda,,,,arma de fuego,,,,,,agresor,05/09/2023,,,,,,,,,invierno,,2:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+295,247,20/08/2023,2023,8,1:33,domicilio particular,,,,arma de fuego,Santiago,Díaz,29,,Masculino,victima,20/08/2023,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,invierno,Santiago Díaz,1:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+296,247,20/08/2023,2023,8,1:33,vivienda,,,,arma de fuego,,,,,,agresor,20/08/2023,,,,,,,,,invierno,,1:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+293,246,15/08/2023,2023,8,1:03,domicilio particular,,,,arma de fuego,Sofía,Valenzuela,31,,Femenino,victima,15/08/2023,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Sofía Valenzuela,1:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+294,246,15/08/2023,2023,8,1:03,vivienda,,,,arma de fuego,,,,,,agresor,15/08/2023,,,,,,,,,invierno,,1:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+291,245,09/08/2023,2023,8,12:33,domicilio particular,,,,arma de fuego,Felipe,Jiménez,22,,Masculino,victima,09/08/2023,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Felipe Jiménez,12:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+292,245,09/08/2023,2023,8,12:33,vivienda,,,,arma de fuego,,,,,,agresor,09/08/2023,,,,,,,,,invierno,,12:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+289,244,22/07/2023,2023,7,12:03,via publica,,,,arma de fuego,Juliana,Pérez,26,,Femenino,victima,22/07/2023,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Juliana Pérez,12:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+290,244,22/07/2023,2023,7,12:03,via publica,,,,arma de fuego,,,,,,agresor,22/07/2023,,,,,,,,,invierno,,12:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+287,243,20/07/2023,2023,7,23:32,via publica,,,,arma de fuego,Iván,Cordero,35,,Masculino,victima,20/07/2023,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Iván Cordero,23:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+288,243,20/07/2023,2023,7,23:32,via publica,,,,arma de fuego,,,,,,agresor,20/07/2023,,,,,,,,,invierno,,23:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+285,242,10/07/2023,2023,7,23:02,comercio,,,,arma de fuego,Teresa,Morales,28,,Femenino,victima,10/07/2023,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,invierno,Teresa Morales,23:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+286,242,10/07/2023,2023,7,23:02,comercio,,,,arma de fuego,,,,,,agresor,10/07/2023,,,,,,,,,invierno,,23:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+283,241,25/06/2023,2023,6,22:32,via publica,,,,arma de fuego,Andrés,Ríos,27,,Masculino,victima,25/06/2023,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Andrés Ríos,22:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+284,241,25/06/2023,2023,6,22:32,via publica,,,,arma de fuego,,,,,,agresor,25/06/2023,,,,,,,,,invierno,,22:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+281,240,14/06/2023,2023,6,22:02,comercio,,,,arma de fuego,Laura,Aguirre,30,,Femenino,victima,14/06/2023,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,otoño,Laura Aguirre,22:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+282,240,14/06/2023,2023,6,22:02,comercio,,,,arma de fuego,,,,,,agresor,14/06/2023,,,,,,,,,otoño,,22:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+279,239,10/06/2023,2023,6,21:32,via publica,,,,arma de fuego,Nicolás,Salazar,34,,Masculino,victima,10/06/2023,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,otoño,Nicolás Salazar,21:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+280,239,10/06/2023,2023,6,21:32,via publica,,,,arma de fuego,,,,,,agresor,10/06/2023,,,,,,,,,otoño,,21:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+277,238,30/05/2023,2023,5,21:02,domicilio particular,,,,arma de fuego,Pedro,González,22,,Masculino,victima,30/05/2023,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,otoño,Pedro González,21:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+278,238,30/05/2023,2023,5,21:02,vivienda,,,,arma de fuego,,,,,,agresor,30/05/2023,,,,,,,,,otoño,,21:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+275,237,25/05/2023,2023,5,20:32,domicilio particular,,,,arma impropia,Paula,Torres,24,,Femenino,victima,25/05/2023,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,otoño,Paula Torres,20:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+276,237,25/05/2023,2023,5,20:32,vivienda,,,,arma impropia,,,,,,agresor,25/05/2023,,,,,,,,,otoño,,20:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+273,236,15/05/2023,2023,5,20:02,domicilio particular,,,,arma blanca,Sebastián,Mendoza,25,,Masculino,victima,15/05/2023,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,otoño,Sebastián Mendoza,20:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+274,236,15/05/2023,2023,5,20:02,vivienda,,,,arma blanca,,,,,,agresor,15/05/2023,,,,,,,,,otoño,,20:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+271,235,30/04/2023,2023,4,19:32,domicilio particular,,,,arma impropia,Gabriela,Herrera,28,,Femenino,victima,30/04/2023,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,otoño,Gabriela Herrera,19:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+272,235,30/04/2023,2023,4,19:32,vivienda,,,,arma impropia,,,,,,agresor,30/04/2023,,,,,,,,,otoño,,19:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+269,234,17/04/2023,2023,4,19:02,domicilio particular,,,,arma de fuego,Ricardo,Ramírez,33,,Masculino,victima,17/04/2023,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,otoño,Ricardo Ramírez,19:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+270,234,17/04/2023,2023,4,19:02,vivienda,,,,arma de fuego,,,,,,agresor,17/04/2023,,,,,,,,,otoño,,19:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+267,233,05/04/2023,2023,4,6:32,domicilio particular,,,,arma de fuego,Clara,Cárdenas,30,,Femenino,victima,05/04/2023,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,otoño,Clara Cárdenas,6:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+268,233,05/04/2023,2023,4,6:32,vivienda,,,,arma de fuego,,,,,,agresor,05/04/2023,,,,,,,,,otoño,,6:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+265,232,20/03/2023,2023,3,6:02,via publica,,,,arma de fuego,Carla,Jiménez,26,,Femenino,victima,20/03/2023,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,verano,Carla Jiménez,6:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+266,232,20/03/2023,2023,3,6:02,via publica,,,,arma de fuego,,,,,,agresor,20/03/2023,,,,,,,,,verano,,6:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+263,231,15/03/2023,2023,3,5:32,via publica,,,,arma de fuego,Eduardo,López,35,,Masculino,victima,15/03/2023,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,verano,Eduardo López,5:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+264,231,15/03/2023,2023,3,5:32,via publica,,,,arma de fuego,,,,,,agresor,15/03/2023,,,,,,,,,verano,,5:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+261,230,28/02/2023,2023,2,5:02,via publica,,,,arma de fuego,Mariana,Soto,28,,Femenino,victima,28/02/2023,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,verano,Mariana Soto,5:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+262,230,28/02/2023,2023,2,5:02,via publica,,,,arma de fuego,,,,,,agresor,28/02/2023,,,,,,,,,verano,,5:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+259,229,25/02/2023,2023,2,4:32,via publica,,,,arma de fuego,Julián,Pérez,27,,Masculino,victima,25/02/2023,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,verano,Julián Pérez,4:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+260,229,25/02/2023,2023,2,4:32,via publica,,,,arma de fuego,,,,,,agresor,25/02/2023,,,,,,,,,verano,,4:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+257,228,15/02/2023,2023,2,4:02,via publica,,,,arma de fuego,Adriana,Salazar,30,,Femenino,victima,15/02/2023,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,verano,Adriana Salazar,4:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+258,228,15/02/2023,2023,2,4:02,via publica,,,,arma de fuego,,,,,,agresor,15/02/2023,,,,,,,,,verano,,4:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+255,227,10/02/2023,2023,2,3:32,comercio,,,,arma de fuego,Iván,Torres,29,,Masculino,victima,10/02/2023,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,verano,Iván Torres,3:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+256,227,10/02/2023,2023,2,3:32,comercio,,,,arma de fuego,,,,,,agresor,10/02/2023,,,,,,,,,verano,,3:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+253,226,20/01/2023,2023,1,3:02,via publica,,,,arma de fuego,Delfina,Castro,33,,Femenino,victima,20/01/2023,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,verano,Delfina Castro,3:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+254,226,20/01/2023,2023,1,3:02,via publica,,,,arma de fuego,,,,,,agresor,20/01/2023,,,,,,,,,verano,,3:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+251,225,15/01/2023,2023,1,2:32,via publica,,,,arma de fuego,Martín,León,22,,Masculino,victima,15/01/2023,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,verano,Martín León,2:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+252,225,15/01/2023,2023,1,2:32,via publica,,,,arma de fuego,,,,,,agresor,15/01/2023,,,,,,,,,verano,,2:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+249,224,10/01/2023,2023,1,2:02,via publica,,,,arma de fuego,Rosa,Ramírez,24,,Femenino,victima,10/01/2023,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,verano,Rosa Ramírez,2:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+250,224,10/01/2023,2023,1,2:02,via publica,,,,arma de fuego,,,,,,agresor,10/01/2023,,,,,,,,,verano,,2:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+247,223,03/01/2023,2023,1,13:32,via publica,,,,arma de fuego,Santiago,Fernández,25,,Masculino,victima,03/01/2023,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,verano,Santiago Fernández,13:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+248,223,03/01/2023,2023,1,13:32,via publica,,,,arma de fuego,,,,,,agresor,03/01/2023,,,,,,,,,verano,,13:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+245,222,15/12/2022,2022,12,13:02,via publica,,,,arma de fuego,Jimena,Valenzuela,30,,Masculino,victima,15/12/2022,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,primavera,Jimena Valenzuela,13:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+246,222,15/12/2022,2022,12,13:02,via publica,,,,arma de fuego,,,,,,agresor,15/12/2022,,,,,,,,,primavera,,13:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+243,221,10/12/2022,2022,12,12:32,via publica,,,,arma de fuego,Oscar,Mendoza,29,,Masculino,victima,10/12/2022,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,primavera,Oscar Mendoza,12:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+244,221,10/12/2022,2022,12,12:32,via publica,,,,arma de fuego,,,,,,agresor,10/12/2022,,,,,,,,,primavera,,12:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+241,220,05/12/2022,2022,12,12:02,via publica,,,,arma de fuego,Valentina,Pérez,31,,Femenino,victima,05/12/2022,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,primavera,Valentina Pérez,12:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+242,220,05/12/2022,2022,12,12:02,via publica,,,,arma de fuego,,,,,,agresor,05/12/2022,,,,,,,,,primavera,,12:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+239,219,30/11/2022,2022,11,11:32,via publica,,,,arma de fuego,Fernando,Cárdenas,22,,Masculino,victima,30/11/2022,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,primavera,Fernando Cárdenas,11:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+240,219,30/11/2022,2022,11,11:32,via publica,,,,arma de fuego,,,,,,agresor,30/11/2022,,,,,,,,,primavera,,11:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+237,218,05/11/2022,2022,11,11:02,via publica,,,,arma de fuego,Gabriela,Torres,28,,Femenino,victima,05/11/2022,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,primavera,Gabriela Torres,11:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+238,218,05/11/2022,2022,11,11:02,via publica,,,,arma de fuego,,,,,,agresor,05/11/2022,,,,,,,,,primavera,,11:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+235,217,21/10/2022,2022,11,10:32,domicilio particular,,,,arma impropia,Cristian,Rojas,27,,Masculino,victima,21/10/2022,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,primavera,Cristian Rojas,10:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+236,217,21/10/2022,2022,11,10:32,vivienda,,,,arma impropia,,,,,,agresor,21/10/2022,,,,,,,,,primavera,,10:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+233,216,20/10/2022,2022,10,10:02,domicilio particular,,,,arma impropia,Mariana,Aguayo,30,,Femenino,victima,20/10/2022,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,primavera,Mariana Aguayo,10:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+234,216,20/10/2022,2022,10,10:02,vivienda,,,,arma impropia,,,,,,agresor,20/10/2022,,,,,,,,,primavera,,10:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+231,215,15/10/2022,2022,10,9:32,domicilio particular,,,,arma impropia,Julián,Salas,29,,Masculino,victima,15/10/2022,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,primavera,Julián Salas,9:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+232,215,15/10/2022,2022,10,9:32,vivienda,,,,arma impropia,,,,,,agresor,15/10/2022,,,,,,,,,primavera,,9:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+229,214,05/10/2022,2022,10,9:02,domicilio particular,,,,arma impropia,Clara,Ríos,33,,Femenino,victima,05/10/2022,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,primavera,Clara Ríos,9:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+230,214,05/10/2022,2022,10,9:02,vivienda,,,,arma impropia,,,,,,agresor,05/10/2022,,,,,,,,,primavera,,9:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+227,213,20/09/2022,2022,9,8:32,comercio,,,,arma blanca,Gonzalo,Pérez,22,,Masculino,victima,20/09/2022,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,invierno,Gonzalo Pérez,8:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+228,213,20/09/2022,2022,9,8:32,comercio,,,,arma blanca,,,,,,agresor,20/09/2022,,,,,,,,,invierno,,8:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+225,212,12/09/2022,2022,9,8:02,via publica,,,,arma blanca,Valeria,Ramírez,24,,Femenino,victima,12/09/2022,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,invierno,Valeria Ramírez,8:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+226,212,12/09/2022,2022,9,8:02,via publica,,,,arma blanca,,,,,,agresor,12/09/2022,,,,,,,,,invierno,,8:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+223,211,11/09/2022,2022,9,7:32,via publica,,,,arma blanca,Gabriela,López,35,,Femenino,victima,11/09/2022,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,invierno,Gabriela López,7:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+224,211,11/09/2022,2022,9,7:32,via publica,,,,arma blanca,,,,,,agresor,11/09/2022,,,,,,,,,invierno,,7:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+221,210,05/09/2022,2022,9,7:02,domicilio particular,,,,arma blanca,Esteban,Vargas,29,,Masculino,victima,05/09/2022,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,invierno,Esteban Vargas,7:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+222,210,05/09/2022,2022,9,7:02,vivienda,,,,arma blanca,,,,,,agresor,05/09/2022,,,,,,,,,invierno,,7:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+219,209,30/08/2022,2022,8,6:32,domicilio particular,,,,arma blanca,Delfina,Jiménez,27,,Femenino,victima,30/08/2022,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,invierno,Delfina Jiménez,6:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+220,209,30/08/2022,2022,8,6:32,vivienda,,,,arma blanca,,,,,,agresor,30/08/2022,,,,,,,,,invierno,,6:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+217,208,15/08/2022,2022,8,6:02,comercio,,,,arma de fuego,Martín,Salazar,26,,Masculino,victima,15/08/2022,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,invierno,Martín Salazar,6:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+218,208,15/08/2022,2022,8,6:02,comercio,,,,arma de fuego,,,,,,agresor,15/08/2022,,,,,,,,,invierno,,6:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+215,207,05/08/2022,2022,8,5:32,via publica,,,,arma de fuego,Santiago,Cordero,34,,Masculino,victima,05/08/2022,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,invierno,Santiago Cordero,5:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+216,207,05/08/2022,2022,8,5:32,via publica,,,,arma de fuego,,,,,,agresor,05/08/2022,,,,,,,,,invierno,,5:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+213,206,30/07/2022,2022,7,5:02,domicilio particular,,,,arma de fuego,Felipe,Mendoza,21,,Masculino,victima,30/07/2022,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,invierno,Felipe Mendoza,5:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+214,206,30/07/2022,2022,7,5:02,vivienda,,,,arma de fuego,,,,,,agresor,30/07/2022,,,,,,,,,invierno,,5:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+211,205,19/07/2022,2022,7,4:32,domicilio particular,,,,arma de fuego,Juliana,Pineda,28,,Femenino,victima,19/07/2022,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,invierno,Juliana Pineda,4:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+212,205,19/07/2022,2022,7,4:32,vivienda,,,,arma de fuego,,,,,,agresor,19/07/2022,,,,,,,,,invierno,,4:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+209,204,15/07/2022,2022,7,4:02,domicilio particular,,,,arma de fuego,Iván,Ramírez,25,,Masculino,victima,15/07/2022,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,invierno,Iván Ramírez,4:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+210,204,15/07/2022,2022,7,4:02,vivienda,,,,arma de fuego,,,,,,agresor,15/07/2022,,,,,,,,,invierno,,4:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+207,203,25/06/2022,2022,6,3:32,domicilio particular,,,,arma de fuego,Teresa,Martínez,30,,Femenino,victima,25/06/2022,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,invierno,Teresa Martínez,3:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+208,203,25/06/2022,2022,6,3:32,vivienda,,,,arma de fuego,,,,,,agresor,25/06/2022,,,,,,,,,invierno,,3:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+205,202,22/06/2022,2022,6,3:02,comercio,,,,arma de fuego,Andrés,León,29,,Masculino,victima,22/06/2022,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,invierno,Andrés León,3:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+206,202,22/06/2022,2022,6,3:02,comercio,,,,arma de fuego,,,,,,agresor,22/06/2022,,,,,,,,,invierno,,3:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+203,201,10/06/2022,2022,6,2:32,via publica,,,,arma impropia,Laura,Castro,33,,Femenino,victima,10/06/2022,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,otoño,Laura Castro,2:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+204,201,10/06/2022,2022,6,2:32,via publica,,,,arma impropia,,,,,,agresor,10/06/2022,,,,,,,,,otoño,,2:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+201,200,25/05/2022,2022,5,2:02,via publica,,,,arma impropia,Nicolás,Salgado,22,,Masculino,victima,25/05/2022,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,otoño,Nicolás Salgado,2:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+202,200,25/05/2022,2022,5,2:02,via publica,,,,arma impropia,,,,,,agresor,25/05/2022,,,,,,,,,otoño,,2:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+199,199,10/05/2022,2022,5,1:32,comercio,,,,arma impropia,Valentina,Ruiz,24,,Femenino,victima,10/05/2022,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,otoño,Valentina Ruiz,1:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+200,199,10/05/2022,2022,5,1:32,comercio,,,,arma impropia,,,,,,agresor,10/05/2022,,,,,,,,,otoño,,1:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+197,198,06/05/2022,2022,5,1:02,via publica,,,,arma impropia,Pedro,García,27,,Masculino,victima,06/05/2022,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,otoño,Pedro García,1:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+198,198,06/05/2022,2022,5,1:02,via publica,,,,arma impropia,,,,,,agresor,06/05/2022,,,,,,,,,otoño,,1:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+195,197,28/04/2022,2022,4,12:32,via publica,,,,arma de fuego,Paula,Cárdenas,30,,Femenino,victima,28/04/2022,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,otoño,Paula Cárdenas,12:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+196,197,28/04/2022,2022,4,12:32,via publica,,,,arma de fuego,,,,,,agresor,28/04/2022,,,,,,,,,otoño,,12:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+193,196,20/04/2022,2022,4,12:02,via publica,,,,arma de fuego,Sebastián,Herrera,34,,Masculino,victima,20/04/2022,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,otoño,Sebastián Herrera,12:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+194,196,20/04/2022,2022,4,12:02,via publica,,,,arma de fuego,,,,,,agresor,20/04/2022,,,,,,,,,otoño,,12:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+191,195,15/04/2022,2022,4,23:31,domicilio particular,,,,arma de fuego,Gabriela,Soto,22,,Femenino,victima,15/04/2022,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,otoño,Gabriela Soto,23:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+192,195,15/04/2022,2022,4,23:31,vivienda,,,,arma de fuego,,,,,,agresor,15/04/2022,,,,,,,,,otoño,,23:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+189,194,30/03/2022,2022,3,23:01,domicilio particular,,,,arma de fuego,Ricardo,Ríos,26,,Masculino,victima,30/03/2022,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,otoño,Ricardo Ríos,23:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+190,194,30/03/2022,2022,3,23:01,vivienda,,,,arma de fuego,,,,,,agresor,30/03/2022,,,,,,,,,otoño,,23:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+187,193,15/03/2022,2022,3,22:31,domicilio particular,,,,arma de fuego,Clara,Becerra,35,,Femenino,victima,15/03/2022,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,verano,Clara Becerra,22:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+188,193,15/03/2022,2022,3,22:31,vivienda,,,,arma de fuego,,,,,,agresor,15/03/2022,,,,,,,,,verano,,22:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+185,192,05/03/2022,2022,3,22:01,domicilio particular,,,,arma blanca,Carla,López,28,,Femenino,victima,05/03/2022,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,verano,Carla López,22:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+186,192,05/03/2022,2022,3,22:01,vivienda,,,,arma blanca,,,,,,agresor,05/03/2022,,,,,,,,,verano,,22:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+183,191,25/02/2022,2022,2,21:31,via publica,,,,arma blanca,Eduardo,Peña,33,,Masculino,victima,25/02/2022,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,verano,Eduardo Peña,21:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+184,191,25/02/2022,2022,2,21:31,via publica,,,,arma blanca,,,,,,agresor,25/02/2022,,,,,,,,,verano,,21:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+181,190,20/02/2022,2022,2,21:01,via publica,,,,arma blanca,Mariana,Cordero,30,,Femenino,victima,20/02/2022,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,verano,Mariana Cordero,21:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+182,190,20/02/2022,2022,2,21:01,via publica,,,,arma blanca,,,,,,agresor,20/02/2022,,,,,,,,,verano,,21:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+179,189,05/02/2022,2022,2,20:31,domicilio particular,,,,arma blanca,Gonzalo,Ramírez,32,,Masculino,victima,05/02/2022,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,verano,Gonzalo Ramírez,20:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+180,189,05/02/2022,2022,2,20:31,vivienda,,,,arma blanca,,,,,,agresor,05/02/2022,,,,,,,,,verano,,20:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+177,188,20/01/2022,2022,1,20:01,via publica,,,,arma blanca,Julián,León,29,,Masculino,victima,20/01/2022,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,verano,Julián León,20:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+178,188,20/01/2022,2022,1,20:01,via publica,,,,arma blanca,,,,,,agresor,20/01/2022,,,,,,,,,verano,,20:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+173,186,15/01/2022,2022,1,19:01,domicilio particular,,,,arma blanca,Iván,Mendoza,25,,Masculino,victima,15/01/2022,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,verano,Iván Mendoza,19:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+174,186,15/01/2022,2022,1,19:01,vivienda,,,,arma blanca,,,,,,agresor,15/01/2022,,,,,,,,,verano,,19:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+175,187,15/01/2022,2022,1,19:31,domicilio particular,,,,arma blanca,Adriana,Ramos,24,,Femenino,victima,15/01/2022,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,verano,Adriana Ramos,19:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+176,187,15/01/2022,2022,1,19:31,vivienda,,,,arma blanca,,,,,,agresor,15/01/2022,,,,,,,,,verano,,19:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+171,185,10/01/2022,2022,1,6:31,domicilio particular,,,,arma blanca,Delfina,Salazar,28,,Femenino,victima,10/01/2022,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,verano,Delfina Salazar,6:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+172,185,10/01/2022,2022,1,6:31,vivienda,,,,arma blanca,,,,,,agresor,10/01/2022,,,,,,,,,verano,,6:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+169,184,25/12/2021,2021,12,6:01,via publica,,,,arma blanca,Martín,Aguirre,27,,Masculino,victima,25/12/2021,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,verano,Martín Aguirre,6:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+170,184,25/12/2021,2021,12,6:01,via publica,,,,arma blanca,,,,,,agresor,25/12/2021,,,,,,,,,verano,,6:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+167,183,20/12/2021,2021,12,5:31,via publica,,,,arma blanca,Rosa,Herrera,30,,Femenino,victima,20/12/2021,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,primavera,Rosa Herrera,5:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+168,183,20/12/2021,2021,12,5:31,via publica,,,,arma blanca,,,,,,agresor,20/12/2021,,,,,,,,,primavera,,5:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+165,182,10/12/2021,2021,12,5:01,comercio,,,,arma blanca,Santiago,Castro,35,,Masculino,victima,10/12/2021,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,primavera,Santiago Castro,5:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+166,182,10/12/2021,2021,12,5:01,comercio,,,,arma blanca,,,,,,agresor,10/12/2021,,,,,,,,,primavera,,5:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+163,181,25/11/2021,2021,11,16:31,via publica,,,,arma blanca,Valeria,López,22,,Femenino,victima,25/11/2021,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,primavera,Valeria López,16:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+164,181,25/11/2021,2021,11,16:31,via publica,,,,arma blanca,,,,,,agresor,25/11/2021,,,,,,,,,primavera,,16:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+161,180,14/11/2021,2021,11,16:01,domicilio particular,,,,arma blanca,Gabriela,Vargas,26,,Femenino,victima,14/11/2021,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,primavera,Gabriela Vargas,16:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+162,180,14/11/2021,2021,11,16:01,vivienda,,,,arma blanca,,,,,,agresor,14/11/2021,,,,,,,,,primavera,,16:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+159,179,05/11/2021,2021,11,3:31,domicilio particular,,,,arma impropia,Oscar,Salgado,34,,Masculino,victima,05/11/2021,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,primavera,Oscar Salgado,3:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+160,179,05/11/2021,2021,11,3:31,vivienda,,,,arma impropia,,,,,,agresor,05/11/2021,,,,,,,,,primavera,,3:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+157,178,31/10/2021,2021,10,3:01,domicilio particular,,,,arma blanca,Renata,Mendoza,29,,Femenino,victima,31/10/2021,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,primavera,Renata Mendoza,3:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+158,178,31/10/2021,2021,10,3:01,vivienda,,,,arma blanca,,,,,,agresor,31/10/2021,,,,,,,,,primavera,,3:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+155,177,15/10/2021,2021,10,2:31,domicilio particular,,,,arma blanca,Esteban,Rojas,23,,Masculino,victima,15/10/2021,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,primavera,Esteban Rojas,2:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+156,177,15/10/2021,2021,10,2:31,vivienda,,,,arma blanca,,,,,,agresor,15/10/2021,,,,,,,,,primavera,,2:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+153,176,05/10/2021,2021,10,2:01,domicilio particular,,,,arma blanca,Jimena,Pérez,27,,Masculino,victima,05/10/2021,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,primavera,Jimena Pérez,2:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+154,176,05/10/2021,2021,10,2:01,vivienda,,,,arma blanca,,,,,,agresor,05/10/2021,,,,,,,,,primavera,,2:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+151,175,20/09/2021,2021,9,13:31,domicilio particular,,,,arma blanca,Fernando,Díaz,30,,Masculino,victima,20/09/2021,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Fernando Díaz,13:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+152,175,20/09/2021,2021,9,13:31,vivienda,,,,arma blanca,,,,,,agresor,20/09/2021,,,,,,,,,invierno,,13:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+149,174,15/09/2021,2021,9,13:01,via publica,,,,arma impropia,Teresa,Valenzuela,28,,Femenino,victima,15/09/2021,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Teresa Valenzuela,13:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+150,174,15/09/2021,2021,9,13:01,via publica,,,,arma impropia,,,,,,agresor,15/09/2021,,,,,,,,,invierno,,13:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+147,173,09/09/2021,2021,9,12:31,via publica,,,,arma impropia,Felipe,Cárdenas,31,,Masculino,victima,09/09/2021,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,invierno,Felipe Cárdenas,12:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+148,173,09/09/2021,2021,9,12:31,via publica,,,,arma impropia,,,,,,agresor,09/09/2021,,,,,,,,,invierno,,12:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+145,172,24/08/2021,2021,8,12:01,via publica,,,,arma impropia,Laura,Torres,22,,Femenino,victima,24/08/2021,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Laura Torres,12:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+146,172,24/08/2021,2021,8,12:01,via publica,,,,arma impropia,,,,,,agresor,24/08/2021,,,,,,,,,invierno,,12:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+143,171,15/08/2021,2021,8,11:31,via publica,,,,arma impropia,Javier,Ortega,35,,Masculino,victima,15/08/2021,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,invierno,Javier Ortega,11:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+144,171,15/08/2021,2021,8,11:31,via publica,,,,arma impropia,,,,,,agresor,15/08/2021,,,,,,,,,invierno,,11:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+141,170,10/08/2021,2021,8,11:01,via publica,,,,arma impropia,Clara,Morales,26,,Femenino,victima,10/08/2021,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,invierno,Clara Morales,11:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+142,170,10/08/2021,2021,8,11:01,via publica,,,,arma impropia,,,,,,agresor,10/08/2021,,,,,,,,,invierno,,11:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+139,169,05/08/2021,2021,8,10:31,via publica,,,,arma impropia,Valentina,Aguayo,33,,Femenino,victima,05/08/2021,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Valentina Aguayo,10:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+140,169,05/08/2021,2021,8,10:31,via publica,,,,arma impropia,,,,,,agresor,05/08/2021,,,,,,,,,invierno,,10:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+137,168,28/07/2021,2021,7,10:01,via publica,,,,arma impropia,Nicolás,Jiménez,21,,Masculino,victima,28/07/2021,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,invierno,Nicolás Jiménez,10:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+138,168,28/07/2021,2021,7,10:01,via publica,,,,arma impropia,,,,,,agresor,28/07/2021,,,,,,,,,invierno,,10:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+135,167,15/07/2021,2021,7,9:31,via publica,,,,arma impropia,Mariana,León,30,,Femenino,victima,15/07/2021,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,invierno,Mariana León,9:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+136,167,15/07/2021,2021,7,9:31,via publica,,,,arma impropia,,,,,,agresor,15/07/2021,,,,,,,,,invierno,,9:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+133,166,10/07/2021,2021,7,9:01,via publica,,,,arma impropia,Camila,Castro,28,,Femenino,victima,10/07/2021,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,invierno,Camila Castro,9:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+134,166,10/07/2021,2021,7,9:01,via publica,,,,arma impropia,,,,,,agresor,10/07/2021,,,,,,,,,invierno,,9:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+131,165,30/06/2021,2021,6,8:31,via publica,,,,arma blanca,Daniel,Díaz,34,,Masculino,victima,30/06/2021,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Daniel Díaz,8:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+132,165,30/06/2021,2021,6,8:31,via publica,,,,arma blanca,,,,,,agresor,30/06/2021,,,,,,,,,invierno,,8:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+129,164,25/06/2021,2021,6,8:01,domicilio particular,,,,arma blanca,Sofía,Pineda,22,,Femenino,victima,25/06/2021,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,invierno,Sofía Pineda,8:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+130,164,25/06/2021,2021,6,8:01,vivienda,,,,arma blanca,,,,,,agresor,25/06/2021,,,,,,,,,invierno,,8:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+127,163,20/06/2021,2021,6,7:31,domicilio particular,,,,arma impropia,Tomás,González,29,,Masculino,victima,20/06/2021,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,otoño,Tomás González,7:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+128,163,20/06/2021,2021,6,7:31,vivienda,,,,arma impropia,,,,,,agresor,20/06/2021,,,,,,,,,otoño,,7:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+125,162,15/06/2021,2021,6,7:01,domicilio particular,,,,arma blanca,Isabel,Romero,26,,Femenino,victima,15/06/2021,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,otoño,Isabel Romero,7:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+126,162,15/06/2021,2021,6,7:01,vivienda,,,,arma blanca,,,,,,agresor,15/06/2021,,,,,,,,,otoño,,7:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+123,161,25/05/2021,2021,5,6:31,via publica,,,,arma blanca,Pedro,Sánchez,35,,Masculino,victima,25/05/2021,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,otoño,Pedro Sánchez,6:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+124,161,25/05/2021,2021,5,6:31,via publica,,,,arma blanca,,,,,,agresor,25/05/2021,,,,,,,,,otoño,,6:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+121,160,17/05/2021,2021,5,6:01,comercio,,,,arma blanca,Natalia,Salas,24,,Femenino,victima,17/05/2021,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,otoño,Natalia Salas,6:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+122,160,17/05/2021,2021,5,6:01,comercio,,,,arma blanca,,,,,,agresor,17/05/2021,,,,,,,,,otoño,,6:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+119,159,10/05/2021,2021,5,5:31,comercio,,,,arma blanca,Gonzalo,Aguirre,27,,Masculino,victima,10/05/2021,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,otoño,Gonzalo Aguirre,5:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+120,159,10/05/2021,2021,5,5:31,comercio,,,,arma blanca,,,,,,agresor,10/05/2021,,,,,,,,,otoño,,5:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+117,158,05/05/2021,2021,5,5:01,comercio,,,,arma blanca,Paula,Ortega,30,,Femenino,victima,05/05/2021,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,otoño,Paula Ortega,5:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+118,158,05/05/2021,2021,5,5:01,comercio,,,,arma blanca,,,,,,agresor,05/05/2021,,,,,,,,,otoño,,5:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+115,157,30/04/2021,2021,4,4:31,comercio,,,,arma blanca,Sebastián,Cordero,32,,Masculino,victima,30/04/2021,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,otoño,Sebastián Cordero,4:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+116,157,30/04/2021,2021,4,4:31,comercio,,,,arma blanca,,,,,,agresor,30/04/2021,,,,,,,,,otoño,,4:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+113,156,25/04/2021,2021,4,4:01,comercio,,,,arma blanca,Gabriela,Morales,23,,Femenino,victima,25/04/2021,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Gabriela Morales,4:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+114,156,25/04/2021,2021,4,4:01,comercio,,,,arma blanca,,,,,,agresor,25/04/2021,,,,,,,,,otoño,,4:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+111,155,20/04/2021,2021,4,3:31,via publica,,,,arma blanca,Ángel,Mendoza,25,,Masculino,victima,20/04/2021,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Ángel Mendoza,3:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+112,155,20/04/2021,2021,4,3:31,via publica,,,,arma blanca,,,,,,agresor,20/04/2021,,,,,,,,,otoño,,3:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+109,154,05/04/2021,2021,4,3:01,via publica,,,,arma blanca,Valeria,Jiménez,28,,Femenino,victima,05/04/2021,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Valeria Jiménez,3:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+110,154,05/04/2021,2021,4,3:01,via publica,,,,arma blanca,,,,,,agresor,05/04/2021,,,,,,,,,otoño,,3:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+107,153,30/03/2021,2021,3,2:31,via publica,,,,arma blanca,Julián,Ramírez,34,,Masculino,victima,30/03/2021,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Julián Ramírez,2:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+108,153,30/03/2021,2021,3,2:31,via publica,,,,arma blanca,,,,,,agresor,30/03/2021,,,,,,,,,otoño,,2:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+105,152,22/03/2021,2021,3,2:01,via publica,,,,arma blanca,Carla,Vargas,26,,Femenino,victima,22/03/2021,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Carla Vargas,2:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+106,152,22/03/2021,2021,3,2:01,via publica,,,,arma blanca,,,,,,agresor,22/03/2021,,,,,,,,,otoño,,2:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+103,151,18/03/2021,2021,3,1:31,domicilio particular,,,,arma blanca,Eduardo,Herrera,29,,Masculino,victima,18/03/2021,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,verano,Eduardo Herrera,1:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+104,151,18/03/2021,2021,3,1:31,vivienda,,,,arma blanca,,,,,,agresor,18/03/2021,,,,,,,,,verano,,1:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+101,150,08/03/2021,2021,3,1:01,domicilio particular,,,,arma blanca,Mariana,Salazar,30,,Femenino,victima,08/03/2021,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Mariana Salazar,1:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+102,150,08/03/2021,2021,3,1:01,vivienda,,,,arma blanca,,,,,,agresor,08/03/2021,,,,,,,,,verano,,1:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+99,149,22/02/2021,2021,2,12:31,comercio,,,,arma blanca,Cristian,Torres,21,,Masculino,victima,22/02/2021,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Cristian Torres,12:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+100,149,22/02/2021,2021,2,12:31,comercio,,,,arma blanca,,,,,,agresor,22/02/2021,,,,,,,,,verano,,12:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+97,148,12/02/2021,2021,2,12:01,domicilio particular,,,,arma blanca,Solange,Martínez,33,,Masculino,victima,12/02/2021,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Solange Martínez,12:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+98,148,12/02/2021,2021,2,12:01,vivienda,,,,arma blanca,,,,,,agresor,12/02/2021,,,,,,,,,verano,,12:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+95,147,05/02/2021,2021,2,23:30,via publica,,,,arma blanca,Enrique,Núñez,22,,Masculino,victima,05/02/2021,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Enrique Núñez,23:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+96,147,05/02/2021,2021,2,23:30,via publica,,,,arma blanca,,,,,,agresor,05/02/2021,,,,,,,,,verano,,23:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+93,146,30/01/2021,2021,1,23:00,via publica,,,,arma blanca,Teresa,Castro,27,,Femenino,victima,30/01/2021,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Teresa Castro,23:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+94,146,30/01/2021,2021,1,23:00,via publica,,,,arma blanca,,,,,,agresor,30/01/2021,,,,,,,,,verano,,23:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+91,145,25/01/2021,2021,1,22:30,comercio,,,,arma blanca,Manuel,Rojas,35,,Masculino,victima,25/01/2021,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Manuel Rojas,22:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+92,145,25/01/2021,2021,1,22:30,comercio,,,,arma blanca,,,,,,agresor,25/01/2021,,,,,,,,,verano,,22:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+89,144,18/01/2021,2021,1,22:00,via publica,,,,arma blanca,Clara,Rodríguez,28,,Femenino,victima,18/01/2021,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Clara Rodríguez,22:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+90,144,18/01/2021,2021,1,22:00,via publica,,,,arma blanca,,,,,,agresor,18/01/2021,,,,,,,,,verano,,22:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+87,143,01/01/2021,2021,1,21:30,via publica,,,,arma blanca,Gonzalo,Ortega,29,,Masculino,victima,01/01/2021,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Gonzalo Ortega,21:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+88,143,01/01/2021,2021,1,21:30,via publica,,,,arma blanca,,,,,,agresor,01/01/2021,,,,,,,,,verano,,21:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+85,142,29/12/2020,2020,12,21:00,comercio,,,,arma blanca,Julián,Castro,24,,Masculino,victima,29/12/2020,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Julián Castro,21:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+86,142,29/12/2020,2020,12,21:00,comercio,,,,arma blanca,,,,,,agresor,29/12/2020,,,,,,,,,verano,,21:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+83,141,20/12/2020,2020,12,20:30,comercio,,,,arma blanca,Adriana,Medina,31,,Femenino,victima,20/12/2020,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,primavera,Adriana Medina,20:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+84,141,20/12/2020,2020,12,20:30,comercio,,,,arma blanca,,,,,,agresor,20/12/2020,,,,,,,,,primavera,,20:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+81,140,12/12/2020,2020,12,20:00,via publica,,,,arma blanca,Iván,Salgado,22,,Masculino,victima,12/12/2020,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,primavera,Iván Salgado,20:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+82,140,12/12/2020,2020,12,20:00,via publica,,,,arma blanca,,,,,,agresor,12/12/2020,,,,,,,,,primavera,,20:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+79,139,30/11/2020,2020,11,19:30,via publica,,,,arma blanca,Delfina,Vera,26,,Femenino,victima,30/11/2020,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,primavera,Delfina Vera,19:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+80,139,30/11/2020,2020,11,19:30,via publica,,,,arma blanca,,,,,,agresor,30/11/2020,,,,,,,,,primavera,,19:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+77,138,28/11/2020,2020,11,19:00,comercio,,,,arma blanca,Martín,Aguayo,35,,Masculino,victima,28/11/2020,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,primavera,Martín Aguayo,19:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+78,138,28/11/2020,2020,11,19:00,comercio,,,,arma blanca,,,,,,agresor,28/11/2020,,,,,,,,,primavera,,19:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+75,137,20/11/2020,2020,11,6:30,via publica,,,,arma blanca,Jimena,Ríos,29,,Masculino,victima,20/11/2020,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,primavera,Jimena Ríos,6:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+76,137,20/11/2020,2020,11,6:30,via publica,,,,arma blanca,,,,,,agresor,20/11/2020,,,,,,,,,primavera,,6:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+73,136,11/11/2020,2020,11,6:00,via publica,,,,arma blanca,Gonzalo,Silva,27,,Masculino,victima,11/11/2020,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,primavera,Gonzalo Silva,6:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+74,136,11/11/2020,2020,11,6:00,via publica,,,,arma blanca,,,,,,agresor,11/11/2020,,,,,,,,,primavera,,6:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+71,135,30/10/2020,2020,10,5:30,via publica,,,,arma blanca,Rosa,López,30,,Femenino,victima,30/10/2020,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,primavera,Rosa López,5:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+72,135,30/10/2020,2020,10,5:30,via publica,,,,arma blanca,,,,,,agresor,30/10/2020,,,,,,,,,primavera,,5:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+69,134,25/10/2020,2020,10,5:00,comercio,,,,arma blanca,Santiago,León,32,,Masculino,victima,25/10/2020,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,primavera,Santiago León,5:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+70,134,25/10/2020,2020,10,5:00,comercio,,,,arma blanca,,,,,,agresor,25/10/2020,,,,,,,,,primavera,,5:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+67,133,20/10/2020,2020,10,4:30,via publica,,,,arma de fuego,Natalia,Cárdenas,23,,Femenino,victima,20/10/2020,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,primavera,Natalia Cárdenas,4:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+68,133,20/10/2020,2020,10,4:30,via publica,,,,arma de fuego,,,,,,agresor,20/10/2020,,,,,,,,,primavera,,4:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+65,132,18/10/2020,2020,10,4:00,domicilio particular,,,,arma de fuego,Felipe,Torres,25,,Masculino,victima,18/10/2020,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,primavera,Felipe Torres,4:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+66,132,18/10/2020,2020,10,4:00,vivienda,,,,arma de fuego,,,,,,agresor,18/10/2020,,,,,,,,,primavera,,4:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+63,131,15/09/2020,2020,9,3:30,domicilio particular,,,,arma de fuego,Valeria,Maldonado,28,,Femenino,victima,15/09/2020,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,invierno,Valeria Maldonado,3:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+64,131,15/09/2020,2020,9,3:30,vivienda,,,,arma de fuego,,,,,,agresor,15/09/2020,,,,,,,,,invierno,,3:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+61,130,10/09/2020,2020,9,3:00,comercio,,,,arma de fuego,Hugo,Jiménez,34,,Masculino,victima,10/09/2020,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,invierno,Hugo Jiménez,3:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+62,130,10/09/2020,2020,9,3:00,comercio,,,,arma de fuego,,,,,,agresor,10/09/2020,,,,,,,,,invierno,,3:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+59,129,03/09/2020,2020,9,2:30,domicilio particular,,,,arma de fuego,Camila,Becerra,26,,Femenino,victima,03/09/2020,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,invierno,Camila Becerra,2:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+60,129,03/09/2020,2020,9,2:30,vivienda,,,,arma de fuego,,,,,,agresor,03/09/2020,,,,,,,,,invierno,,2:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+57,128,25/08/2020,2020,8,2:00,domicilio particular,,,,arma de fuego,Esteban,Castro,29,,Masculino,victima,25/08/2020,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Esteban Castro,2:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+58,128,25/08/2020,2020,8,2:00,vivienda,,,,arma de fuego,,,,,,agresor,25/08/2020,,,,,,,,,invierno,,2:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+55,127,20/08/2020,2020,8,13:30,domicilio particular,,,,arma de fuego,Renata,Salas,21,,Femenino,victima,20/08/2020,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Renata Salas,13:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+56,127,20/08/2020,2020,8,13:30,vivienda,,,,arma de fuego,,,,,,agresor,20/08/2020,,,,,,,,,invierno,,13:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+53,126,14/08/2020,2020,8,13:00,comercio,,,,arma de fuego,Oscar,Morales,33,,Masculino,victima,14/08/2020,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Oscar Morales,13:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+54,126,14/08/2020,2020,8,13:00,comercio,,,,arma de fuego,,,,,,agresor,14/08/2020,,,,,,,,,invierno,,13:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+51,125,30/07/2020,2020,7,12:30,comercio,,,,arma de fuego,Isabela,Valenzuela,24,,Femenino,victima,30/07/2020,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Isabela Valenzuela,12:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+52,125,30/07/2020,2020,7,12:30,comercio,,,,arma de fuego,,,,,,agresor,30/07/2020,,,,,,,,,invierno,,12:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+49,124,25/07/2020,2020,7,12:00,via publica,,,,arma de fuego,Cristian,Soto,30,,Masculino,victima,25/07/2020,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Cristian Soto,12:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+50,124,25/07/2020,2020,7,12:00,via publica,,,,arma de fuego,,,,,,agresor,25/07/2020,,,,,,,,,invierno,,12:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+47,123,18/07/2020,2020,7,11:30,comercio,,,,arma impropia,Lucía,Pineda,27,,Femenino,victima,18/07/2020,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Lucía Pineda,11:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+48,123,18/07/2020,2020,7,11:30,comercio,,,,arma impropia,,,,,,agresor,18/07/2020,,,,,,,,,invierno,,11:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+45,122,05/07/2020,2020,7,11:00,via publica,,,,arma impropia,Alberto,Cordero,35,,Masculino,victima,05/07/2020,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Alberto Cordero,11:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+46,122,05/07/2020,2020,7,11:00,via publica,,,,arma impropia,,,,,,agresor,05/07/2020,,,,,,,,,invierno,,11:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+43,121,18/06/2020,2020,6,10:30,via publica,,,,arma impropia,Juliana,Peña,22,,Femenino,victima,18/06/2020,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,otoño,Juliana Peña,10:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+44,121,18/06/2020,2020,6,10:30,via publica,,,,arma impropia,,,,,,agresor,18/06/2020,,,,,,,,,otoño,,10:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+41,120,15/06/2020,2020,6,10:00,domicilio particular,,,,arma impropia,Ricardo,Salazar,26,,Masculino,victima,15/06/2020,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,otoño,Ricardo Salazar,10:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+42,120,15/06/2020,2020,6,10:00,vivienda,,,,arma impropia,,,,,,agresor,15/06/2020,,,,,,,,,otoño,,10:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+39,119,12/06/2020,2020,6,9:30,domicilio particular,,,,arma impropia,Teresa,Aguirre,31,,Femenino,victima,12/06/2020,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,otoño,Teresa Aguirre,9:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+40,119,12/06/2020,2020,6,9:30,vivienda,,,,arma impropia,,,,,,agresor,12/06/2020,,,,,,,,,otoño,,9:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+37,118,05/06/2020,2020,6,9:00,domicilio particular,,,,arma impropia,Samuel,Mendoza,29,,Masculino,victima,05/06/2020,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Samuel Mendoza,9:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+38,118,05/06/2020,2020,6,9:00,vivienda,,,,arma impropia,,,,,,agresor,05/06/2020,,,,,,,,,otoño,,9:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+35,117,30/05/2020,2020,5,8:30,domicilio particular,,,,arma de fuego,Mariana,Romero,28,,Femenino,victima,30/05/2020,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Mariana Romero,8:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+36,117,30/05/2020,2020,5,8:30,vivienda,,,,arma de fuego,,,,,,agresor,30/05/2020,,,,,,,,,otoño,,8:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+33,116,22/05/2020,2020,5,8:00,domicilio particular,,,,arma de fuego,Nicolás,Ortega,32,,Masculino,victima,22/05/2020,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Nicolás Ortega,8:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+34,116,22/05/2020,2020,5,8:00,vivienda,,,,arma de fuego,,,,,,agresor,22/05/2020,,,,,,,,,otoño,,8:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+31,115,20/05/2020,2020,5,7:30,via publica,,,,arma de fuego,Gabriela,Ruiz,23,,Femenino,victima,20/05/2020,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Gabriela Ruiz,7:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+32,115,20/05/2020,2020,5,7:30,via publica,,,,arma de fuego,,,,,,agresor,20/05/2020,,,,,,,,,otoño,,7:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+29,114,15/05/2020,2020,5,7:00,via publica,,,,arma de fuego,Diego,Vargas,25,,Masculino,victima,15/05/2020,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Diego Vargas,7:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+30,114,15/05/2020,2020,5,7:00,via publica,,,,arma de fuego,,,,,,agresor,15/05/2020,,,,,,,,,otoño,,7:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+27,113,22/04/2020,2020,4,6:30,via publica,,,,arma de fuego,Paula,Jiménez,30,,Femenino,victima,22/04/2020,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Paula Jiménez,6:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+28,113,22/04/2020,2020,4,6:30,via publica,,,,arma de fuego,,,,,,agresor,22/04/2020,,,,,,,,,otoño,,6:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+25,112,18/04/2020,2020,4,6:00,comercio,,,,arma de fuego,Fernando,Ramírez,34,,Masculino,victima,18/04/2020,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Fernando Ramírez,6:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+26,112,18/04/2020,2020,4,6:00,comercio,,,,arma de fuego,,,,,,agresor,18/04/2020,,,,,,,,,otoño,,6:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+23,111,15/04/2020,2020,4,5:30,via publica,,,,arma de fuego,Valentina,Castro,21,,Femenino,victima,15/04/2020,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Valentina Castro,5:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+24,111,15/04/2020,2020,4,5:30,via publica,,,,arma de fuego,,,,,,agresor,15/04/2020,,,,,,,,,otoño,,5:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+21,110,10/04/2020,2020,4,5:00,via publica,,,,arma de fuego,Andrés,Morales,33,,Masculino,victima,10/04/2020,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Andrés Morales,5:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+22,110,10/04/2020,2020,4,5:00,via publica,,,,arma de fuego,,,,,,agresor,10/04/2020,,,,,,,,,otoño,,5:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+19,109,28/03/2020,2020,3,4:30,comercio,,,,arma de fuego,Clara,Herrera,26,,Femenino,victima,28/03/2020,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Clara Herrera,4:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+20,109,28/03/2020,2020,3,4:30,comercio,,,,arma de fuego,,,,,,agresor,28/03/2020,,,,,,,,,otoño,,4:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+17,108,25/03/2020,2020,3,4:00,via publica,,,,arma de fuego,Miguel,Díaz,29,,Masculino,victima,25/03/2020,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Miguel Díaz,4:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+18,108,25/03/2020,2020,3,4:00,via publica,,,,arma de fuego,,,,,,agresor,25/03/2020,,,,,,,,,otoño,,4:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+15,107,12/03/2020,2020,3,3:30,comercio,,,,arma de fuego,Sofía,Torres,24,,Femenino,victima,12/03/2020,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Sofía Torres,3:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+16,107,12/03/2020,2020,3,3:30,comercio,,,,arma de fuego,,,,,,agresor,12/03/2020,,,,,,,,,verano,,3:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+13,106,05/03/2020,2020,3,3:00,via publica,,,,arma impropia,Javier,Fernández,31,,Masculino,victima,05/03/2020,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Javier Fernández,3:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+14,106,05/03/2020,2020,3,3:00,via publica,,,,arma impropia,,,,,,agresor,05/03/2020,,,,,,,,,verano,,3:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+11,105,28/02/2020,2020,2,2:30,via publica,,,,arma de fuego,Laura,López,27,,Femenino,victima,28/02/2020,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Laura López,2:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+12,105,28/02/2020,2020,2,2:30,via publica,,,,arma de fuego,,,,,,agresor,28/02/2020,,,,,,,,,verano,,2:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+9,104,22/02/2020,2020,2,2:00,comercio,,,,arma de fuego,Carlos,Sánchez,35,,Masculino,victima,22/02/2020,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Carlos Sánchez,2:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+10,104,22/02/2020,2020,2,2:00,comercio,,,,arma de fuego,,,,,,agresor,22/02/2020,,,,,,,,,verano,,2:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+7,103,18/02/2020,2020,2,1:30,via publica,,,,arma de fuego,Ana,Martínez,28,,Femenino,victima,18/02/2020,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,verano,Ana Martínez,1:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+8,103,18/02/2020,2020,2,1:30,via publica,,,,arma de fuego,,,,,,agresor,18/02/2020,,,,,,,,,verano,,1:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+5,102,10/02/2020,2020,2,1:00,via publica,,,,arma de fuego,Luis,Rodríguez,22,,Masculino,victima,10/02/2020,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,verano,Luis Rodríguez,1:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+6,102,10/02/2020,2020,2,1:00,via publica,,,,arma de fuego,,,,,,agresor,10/02/2020,,,,,,,,,verano,,1:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+3,101,12/01/2020,2020,1,12:30,via publica,,,,arma de fuego,María,Gómez,30,,Femenino,victima,12/01/2020,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,María Gómez,12:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+4,101,12/01/2020,2020,1,12:30,via publica,,,,arma de fuego,,,,,,agresor,12/01/2020,,,,,,,,,verano,,12:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+1,100,08/01/2020,2020,1,12:00,domicilio particular,,,calles,arma de fuego,Juan,Pérez,25,,Masculino,victima,08/01/2020,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,verano,Juan Pérez,12:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+2,100,08/01/2020,2020,1,12:00,vivienda,,,calles,arma de fuego,,,,,,agresor,08/01/2020,,,,,,,,,verano,,12:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+521,160,25/12/2019,2019,12,20:30,comercio,,,,arma blanca,,,,,,victima,25/12/2019,,,,,,,,,primavera,,20:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+522,160,25/12/2019,2019,12,20:30,comercio,,,,arma blanca,,,,,,agresor,25/12/2019,,,,,,,,,primavera,,20:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+519,159,17/12/2019,2019,12,20:30,comercio,,,,arma blanca,Adriana,Medina,31,,Femenino,victima,17/12/2019,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,primavera,Adriana Medina,20:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+520,159,17/12/2019,2019,12,20:30,comercio,,,,arma blanca,Adriana,Medina,31,,Femenino,agresor,17/12/2019,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,primavera,Adriana Medina,20:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+517,158,10/12/2019,2019,12,20:00,via publica,,,,arma blanca,,,,,,victima,10/12/2019,,,,,,,,,primavera,,20:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+518,158,10/12/2019,2019,12,20:00,via publica,,,,arma blanca,,,,,,agresor,10/12/2019,,,,,,,,,primavera,,20:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+515,157,03/12/2019,2019,12,20:00,via publica,,,,arma blanca,Iván,Salgado,22,,Masculino,victima,03/12/2019,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,primavera,Iván Salgado,20:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+516,157,03/12/2019,2019,12,20:00,via publica,,,,arma blanca,Iván,Salgado,22,,Masculino,agresor,03/12/2019,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,primavera,Iván Salgado,20:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+513,156,28/11/2019,2019,11,19:30,via publica,,,,arma blanca,,,,,,victima,28/11/2019,,,,,,,,,primavera,,19:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+514,156,28/11/2019,2019,11,19:30,via publica,,,,arma blanca,,,,,,agresor,28/11/2019,,,,,,,,,primavera,,19:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+511,155,20/11/2019,2019,11,19:30,via publica,,,,arma blanca,Delfina,Vera,26,,Femenino,victima,20/11/2019,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,primavera,Delfina Vera,19:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+512,155,20/11/2019,2019,11,19:30,via publica,,,,arma blanca,Delfina,Vera,26,,Femenino,agresor,20/11/2019,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,primavera,Delfina Vera,19:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+509,154,11/11/2019,2019,11,19:00,comercio,,,,arma blanca,,,,,,victima,11/11/2019,,,,,,,,,primavera,,19:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+510,154,11/11/2019,2019,11,19:00,comercio,,,,arma blanca,,,,,,agresor,11/11/2019,,,,,,,,,primavera,,19:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+507,153,04/11/2019,2019,11,19:00,comercio,,,,arma blanca,Martín,Aguayo,35,,Masculino,victima,04/11/2019,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,primavera,Martín Aguayo,19:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+508,153,04/11/2019,2019,11,19:00,comercio,,,,arma blanca,Martín,Aguayo,35,,Masculino,agresor,04/11/2019,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,primavera,Martín Aguayo,19:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+505,152,29/10/2019,2019,10,5:30,via publica,,,,arma blanca,,,,,,victima,29/10/2019,,,,,,,,,primavera,,5:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+506,152,29/10/2019,2019,10,5:30,via publica,,,,arma blanca,,,,,,agresor,29/10/2019,,,,,,,,,primavera,,5:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+503,151,16/10/2019,2019,10,4:00,vivienda,,,,arma de fuego,,,,,,victima,16/10/2019,,,,,,,,,primavera,,4:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+504,151,16/10/2019,2019,10,4:00,vivienda,,,,arma de fuego,,,,,,agresor,16/10/2019,,,,,,,,,primavera,,4:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+501,150,10/10/2019,2019,10,4:00,domicilio particular,,,,arma de fuego,Felipe,Torres,25,,Masculino,victima,10/10/2019,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,primavera,Felipe Torres,4:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+502,150,10/10/2019,2019,10,4:00,domicilio particular,,,,arma de fuego,Felipe,Torres,25,,Masculino,agresor,10/10/2019,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,primavera,Felipe Torres,4:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+499,149,23/09/2019,2019,9,3:30,vivienda,,,,arma de fuego,,,,,,victima,23/09/2019,,,,,,,,,invierno,,3:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+500,149,23/09/2019,2019,9,3:30,vivienda,,,,arma de fuego,,,,,,agresor,23/09/2019,,,,,,,,,invierno,,3:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+497,148,07/09/2019,2019,9,3:30,domicilio particular,,,,arma de fuego,Valeria,Maldonado,28,,Femenino,victima,07/09/2019,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,invierno,Valeria Maldonado,3:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+498,148,07/09/2019,2019,9,3:30,domicilio particular,,,,arma de fuego,Valeria,Maldonado,28,,Femenino,agresor,07/09/2019,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,invierno,Valeria Maldonado,3:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+495,147,30/08/2019,2019,8,13:00,comercio,,,,arma de fuego,,,,,,victima,30/08/2019,,,,,,,,,invierno,,13:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+496,147,30/08/2019,2019,8,13:00,comercio,,,,arma de fuego,,,,,,agresor,30/08/2019,,,,,,,,,invierno,,13:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+493,146,14/08/2019,2019,8,13:00,comercio,,,,arma de fuego,Oscar,Morales,33,,Masculino,victima,14/08/2019,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Oscar Morales,13:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+494,146,14/08/2019,2019,8,13:00,comercio,,,,arma de fuego,Oscar,Morales,33,,Masculino,agresor,14/08/2019,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Oscar Morales,13:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+491,145,26/07/2019,2019,7,12:30,comercio,,,,arma de fuego,,,,,,victima,26/07/2019,,,,,,,,,invierno,,12:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+492,145,26/07/2019,2019,7,12:30,comercio,,,,arma de fuego,,,,,,agresor,26/07/2019,,,,,,,,,invierno,,12:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+489,144,16/07/2019,2019,7,12:30,comercio,,,,arma de fuego,Isabela,Valenzuela,24,,Femenino,victima,16/07/2019,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Isabela Valenzuela,12:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+490,144,16/07/2019,2019,7,12:30,comercio,,,,arma de fuego,Isabela,Valenzuela,24,,Femenino,agresor,16/07/2019,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Isabela Valenzuela,12:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+487,143,22/05/2019,2019,5,8:30,vivienda,,,,arma de fuego,,,,,,victima,22/05/2019,,,,,,,,,otoño,,8:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+488,143,22/05/2019,2019,5,8:30,vivienda,,,,arma de fuego,,,,,,agresor,22/05/2019,,,,,,,,,otoño,,8:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+485,142,15/05/2019,2019,5,7:00,via publica,,,,arma de fuego,Diego,Vargas,25,,Masculino,victima,15/05/2019,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Diego Vargas,7:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+486,142,15/05/2019,2019,5,7:00,via publica,,,,arma de fuego,Diego,Vargas,25,,Masculino,agresor,15/05/2019,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Diego Vargas,7:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+483,141,06/04/2019,2019,4,5:00,via publica,,,,arma de fuego,Andrés,Morales,33,,Masculino,victima,06/04/2019,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Andrés Morales,5:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+484,141,06/04/2019,2019,4,5:00,via publica,,,,arma de fuego,Andrés,Morales,33,,Masculino,agresor,06/04/2019,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Andrés Morales,5:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+481,140,27/03/2019,2019,3,3:30,comercio,,,,arma de fuego,,,,,,victima,27/03/2019,,,,,,,,,verano,,3:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+482,140,27/03/2019,2019,3,3:30,comercio,,,,arma de fuego,,,,,,agresor,27/03/2019,,,,,,,,,verano,,3:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+479,139,19/03/2019,2019,3,3:30,comercio,,,,arma de fuego,Sofía,Torres,24,,Femenino,victima,19/03/2019,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Sofía Torres,3:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+480,139,19/03/2019,2019,3,3:30,comercio,,,,arma de fuego,Sofía,Torres,24,,Femenino,agresor,19/03/2019,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Sofía Torres,3:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+477,138,11/03/2019,2019,3,3:00,via publica,,,,arma impropia,,,,,,victima,11/03/2019,,,,,,,,,verano,,3:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+478,138,11/03/2019,2019,3,3:00,via publica,,,,arma impropia,,,,,,agresor,11/03/2019,,,,,,,,,verano,,3:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+475,137,05/03/2019,2019,3,3:00,via publica,,,,arma impropia,Javier,Fernández,31,,Masculino,victima,05/03/2019,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Javier Fernández,3:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+476,137,05/03/2019,2019,3,3:00,via publica,,,,arma impropia,Javier,Fernández,31,,Masculino,agresor,05/03/2019,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Javier Fernández,3:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+473,136,27/02/2019,2019,2,1:00,via publica,,,,arma de fuego,,,,,,victima,27/02/2019,,,,,,,,,verano,,1:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+474,136,27/02/2019,2019,2,1:00,via publica,,,,arma de fuego,,,,,,agresor,27/02/2019,,,,,,,,,verano,,1:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+471,135,15/02/2019,2019,2,1:00,via publica,,,,arma de fuego,Luis,Rodríguez,22,,Masculino,victima,15/02/2019,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,verano,Luis Rodríguez,1:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+472,135,15/02/2019,2019,2,1:00,via publica,,,,arma de fuego,Luis,Rodríguez,22,,Masculino,agresor,15/02/2019,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,verano,Luis Rodríguez,1:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+469,134,27/01/2019,2019,1,12:30,via publica,,,,arma de fuego,,,,,,victima,27/01/2019,,,,,,,,,verano,,12:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+470,134,27/01/2019,2019,1,12:30,via publica,,,,arma de fuego,,,,,,agresor,27/01/2019,,,,,,,,,verano,,12:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+467,133,18/01/2019,2019,1,12:30,via publica,,,,arma de fuego,María,Gómez,30,,Femenino,victima,18/01/2019,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,María Gómez,12:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+468,133,18/01/2019,2019,1,12:30,via publica,,,,arma de fuego,María,Gómez,30,,Femenino,agresor,18/01/2019,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,María Gómez,12:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+465,132,12/01/2019,2019,1,12:00,vivienda,,,calles,arma de fuego,,,,,,victima,12/01/2019,,,,,,,,,verano,,12:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+466,132,12/01/2019,2019,1,12:00,vivienda,,,calles,arma de fuego,,,,,,agresor,12/01/2019,,,,,,,,,verano,,12:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+463,131,03/01/2019,2019,1,12:00,domicilio particular,,,calles,arma de fuego,Juan,Pérez,25,,Masculino,victima,03/01/2019,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,verano,Juan Pérez,12:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+464,131,03/01/2019,2019,1,12:00,domicilio particular,,,calles,arma de fuego,Juan,Pérez,25,,Masculino,agresor,03/01/2019,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,verano,Juan Pérez,12:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+661,230,23/12/2018,2018,12,,,,,,,,,,,,victima,23/12/2018,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Valentina Aguayo,10:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+662,230,23/12/2018,2018,12,,,,,,,,,,,,agresor,23/12/2018,,,,,,,,,invierno,,10:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+659,229,18/12/2018,2018,12,,,,,,,,,,,,victima,18/12/2018,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,invierno,Nicolás Jiménez,10:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+660,229,18/12/2018,2018,12,,,,,,,,,,,,agresor,18/12/2018,,,,,,,,,invierno,,10:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+657,228,13/12/2018,2018,12,,,,,,,,,,,,victima,13/12/2018,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,invierno,Mariana León,9:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+658,228,13/12/2018,2018,12,,,,,,,,,,,,agresor,13/12/2018,,,,,,,,,invierno,,9:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+655,227,08/12/2018,2018,12,,,,,,,,,,,,victima,08/12/2018,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,invierno,Camila Castro,9:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+656,227,08/12/2018,2018,12,,,,,,,,,,,,agresor,08/12/2018,,,,,,,,,invierno,,9:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+653,226,03/12/2018,2018,12,,,,,,,,,,,,victima,03/12/2018,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Daniel Díaz,8:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+654,226,03/12/2018,2018,12,,,,,,,,,,,,agresor,03/12/2018,,,,,,,,,invierno,,8:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+651,225,24/11/2018,2018,11,,,,,,,,,,,,victima,24/11/2018,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,invierno,Sofía Pineda,8:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+652,225,24/11/2018,2018,11,,,,,,,,,,,,agresor,24/11/2018,,,,,,,,,invierno,,8:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+649,224,19/11/2018,2018,11,,,,,,,,,,,,victima,19/11/2018,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,otoño,Tomás González,7:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+650,224,19/11/2018,2018,11,,,,,,,,,,,,agresor,19/11/2018,,,,,,,,,otoño,,7:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+647,223,14/11/2018,2018,11,,,,,,,,,,,,victima,14/11/2018,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,otoño,Isabel Romero,7:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+648,223,14/11/2018,2018,11,,,,,,,,,,,,agresor,14/11/2018,,,,,,,,,otoño,,7:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+645,222,09/11/2018,2018,11,,,,,,,,,,,,victima,09/11/2018,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,otoño,Pedro Sánchez,6:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+646,222,09/11/2018,2018,11,,,,,,,,,,,,agresor,09/11/2018,,,,,,,,,otoño,,6:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+643,221,04/11/2018,2018,11,,,,,,,,,,,,victima,04/11/2018,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,otoño,Natalia Salas,6:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+644,221,04/11/2018,2018,11,,,,,,,,,,,,agresor,04/11/2018,,,,,,,,,otoño,,6:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+641,220,26/10/2018,2018,10,,,,,,,,,,,,victima,26/10/2018,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,otoño,Gonzalo Aguirre,5:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+642,220,26/10/2018,2018,10,,,,,,,,,,,,agresor,26/10/2018,,,,,,,,,otoño,,5:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+639,219,21/10/2018,2018,10,,,,,,,,,,,,victima,21/10/2018,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,otoño,Paula Ortega,5:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+640,219,21/10/2018,2018,10,,,,,,,,,,,,agresor,21/10/2018,,,,,,,,,otoño,,5:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+637,218,16/10/2018,2018,10,,,,,,,,,,,,victima,16/10/2018,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,otoño,Sebastián Cordero,4:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+638,218,16/10/2018,2018,10,,,,,,,,,,,,agresor,16/10/2018,,,,,,,,,otoño,,4:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+635,217,11/10/2018,2018,10,,,,,,,,,,,,victima,11/10/2018,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Gabriela Morales,4:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+636,217,11/10/2018,2018,10,,,,,,,,,,,,agresor,11/10/2018,,,,,,,,,otoño,,4:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+633,216,06/10/2018,2018,10,,,,,,,,,,,,victima,06/10/2018,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Ángel Mendoza,3:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+634,216,06/10/2018,2018,10,,,,,,,,,,,,agresor,06/10/2018,,,,,,,,,otoño,,3:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+631,215,01/10/2018,2018,10,,,,,,,,,,,,victima,01/10/2018,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Valeria Jiménez,3:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+632,215,01/10/2018,2018,10,,,,,,,,,,,,agresor,01/10/2018,,,,,,,,,otoño,,3:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+629,214,22/09/2018,2018,9,,,,,,,,,,,,victima,22/09/2018,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Julián Ramírez,2:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+630,214,22/09/2018,2018,9,,,,,,,,,,,,agresor,22/09/2018,,,,,,,,,otoño,,2:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+627,213,18/09/2018,2018,9,,,,,,,,,,,,victima,18/09/2018,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Carla Vargas,2:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+628,213,18/09/2018,2018,9,,,,,,,,,,,,agresor,18/09/2018,,,,,,,,,otoño,,2:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+625,212,14/09/2018,2018,9,,,,,,,,,,,,victima,14/09/2018,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,verano,Eduardo Herrera,1:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+626,212,14/09/2018,2018,9,,,,,,,,,,,,agresor,14/09/2018,,,,,,,,,verano,,1:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+623,211,10/09/2018,2018,9,,,,,,,,,,,,victima,10/09/2018,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Mariana Salazar,1:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+624,211,10/09/2018,2018,9,,,,,,,,,,,,agresor,10/09/2018,,,,,,,,,verano,,1:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+621,210,06/09/2018,2018,9,,,,,,,,,,,,victima,06/09/2018,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Cristian Torres,12:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+622,210,06/09/2018,2018,9,,,,,,,,,,,,agresor,06/09/2018,,,,,,,,,verano,,12:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+619,209,02/09/2018,2018,9,,,,,,,,,,,,victima,02/09/2018,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Solange Martínez,12:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+620,209,02/09/2018,2018,9,,,,,,,,,,,,agresor,02/09/2018,,,,,,,,,verano,,12:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+617,208,28/08/2018,2018,8,,,,,,,,,,,,victima,28/08/2018,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Enrique Núñez,23:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+618,208,28/08/2018,2018,8,,,,,,,,,,,,agresor,28/08/2018,,,,,,,,,verano,,23:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+615,207,23/08/2018,2018,8,,,,,,,,,,,,victima,23/08/2018,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Teresa Castro,23:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+616,207,23/08/2018,2018,8,,,,,,,,,,,,agresor,23/08/2018,,,,,,,,,verano,,23:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+613,206,18/08/2018,2018,8,,,,,,,,,,,,victima,18/08/2018,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Manuel Rojas,22:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+614,206,18/08/2018,2018,8,,,,,,,,,,,,agresor,18/08/2018,,,,,,,,,verano,,22:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+611,205,13/08/2018,2018,8,,,,,,,,,,,,victima,13/08/2018,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Clara Rodríguez,22:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+612,205,13/08/2018,2018,8,,,,,,,,,,,,agresor,13/08/2018,,,,,,,,,verano,,22:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+609,204,08/08/2018,2018,8,,,,,,,,,,,,victima,08/08/2018,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Gonzalo Ortega,21:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+610,204,08/08/2018,2018,8,,,,,,,,,,,,agresor,08/08/2018,,,,,,,,,verano,,21:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+607,203,03/08/2018,2018,8,,,,,,,,,,,,victima,03/08/2018,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Julián Castro,21:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+608,203,03/08/2018,2018,8,,,,,,,,,,,,agresor,03/08/2018,,,,,,,,,verano,,21:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+605,202,22/07/2018,2018,7,,,,,,,,,,,,victima,22/07/2018,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,primavera,Adriana Medina,20:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+606,202,22/07/2018,2018,7,,,,,,,,,,,,agresor,22/07/2018,,,,,,,,,primavera,,20:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+603,201,18/07/2018,2018,7,,,,,,,,,,,,victima,18/07/2018,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,primavera,Iván Salgado,20:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+604,201,18/07/2018,2018,7,,,,,,,,,,,,agresor,18/07/2018,,,,,,,,,primavera,,20:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+601,200,14/07/2018,2018,7,,,,,,,,,,,,victima,14/07/2018,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,primavera,Delfina Vera,19:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+602,200,14/07/2018,2018,7,,,,,,,,,,,,agresor,14/07/2018,,,,,,,,,primavera,,19:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+599,199,10/07/2018,2018,7,,,,,,,,,,,,victima,10/07/2018,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,primavera,Martín Aguayo,19:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+600,199,10/07/2018,2018,7,,,,,,,,,,,,agresor,10/07/2018,,,,,,,,,primavera,,19:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+597,198,06/07/2018,2018,7,,,,,,,,,,,,victima,06/07/2018,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,primavera,Jimena Ríos,6:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+598,198,06/07/2018,2018,7,,,,,,,,,,,,agresor,06/07/2018,,,,,,,,,primavera,,6:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+595,197,02/07/2018,2018,7,,,,,,,,,,,,victima,02/07/2018,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,primavera,Gonzalo Silva,6:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+596,197,02/07/2018,2018,7,,,,,,,,,,,,agresor,02/07/2018,,,,,,,,,primavera,,6:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+593,196,24/06/2018,2018,6,,,,,,,,,,,,victima,24/06/2018,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,primavera,Rosa López,5:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+594,196,24/06/2018,2018,6,,,,,,,,,,,,agresor,24/06/2018,,,,,,,,,primavera,,5:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+591,195,20/06/2018,2018,6,,,,,,,,,,,,victima,20/06/2018,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,primavera,Santiago León,5:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+592,195,20/06/2018,2018,6,,,,,,,,,,,,agresor,20/06/2018,,,,,,,,,primavera,,5:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+589,194,16/06/2018,2018,6,,,,,,,,,,,,victima,16/06/2018,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,primavera,Natalia Cárdenas,4:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+590,194,16/06/2018,2018,6,,,,,,,,,,,,agresor,16/06/2018,,,,,,,,,primavera,,4:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+587,193,12/06/2018,2018,6,,,,,,,,,,,,victima,12/06/2018,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,primavera,Felipe Torres,4:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+588,193,12/06/2018,2018,6,,,,,,,,,,,,agresor,12/06/2018,,,,,,,,,primavera,,4:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+585,192,08/06/2018,2018,6,,,,,,,,,,,,victima,08/06/2018,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,invierno,Valeria Maldonado,3:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+586,192,08/06/2018,2018,6,,,,,,,,,,,,agresor,08/06/2018,,,,,,,,,invierno,,3:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+583,191,04/06/2018,2018,6,,,,,,,,,,,,victima,04/06/2018,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,invierno,Hugo Jiménez,3:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+584,191,04/06/2018,2018,6,,,,,,,,,,,,agresor,04/06/2018,,,,,,,,,invierno,,3:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+581,190,27/05/2018,2018,5,,,,,,,,,,,,victima,27/05/2018,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,invierno,Camila Becerra,2:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+582,190,27/05/2018,2018,6,,,,,,,,,,,,agresor,27/05/2018,,,,,,,,,invierno,,2:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+579,189,22/05/2018,2018,5,,,,,,,,,,,,victima,22/05/2018,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Esteban Castro,2:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+580,189,22/05/2018,2018,5,,,,,,,,,,,,agresor,22/05/2018,,,,,,,,,invierno,,2:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+577,188,17/05/2018,2018,5,,,,,,,,,,,,victima,17/05/2018,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Renata Salas,13:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+578,188,17/05/2018,2018,5,,,,,,,,,,,,agresor,17/05/2018,,,,,,,,,invierno,,13:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+575,187,12/05/2018,2018,5,,,,,,,,,,,,victima,12/05/2018,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Oscar Morales,13:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+576,187,12/05/2018,2018,5,,,,,,,,,,,,agresor,12/05/2018,,,,,,,,,invierno,,13:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+573,186,07/05/2018,2018,5,,,,,,,,,,,,victima,07/05/2018,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Isabela Valenzuela,12:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+574,186,07/05/2018,2018,5,,,,,,,,,,,,agresor,07/05/2018,,,,,,,,,invierno,,12:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+571,185,02/05/2018,2018,5,,,,,,,,,,,,victima,02/05/2018,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Cristian Soto,12:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+572,185,02/05/2018,2018,5,,,,,,,,,,,,agresor,02/05/2018,,,,,,,,,invierno,,12:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+569,184,26/04/2018,2018,4,,,,,,,,,,,,victima,26/04/2018,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Lucía Pineda,11:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+570,184,26/04/2018,2018,4,,,,,,,,,,,,agresor,26/04/2018,,,,,,,,,invierno,,11:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+567,183,21/04/2018,2018,4,,,,,,,,,,,,victima,21/04/2018,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Alberto Cordero,11:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+568,183,21/04/2018,2018,4,,,,,,,,,,,,agresor,21/04/2018,,,,,,,,,invierno,,11:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+565,182,16/04/2018,2018,4,,,,,,,,,,,,victima,16/04/2018,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,otoño,Juliana Peña,10:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+566,182,16/04/2018,2018,4,,,,,,,,,,,,agresor,16/04/2018,,,,,,,,,otoño,,10:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+563,181,11/04/2018,2018,4,,,,,,,,,,,,victima,11/04/2018,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,otoño,Ricardo Salazar,10:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+564,181,11/04/2018,2018,4,,,,,,,,,,,,agresor,11/04/2018,,,,,,,,,otoño,,10:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+561,180,06/04/2018,2018,4,,,,,,,,,,,,victima,06/04/2018,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,otoño,Teresa Aguirre,9:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+562,180,06/04/2018,2018,4,,,,,,,,,,,,agresor,06/04/2018,,,,,,,,,otoño,,9:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+559,179,01/04/2018,2018,4,,,,,,,,,,,,victima,01/04/2018,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Samuel Mendoza,9:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+560,179,01/04/2018,2018,4,,,,,,,,,,,,agresor,01/04/2018,,,,,,,,,otoño,,9:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+555,177,19/03/2018,2018,3,,,,,,,,,,,,victima,19/03/2018,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Nicolás Ortega,8:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+556,177,19/03/2018,2018,3,,,,,,,,,,,,agresor,19/03/2018,,,,,,,,,otoño,,8:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+557,178,19/03/2018,2018,3,,,,,,,,,,,,victima,19/03/2018,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Mariana Romero,8:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+558,178,19/03/2018,2018,3,,,,,,,,,,,,agresor,19/03/2018,,,,,,,,,otoño,,8:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+553,176,15/03/2018,2018,3,,,,,,,,,,,,victima,15/03/2018,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Gabriela Ruiz,7:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+554,176,15/03/2018,2018,3,,,,,,,,,,,,agresor,15/03/2018,,,,,,,,,otoño,,7:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+551,175,11/03/2018,2018,3,,,,,,,,,,,,victima,11/03/2018,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Diego Vargas,7:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+552,175,11/03/2018,2018,3,,,,,,,,,,,,agresor,11/03/2018,,,,,,,,,otoño,,7:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+549,174,07/03/2018,2018,3,,,,,,,,,,,,victima,07/03/2018,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Paula Jiménez,6:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+550,174,07/03/2018,2018,3,,,,,,,,,,,,agresor,07/03/2018,,,,,,,,,otoño,,6:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+547,173,03/03/2018,2018,3,,,,,,,,,,,,victima,03/03/2018,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Fernando Ramírez,6:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+548,173,03/03/2018,2018,3,,,,,,,,,,,,agresor,03/03/2018,,,,,,,,,otoño,,6:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+545,172,22/02/2018,2018,2,,,,,,,,,,,,victima,22/02/2018,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Valentina Castro,5:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+546,172,22/02/2018,2018,2,,,,,,,,,,,,agresor,22/02/2018,,,,,,,,,otoño,,5:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+543,171,18/02/2018,2018,2,,,,,,,,,,,,victima,18/02/2018,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Andrés Morales,5:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+544,171,18/02/2018,2018,2,,,,,,,,,,,,agresor,18/02/2018,,,,,,,,,otoño,,5:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+541,170,14/02/2018,2018,2,,,,,,,,,,,,victima,14/02/2018,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Clara Herrera,4:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+542,170,14/02/2018,2018,2,,,,,,,,,,,,agresor,14/02/2018,,,,,,,,,otoño,,4:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+539,169,10/02/2018,2018,2,,,,,,,,,,,,victima,10/02/2018,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Miguel Díaz,4:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+540,169,10/02/2018,2018,2,,,,,,,,,,,,agresor,10/02/2018,,,,,,,,,otoño,,4:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+537,168,06/02/2018,2018,2,,,,,,,,,,,,victima,06/02/2018,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Sofía Torres,3:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+538,168,06/02/2018,2018,2,,,,,,,,,,,,agresor,06/02/2018,,,,,,,,,verano,,3:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+535,167,02/02/2018,2018,2,,,,,,,,,,,,victima,02/02/2018,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Javier Fernández,3:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+536,167,02/02/2018,2018,2,,,,,,,,,,,,agresor,02/02/2018,,,,,,,,,verano,,3:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+533,166,28/01/2018,2018,1,,,,,,,,,,,,victima,28/01/2018,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Laura López,2:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+534,166,28/01/2018,2018,1,,,,,,,,,,,,agresor,28/01/2018,,,,,,,,,verano,,2:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+531,165,23/01/2018,2018,1,,,,,,,,,,,,victima,23/01/2018,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Carlos Sánchez,2:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+532,165,23/01/2018,2018,1,,,,,,,,,,,,agresor,23/01/2018,,,,,,,,,verano,,2:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+529,164,18/01/2018,2018,1,,,,,,,,,,,,victima,18/01/2018,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,verano,Ana Martínez,1:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+530,164,18/01/2018,2018,1,,,,,,,,,,,,agresor,18/01/2018,,,,,,,,,verano,,1:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+527,163,13/01/2018,2018,1,,,,,,,,,,,,victima,13/01/2018,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,verano,Luis Rodríguez,1:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+528,163,13/01/2018,2018,1,,,,,,,,,,,,agresor,13/01/2018,,,,,,,,,verano,,1:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+525,162,08/01/2018,2018,1,,,,,,,,,,,,victima,08/01/2018,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,María Gómez,12:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+526,162,08/01/2018,2018,1,,,,,,,,,,,,agresor,08/01/2018,,,,,,,,,verano,,12:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+523,161,03/01/2018,2018,1,,,,,,,,,,,,victima,03/01/2018,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,verano,Juan Pérez,12:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+524,161,03/01/2018,2018,1,,,,,,,,,,,,agresor,03/01/2018,,,,,,,,,verano,,12:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+791,295,23/12/2017,2017,12,,,,,,,,,,,,victima,23/12/2017,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,otoño,Ricardo Ramírez,19:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+792,295,23/12/2017,2017,12,,,,,,,,,,,,agresor,23/12/2017,,,,,,,,,otoño,,19:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+789,294,18/12/2017,2017,12,,,,,,,,,,,,victima,18/12/2017,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,otoño,Clara Cárdenas,6:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+790,294,18/12/2017,2017,12,,,,,,,,,,,,agresor,18/12/2017,,,,,,,,,otoño,,6:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+787,293,13/12/2017,2017,12,,,,,,,,,,,,victima,13/12/2017,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,verano,Carla Jiménez,6:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+788,293,13/12/2017,2017,12,,,,,,,,,,,,agresor,13/12/2017,,,,,,,,,verano,,6:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+785,292,08/12/2017,2017,12,,,,,,,,,,,,victima,08/12/2017,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,verano,Eduardo López,5:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+786,292,08/12/2017,2017,12,,,,,,,,,,,,agresor,08/12/2017,,,,,,,,,verano,,5:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+783,291,03/12/2017,2017,12,,,,,,,,,,,,victima,03/12/2017,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,verano,Mariana Soto,5:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+784,291,03/12/2017,2017,12,,,,,,,,,,,,agresor,03/12/2017,,,,,,,,,verano,,5:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+781,290,25/11/2017,2017,11,,,,,,,,,,,,victima,25/11/2017,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,verano,Julián Pérez,4:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+782,290,25/11/2017,2017,11,,,,,,,,,,,,agresor,25/11/2017,,,,,,,,,verano,,4:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+779,289,20/11/2017,2017,11,,,,,,,,,,,,victima,20/11/2017,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,verano,Adriana Salazar,4:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+780,289,20/11/2017,2017,11,,,,,,,,,,,,agresor,20/11/2017,,,,,,,,,verano,,4:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+777,288,15/11/2017,2017,11,,,,,,,,,,,,victima,15/11/2017,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,verano,Iván Torres,3:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+778,288,15/11/2017,2017,11,,,,,,,,,,,,agresor,15/11/2017,,,,,,,,,verano,,3:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+775,287,10/11/2017,2017,11,,,,,,,,,,,,victima,10/11/2017,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,verano,Delfina Castro,3:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+776,287,10/11/2017,2017,11,,,,,,,,,,,,agresor,10/11/2017,,,,,,,,,verano,,3:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+773,286,05/11/2017,2017,11,,,,,,,,,,,,victima,05/11/2017,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,verano,Martín León,2:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+774,286,05/11/2017,2017,11,,,,,,,,,,,,agresor,05/11/2017,,,,,,,,,verano,,2:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+771,285,21/10/2017,2017,10,,,,,,,,,,,,victima,21/10/2017,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,verano,Rosa Ramírez,2:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+772,285,21/10/2017,2017,10,,,,,,,,,,,,agresor,21/10/2017,,,,,,,,,verano,,2:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+769,284,16/10/2017,2017,10,,,,,,,,,,,,victima,16/10/2017,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,verano,Santiago Fernández,13:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+770,284,16/10/2017,2017,10,,,,,,,,,,,,agresor,16/10/2017,,,,,,,,,verano,,13:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+767,283,11/10/2017,2017,10,,,,,,,,,,,,victima,11/10/2017,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,primavera,Jimena Valenzuela,13:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+768,283,11/10/2017,2017,10,,,,,,,,,,,,agresor,11/10/2017,,,,,,,,,primavera,,13:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+765,282,06/10/2017,2017,10,,,,,,,,,,,,victima,06/10/2017,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,primavera,Oscar Mendoza,12:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+766,282,06/10/2017,2017,10,,,,,,,,,,,,agresor,06/10/2017,,,,,,,,,primavera,,12:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+763,281,01/10/2017,2017,10,,,,,,,,,,,,victima,01/10/2017,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,primavera,Valentina Pérez,12:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+764,281,01/10/2017,2017,10,,,,,,,,,,,,agresor,01/10/2017,,,,,,,,,primavera,,12:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+761,280,24/09/2017,2017,9,,,,,,,,,,,,victima,24/09/2017,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,primavera,Fernando Cárdenas,11:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+762,280,24/09/2017,2017,9,,,,,,,,,,,,agresor,24/09/2017,,,,,,,,,primavera,,11:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+759,279,19/09/2017,2017,9,,,,,,,,,,,,victima,19/09/2017,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,primavera,Gabriela Torres,11:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+760,279,19/09/2017,2017,9,,,,,,,,,,,,agresor,19/09/2017,,,,,,,,,primavera,,11:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+757,278,14/09/2017,2017,9,,,,,,,,,,,,victima,14/09/2017,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,primavera,Cristian Rojas,10:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+758,278,14/09/2017,2017,9,,,,,,,,,,,,agresor,14/09/2017,,,,,,,,,primavera,,10:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+755,277,09/09/2017,2017,9,,,,,,,,,,,,victima,09/09/2017,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,primavera,Mariana Aguayo,10:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+756,277,09/09/2017,2017,9,,,,,,,,,,,,agresor,09/09/2017,,,,,,,,,primavera,,10:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+753,276,04/09/2017,2017,9,,,,,,,,,,,,victima,04/09/2017,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,primavera,Julián Salas,9:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+754,276,04/09/2017,2017,9,,,,,,,,,,,,agresor,04/09/2017,,,,,,,,,primavera,,9:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+751,275,22/08/2017,2017,8,,,,,,,,,,,,victima,22/08/2017,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,primavera,Clara Ríos,9:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+752,275,22/08/2017,2017,8,,,,,,,,,,,,agresor,22/08/2017,,,,,,,,,primavera,,9:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+749,274,17/08/2017,2017,8,,,,,,,,,,,,victima,17/08/2017,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,invierno,Gonzalo Pérez,8:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+750,274,17/08/2017,2017,8,,,,,,,,,,,,agresor,17/08/2017,,,,,,,,,invierno,,8:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+747,273,12/08/2017,2017,8,,,,,,,,,,,,victima,12/08/2017,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,invierno,Valeria Ramírez,8:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+748,273,12/08/2017,2017,8,,,,,,,,,,,,agresor,12/08/2017,,,,,,,,,invierno,,8:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+745,272,07/08/2017,2017,8,,,,,,,,,,,,victima,07/08/2017,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,invierno,Gabriela López,7:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+746,272,07/08/2017,2017,8,,,,,,,,,,,,agresor,07/08/2017,,,,,,,,,invierno,,7:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+743,271,02/08/2017,2017,8,,,,,,,,,,,,victima,02/08/2017,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,invierno,Esteban Vargas,7:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+744,271,02/08/2017,2017,8,,,,,,,,,,,,agresor,02/08/2017,,,,,,,,,invierno,,7:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+741,270,23/07/2017,2017,7,,,,,,,,,,,,victima,23/07/2017,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,invierno,Delfina Jiménez,6:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+742,270,23/07/2017,2017,7,,,,,,,,,,,,agresor,23/07/2017,,,,,,,,,invierno,,6:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+739,269,18/07/2017,2017,7,,,,,,,,,,,,victima,18/07/2017,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,invierno,Martín Salazar,6:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+740,269,18/07/2017,2017,7,,,,,,,,,,,,agresor,18/07/2017,,,,,,,,,invierno,,6:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+737,268,13/07/2017,2017,7,,,,,,,,,,,,victima,13/07/2017,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,invierno,Santiago Cordero,5:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+738,268,13/07/2017,2017,7,,,,,,,,,,,,agresor,13/07/2017,,,,,,,,,invierno,,5:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+735,267,08/07/2017,2017,7,,,,,,,,,,,,victima,08/07/2017,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,invierno,Felipe Mendoza,5:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+736,267,08/07/2017,2017,7,,,,,,,,,,,,agresor,08/07/2017,,,,,,,,,invierno,,5:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+733,266,03/07/2017,2017,7,,,,,,,,,,,,victima,03/07/2017,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,invierno,Juliana Pineda,4:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+734,266,03/07/2017,2017,7,,,,,,,,,,,,agresor,03/07/2017,,,,,,,,,invierno,,4:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+731,265,24/06/2017,2017,6,,,,,,,,,,,,victima,24/06/2017,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,invierno,Iván Ramírez,4:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+732,265,24/06/2017,2017,6,,,,,,,,,,,,agresor,24/06/2017,,,,,,,,,invierno,,4:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+729,264,19/06/2017,2017,6,,,,,,,,,,,,victima,19/06/2017,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,invierno,Teresa Martínez,3:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+730,264,19/06/2017,2017,6,,,,,,,,,,,,agresor,19/06/2017,,,,,,,,,invierno,,3:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+727,263,14/06/2017,2017,6,,,,,,,,,,,,victima,14/06/2017,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,invierno,Andrés León,3:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+728,263,14/06/2017,2017,6,,,,,,,,,,,,agresor,14/06/2017,,,,,,,,,invierno,,3:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+725,262,09/06/2017,2017,6,,,,,,,,,,,,victima,09/06/2017,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,otoño,Laura Castro,2:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+726,262,09/06/2017,2017,6,,,,,,,,,,,,agresor,09/06/2017,,,,,,,,,otoño,,2:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+723,261,04/06/2017,2017,6,,,,,,,,,,,,victima,04/06/2017,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,otoño,Nicolás Salgado,2:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+724,261,04/06/2017,2017,6,,,,,,,,,,,,agresor,04/06/2017,,,,,,,,,otoño,,2:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+721,260,27/05/2017,2017,5,,,,,,,,,,,,victima,27/05/2017,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,otoño,Valentina Ruiz,1:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+722,260,27/05/2017,2017,5,,,,,,,,,,,,agresor,27/05/2017,,,,,,,,,otoño,,1:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+719,259,22/05/2017,2017,5,,,,,,,,,,,,victima,22/05/2017,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,otoño,Pedro García,1:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+720,259,22/05/2017,2017,5,,,,,,,,,,,,agresor,22/05/2017,,,,,,,,,otoño,,1:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+717,258,17/05/2017,2017,5,,,,,,,,,,,,victima,17/05/2017,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,otoño,Paula Cárdenas,12:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+718,258,17/05/2017,2017,5,,,,,,,,,,,,agresor,17/05/2017,,,,,,,,,otoño,,12:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+715,257,12/05/2017,2017,5,,,,,,,,,,,,victima,12/05/2017,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,otoño,Sebastián Herrera,12:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+716,257,12/05/2017,2017,5,,,,,,,,,,,,agresor,12/05/2017,,,,,,,,,otoño,,12:02,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+713,256,07/05/2017,2017,5,,,,,,,,,,,,victima,07/05/2017,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,otoño,Gabriela Soto,23:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+714,256,07/05/2017,2017,5,,,,,,,,,,,,agresor,07/05/2017,,,,,,,,,otoño,,23:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+711,255,02/05/2017,2017,5,,,,,,,,,,,,victima,02/05/2017,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,otoño,Ricardo Ríos,23:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+712,255,02/05/2017,2017,5,,,,,,,,,,,,agresor,02/05/2017,,,,,,,,,otoño,,23:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+709,254,26/04/2017,2017,4,,,,,,,,,,,,victima,26/04/2017,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,verano,Clara Becerra,22:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+710,254,26/04/2017,2017,4,,,,,,,,,,,,agresor,26/04/2017,,,,,,,,,verano,,22:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+707,253,21/04/2017,2017,4,,,,,,,,,,,,victima,21/04/2017,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,verano,Carla López,22:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+708,253,21/04/2017,2017,4,,,,,,,,,,,,agresor,21/04/2017,,,,,,,,,verano,,22:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+705,252,16/04/2017,2017,4,,,,,,,,,,,,victima,16/04/2017,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,verano,Eduardo Peña,21:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+706,252,16/04/2017,2017,4,,,,,,,,,,,,agresor,16/04/2017,,,,,,,,,verano,,21:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+703,251,11/04/2017,2017,4,,,,,,,,,,,,victima,11/04/2017,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,verano,Mariana Cordero,21:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+704,251,11/04/2017,2017,4,,,,,,,,,,,,agresor,11/04/2017,,,,,,,,,verano,,21:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+701,250,06/04/2017,2017,4,,,,,,,,,,,,victima,06/04/2017,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,verano,Gonzalo Ramírez,20:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+702,250,06/04/2017,2017,4,,,,,,,,,,,,agresor,06/04/2017,,,,,,,,,verano,,20:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+699,249,01/04/2017,2017,4,,,,,,,,,,,,victima,01/04/2017,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,verano,Julián León,20:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+700,249,01/04/2017,2017,4,,,,,,,,,,,,agresor,01/04/2017,,,,,,,,,verano,,20:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+697,248,23/03/2017,2017,3,,,,,,,,,,,,victima,23/03/2017,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,verano,Adriana Ramos,19:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+698,248,23/03/2017,2017,3,,,,,,,,,,,,agresor,23/03/2017,,,,,,,,,verano,,19:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+695,247,19/03/2017,2017,3,,,,,,,,,,,,victima,19/03/2017,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,verano,Iván Mendoza,19:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+696,247,19/03/2017,2017,3,,,,,,,,,,,,agresor,19/03/2017,,,,,,,,,verano,,19:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+693,246,15/03/2017,2017,3,,,,,,,,,,,,victima,15/03/2017,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,verano,Delfina Salazar,6:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+694,246,15/03/2017,2017,3,,,,,,,,,,,,agresor,15/03/2017,,,,,,,,,verano,,6:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+691,245,11/03/2017,2017,3,,,,,,,,,,,,victima,11/03/2017,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,verano,Martín Aguirre,6:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+692,245,11/03/2017,2017,3,,,,,,,,,,,,agresor,11/03/2017,,,,,,,,,verano,,6:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+689,244,07/03/2017,2017,3,,,,,,,,,,,,victima,07/03/2017,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,primavera,Rosa Herrera,5:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+690,244,07/03/2017,2017,3,,,,,,,,,,,,agresor,07/03/2017,,,,,,,,,primavera,,5:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+687,243,03/03/2017,2017,3,,,,,,,,,,,,victima,03/03/2017,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,primavera,Santiago Castro,5:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+688,243,03/03/2017,2017,3,,,,,,,,,,,,agresor,03/03/2017,,,,,,,,,primavera,,5:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+685,242,22/02/2017,2017,2,,,,,,,,,,,,victima,22/02/2017,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,primavera,Valeria López,16:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+686,242,22/02/2017,2017,2,,,,,,,,,,,,agresor,22/02/2017,,,,,,,,,primavera,,16:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+683,241,18/02/2017,2017,2,,,,,,,,,,,,victima,18/02/2017,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,primavera,Gabriela Vargas,16:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+684,241,18/02/2017,2017,2,,,,,,,,,,,,agresor,18/02/2017,,,,,,,,,primavera,,16:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+681,240,14/02/2017,2017,2,,,,,,,,,,,,victima,14/02/2017,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,primavera,Oscar Salgado,3:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+682,240,14/02/2017,2017,2,,,,,,,,,,,,agresor,14/02/2017,,,,,,,,,primavera,,3:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+679,239,10/02/2017,2017,2,,,,,,,,,,,,victima,10/02/2017,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,primavera,Renata Mendoza,3:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+680,239,10/02/2017,2017,2,,,,,,,,,,,,agresor,10/02/2017,,,,,,,,,primavera,,3:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+677,238,06/02/2017,2017,2,,,,,,,,,,,,victima,06/02/2017,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,primavera,Esteban Rojas,2:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+678,238,06/02/2017,2017,2,,,,,,,,,,,,agresor,06/02/2017,,,,,,,,,primavera,,2:31,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+675,237,02/02/2017,2017,2,,,,,,,,,,,,victima,02/02/2017,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,primavera,Jimena Pérez,2:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+676,237,02/02/2017,2017,2,,,,,,,,,,,,agresor,02/02/2017,,,,,,,,,primavera,,2:01,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+673,236,28/01/2017,2017,1,,,,,,,,,,,,victima,28/01/2017,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Fernando Díaz,13:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+674,236,28/01/2017,2017,1,,,,,,,,,,,,agresor,28/01/2017,,,,,,,,,invierno,,13:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+671,235,23/01/2017,2017,1,,,,,,,,,,,,victima,23/01/2017,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Teresa Valenzuela,13:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+672,235,23/01/2017,2017,1,,,,,,,,,,,,agresor,23/01/2017,,,,,,,,,invierno,,13:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+669,234,18/01/2017,2017,1,,,,,,,,,,,,victima,18/01/2017,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,invierno,Felipe Cárdenas,12:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+670,234,18/01/2017,2017,1,,,,,,,,,,,,agresor,18/01/2017,,,,,,,,,invierno,,12:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+667,233,13/01/2017,2017,1,,,,,,,,,,,,victima,13/01/2017,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Laura Torres,12:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+668,233,13/01/2017,2017,1,,,,,,,,,,,,agresor,13/01/2017,,,,,,,,,invierno,,12:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+665,232,08/01/2017,2017,1,,,,,,,,,,,,victima,08/01/2017,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,invierno,Javier Ortega,11:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+666,232,08/01/2017,2017,1,,,,,,,,,,,,agresor,08/01/2017,,,,,,,,,invierno,,11:31,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+663,231,03/01/2017,2017,1,,,,,,,,,,,,victima,03/01/2017,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,invierno,Clara Morales,11:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+664,231,03/01/2017,2017,1,,,,,,,,,,,,agresor,03/01/2017,,,,,,,,,invierno,,11:01,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+887,343,20/12/2016,2016,12,,,,,,,,,,,,victima,20/12/2016,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Carlos Gimenez,19:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+888,343,20/12/2016,2016,12,,,,,,,,,,,,agresor,20/12/2016,,,,,,,,,invierno,,19:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+885,342,14/12/2016,2016,12,,,,,,,,,,,,victima,14/12/2016,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,invierno,Sonny Vega,6:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+886,342,14/12/2016,2016,12,,,,,,,,,,,,agresor,14/12/2016,,,,,,,,,invierno,,6:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+883,341,08/12/2016,2016,12,,,,,,,,,,,,victima,08/12/2016,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Teresa Rios,6:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+884,341,08/12/2016,2016,12,,,,,,,,,,,,agresor,08/12/2016,,,,,,,,,invierno,,6:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+881,340,02/12/2016,2016,12,,,,,,,,,,,,victima,02/12/2016,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Nicolás Cordero,10:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+882,340,02/12/2016,2016,12,,,,,,,,,,,,agresor,02/12/2016,,,,,,,,,invierno,,10:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+879,339,21/11/2016,2016,11,,,,,,,,,,,,victima,21/11/2016,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,invierno,Estela Mariz,5:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+880,339,21/11/2016,2016,11,,,,,,,,,,,,agresor,21/11/2016,,,,,,,,,invierno,,5:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+877,338,15/11/2016,2016,11,,,,,,,,,,,,victima,15/11/2016,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,otoño,Carmen San Diego,5:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+878,338,15/11/2016,2016,11,,,,,,,,,,,,agresor,15/11/2016,,,,,,,,,otoño,,5:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+875,337,09/11/2016,2016,11,,,,,,,,,,,,victima,09/11/2016,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,otoño,Patricio Kirkzen,16:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+876,337,09/11/2016,2016,11,,,,,,,,,,,,agresor,09/11/2016,,,,,,,,,otoño,,16:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+873,336,03/11/2016,2016,11,,,,,,,,,,,,victima,03/11/2016,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,otoño,Felix Gato,4:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+874,336,03/11/2016,2016,11,,,,,,,,,,,,agresor,03/11/2016,,,,,,,,,otoño,,4:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+871,335,19/10/2016,2016,10,,,,,,,,,,,,victima,19/10/2016,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,otoño,Jimena Cárdenas,15:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+872,335,19/10/2016,2016,10,,,,,,,,,,,,agresor,19/10/2016,,,,,,,,,otoño,,15:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+869,334,13/10/2016,2016,10,,,,,,,,,,,,victima,13/10/2016,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,otoño,Esteban Ríos,3:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+870,334,13/10/2016,2016,10,,,,,,,,,,,,agresor,13/10/2016,,,,,,,,,otoño,,3:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+867,333,07/10/2016,2016,10,,,,,,,,,,,,victima,07/10/2016,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,otoño,Delfina Mendoza,14:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+868,333,07/10/2016,2016,10,,,,,,,,,,,,agresor,07/10/2016,,,,,,,,,otoño,,14:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+865,332,01/10/2016,2016,10,,,,,,,,,,,,victima,01/10/2016,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,otoño,Valentina Díaz,9:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+866,332,01/10/2016,2016,10,,,,,,,,,,,,agresor,01/10/2016,,,,,,,,,otoño,,9:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+863,331,22/09/2016,2016,9,,,,,,,,,,,,victima,22/09/2016,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,otoño,Sebastián León,2:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+864,331,22/09/2016,2016,9,,,,,,,,,,,,agresor,22/09/2016,,,,,,,,,otoño,,2:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+861,330,16/09/2016,2016,9,,,,,,,,,,,,victima,16/09/2016,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,otoño,Valeria Aguirre,13:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+862,330,16/09/2016,2016,9,,,,,,,,,,,,agresor,16/09/2016,,,,,,,,,otoño,,13:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+859,329,10/09/2016,2016,9,,,,,,,,,,,,victima,10/09/2016,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,verano,Ricardo Torres,13:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+860,329,10/09/2016,2016,9,,,,,,,,,,,,agresor,10/09/2016,,,,,,,,,verano,,13:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+857,328,04/09/2016,2016,9,,,,,,,,,,,,victima,04/09/2016,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,verano,Clara Salazar,12:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+858,328,04/09/2016,2016,9,,,,,,,,,,,,agresor,04/09/2016,,,,,,,,,verano,,12:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+855,327,18/08/2016,2016,8,,,,,,,,,,,,victima,18/08/2016,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,verano,Gonzalo Morales,12:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+856,327,18/08/2016,2016,8,,,,,,,,,,,,agresor,18/08/2016,,,,,,,,,verano,,12:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+853,326,13/08/2016,2016,8,,,,,,,,,,,,victima,13/08/2016,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,verano,Gabriela Hernández,11:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+854,326,13/08/2016,2016,8,,,,,,,,,,,,agresor,13/08/2016,,,,,,,,,verano,,11:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+851,325,08/08/2016,2016,8,,,,,,,,,,,,victima,08/08/2016,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,verano,Andrés Jiménez,11:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+852,325,08/08/2016,2016,8,,,,,,,,,,,,agresor,08/08/2016,,,,,,,,,verano,,11:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+849,324,03/08/2016,2016,8,,,,,,,,,,,,victima,03/08/2016,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,verano,Laura Valenzuela,10:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+850,324,03/08/2016,2016,8,,,,,,,,,,,,agresor,03/08/2016,,,,,,,,,verano,,10:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+847,323,16/07/2016,2016,7,,,,,,,,,,,,victima,16/07/2016,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,verano,Pedro López,9:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+848,323,16/07/2016,2016,7,,,,,,,,,,,,agresor,16/07/2016,,,,,,,,,verano,,9:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+845,322,11/07/2016,2016,7,,,,,,,,,,,,victima,11/07/2016,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,verano,Iván Ríos,8:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+846,322,11/07/2016,2016,7,,,,,,,,,,,,agresor,11/07/2016,,,,,,,,,verano,,8:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+843,321,06/07/2016,2016,7,,,,,,,,,,,,victima,06/07/2016,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,verano,Delfina Aguirre,8:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+844,321,06/07/2016,2016,7,,,,,,,,,,,,agresor,06/07/2016,,,,,,,,,verano,,8:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+841,320,01/07/2016,2016,7,,,,,,,,,,,,victima,01/07/2016,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,verano,Martín Pérez,7:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+842,320,01/07/2016,2016,7,,,,,,,,,,,,agresor,01/07/2016,,,,,,,,,verano,,7:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+839,319,20/06/2016,2016,6,,,,,,,,,,,,victima,20/06/2016,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,verano,Teresa Ramírez,7:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+840,319,20/06/2016,2016,6,,,,,,,,,,,,agresor,20/06/2016,,,,,,,,,verano,,7:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+837,318,14/06/2016,2016,6,,,,,,,,,,,,victima,14/06/2016,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,primavera,Santiago Herrera,6:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+838,318,14/06/2016,2016,6,,,,,,,,,,,,agresor,14/06/2016,,,,,,,,,primavera,,6:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+835,317,08/06/2016,2016,6,,,,,,,,,,,,victima,08/06/2016,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,primavera,Jimena González,6:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+836,317,08/06/2016,2016,6,,,,,,,,,,,,agresor,08/06/2016,,,,,,,,,primavera,,6:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+833,316,02/06/2016,2016,6,,,,,,,,,,,,victima,02/06/2016,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,primavera,Clara Mendoza,5:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+834,316,02/06/2016,2016,6,,,,,,,,,,,,agresor,02/06/2016,,,,,,,,,primavera,,5:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+831,315,22/05/2016,2016,5,,,,,,,,,,,,victima,22/05/2016,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,primavera,Julián Aguayo,5:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+832,315,22/05/2016,2016,5,,,,,,,,,,,,agresor,22/05/2016,,,,,,,,,primavera,,5:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+829,314,16/05/2016,2016,5,,,,,,,,,,,,victima,16/05/2016,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,primavera,Valeria Ríos,4:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+830,314,16/05/2016,2016,5,,,,,,,,,,,,agresor,16/05/2016,,,,,,,,,primavera,,4:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+827,313,10/05/2016,2016,5,,,,,,,,,,,,victima,10/05/2016,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,primavera,Gabriela Pérez,4:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+828,313,10/05/2016,2016,5,,,,,,,,,,,,agresor,10/05/2016,,,,,,,,,primavera,,4:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+825,312,04/05/2016,2016,5,,,,,,,,,,,,victima,04/05/2016,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,primavera,Esteban López,3:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+826,312,04/05/2016,2016,5,,,,,,,,,,,,agresor,04/05/2016,,,,,,,,,primavera,,3:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+823,311,19/04/2016,2016,4,,,,,,,,,,,,victima,19/04/2016,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,primavera,Delfina Ramírez,3:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+824,311,19/04/2016,2016,4,,,,,,,,,,,,agresor,19/04/2016,,,,,,,,,primavera,,3:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+821,310,13/04/2016,2016,4,,,,,,,,,,,,victima,13/04/2016,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,primavera,Martín Castro,2:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+822,310,13/04/2016,2016,4,,,,,,,,,,,,agresor,13/04/2016,,,,,,,,,primavera,,2:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+819,309,07/04/2016,2016,4,,,,,,,,,,,,victima,07/04/2016,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Rosa Hernández,2:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+820,309,07/04/2016,2016,4,,,,,,,,,,,,agresor,07/04/2016,,,,,,,,,invierno,,2:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+817,308,01/04/2016,2016,4,,,,,,,,,,,,victima,01/04/2016,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,invierno,Santiago Díaz,1:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+818,308,01/04/2016,2016,4,,,,,,,,,,,,agresor,01/04/2016,,,,,,,,,invierno,,1:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+815,307,21/03/2016,2016,3,,,,,,,,,,,,victima,21/03/2016,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Sofía Valenzuela,1:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+816,307,21/03/2016,2016,3,,,,,,,,,,,,agresor,21/03/2016,,,,,,,,,invierno,,1:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+813,306,15/03/2016,2016,3,,,,,,,,,,,,victima,15/03/2016,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Felipe Jiménez,12:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+814,306,15/03/2016,2016,3,,,,,,,,,,,,agresor,15/03/2016,,,,,,,,,invierno,,12:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+811,305,09/03/2016,2016,3,,,,,,,,,,,,victima,09/03/2016,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Juliana Pérez,12:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+812,305,09/03/2016,2016,3,,,,,,,,,,,,agresor,09/03/2016,,,,,,,,,invierno,,12:03,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+809,304,03/03/2016,2016,3,,,,,,,,,,,,victima,03/03/2016,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Iván Cordero,23:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+810,304,03/03/2016,2016,3,,,,,,,,,,,,agresor,03/03/2016,,,,,,,,,invierno,,23:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+807,303,20/02/2016,2016,2,,,,,,,,,,,,victima,20/02/2016,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,invierno,Teresa Morales,23:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+808,303,20/02/2016,2016,2,,,,,,,,,,,,agresor,20/02/2016,,,,,,,,,invierno,,23:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+805,302,14/02/2016,2016,2,,,,,,,,,,,,victima,14/02/2016,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Andrés Ríos,22:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+806,302,14/02/2016,2016,2,,,,,,,,,,,,agresor,14/02/2016,,,,,,,,,invierno,,22:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+803,301,08/02/2016,2016,2,,,,,,,,,,,,victima,08/02/2016,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,otoño,Laura Aguirre,22:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+804,301,08/02/2016,2016,2,,,,,,,,,,,,agresor,08/02/2016,,,,,,,,,otoño,,22:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+801,300,02/02/2016,2016,2,,,,,,,,,,,,victima,02/02/2016,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,otoño,Nicolás Salazar,21:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+802,300,02/02/2016,2016,2,,,,,,,,,,,,agresor,02/02/2016,,,,,,,,,otoño,,21:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+799,299,24/01/2016,2016,1,,,,,,,,,,,,victima,24/01/2016,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,otoño,Pedro González,21:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+800,299,24/01/2016,2016,1,,,,,,,,,,,,agresor,24/01/2016,,,,,,,,,otoño,,21:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+797,298,17/01/2016,2016,1,,,,,,,,,,,,victima,17/01/2016,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,otoño,Paula Torres,20:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+798,298,17/01/2016,2016,1,,,,,,,,,,,,agresor,17/01/2016,,,,,,,,,otoño,,20:32,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+795,297,10/01/2016,2016,1,,,,,,,,,,,,victima,10/01/2016,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,otoño,Sebastián Mendoza,20:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+796,297,10/01/2016,2016,1,,,,,,,,,,,,agresor,10/01/2016,,,,,,,,,otoño,,20:02,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+793,296,03/01/2016,2016,1,,,,,,,,,,,,victima,03/01/2016,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,otoño,Gabriela Herrera,19:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+794,296,03/01/2016,2016,1,,,,,,,,,,,,agresor,03/01/2016,,,,,,,,,otoño,,19:32,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+939,369,26/12/2015,2015,12,,,,,,,,,,,,victima,26/12/2015,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Miguel Díaz,4:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+940,369,26/12/2015,2015,12,,,,,,,,,,,,agresor,26/12/2015,,,,,,,,,otoño,,4:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+937,368,19/12/2015,2015,12,,,,,,,,,,,,victima,19/12/2015,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Sofía Torres,3:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+938,368,19/12/2015,2015,12,,,,,,,,,,,,agresor,19/12/2015,,,,,,,,,verano,,3:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+935,367,04/12/2015,2015,12,,,,,,,,,,,,victima,04/12/2015,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Javier Fernández,3:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+936,367,04/12/2015,2015,12,,,,,,,,,,,,agresor,04/12/2015,,,,,,,,,verano,,3:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+933,366,26/11/2015,2015,11,,,,,,,,,,,,victima,26/11/2015,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Laura López,2:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+934,366,26/11/2015,2015,11,,,,,,,,,,,,agresor,26/11/2015,,,,,,,,,verano,,2:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+931,365,17/11/2015,2015,11,,,,,,,,,,,,victima,17/11/2015,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Carlos Sánchez,2:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+932,365,17/11/2015,2015,11,,,,,,,,,,,,agresor,17/11/2015,,,,,,,,,verano,,2:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+929,364,02/11/2015,2015,11,,,,,,,,,,,,victima,02/11/2015,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,verano,Ana Martínez,1:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+930,364,02/11/2015,2015,11,,,,,,,,,,,,agresor,02/11/2015,,,,,,,,,verano,,1:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+927,363,21/10/2015,2015,10,,,,,,,,,,,,victima,21/10/2015,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,verano,Luis Rodríguez,1:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+928,363,21/10/2015,2015,10,,,,,,,,,,,,agresor,21/10/2015,,,,,,,,,verano,,1:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+925,362,06/10/2015,2015,10,,,,,,,,,,,,victima,06/10/2015,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,María Gómez,12:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+926,362,06/10/2015,2015,10,,,,,,,,,,,,agresor,06/10/2015,,,,,,,,,verano,,12:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+923,361,18/09/2015,2015,9,,,,,,,,,,,,victima,18/09/2015,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,verano,Juan Pérez,12:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+924,361,18/09/2015,2015,9,,,,,,,,,,,,agresor,18/09/2015,,,,,,,,,verano,,12:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+921,360,03/09/2015,2015,9,,,,,,,,,,,,victima,03/09/2015,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,verano,Gloria Oconnor,3:34,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+922,360,03/09/2015,2015,9,,,,,,,,,,,,agresor,03/09/2015,,,,,,,,,verano,,3:34,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+919,359,20/08/2015,2015,8,,,,,,,,,,,,victima,20/08/2015,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,verano,Salvador Dali,3:04,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+920,359,20/08/2015,2015,8,,,,,,,,,,,,agresor,20/08/2015,,,,,,,,,verano,,3:04,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+917,358,05/08/2015,2015,8,,,,,,,,,,,,victima,05/08/2015,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,primavera,Amanda Blanca,2:34,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+918,358,05/08/2015,2015,8,,,,,,,,,,,,agresor,05/08/2015,,,,,,,,,primavera,,2:34,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+915,357,19/07/2015,2015,7,,,,,,,,,,,,victima,19/07/2015,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,primavera,Lucrecia Madrid,2:04,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+916,357,19/07/2015,2015,7,,,,,,,,,,,,agresor,19/07/2015,,,,,,,,,primavera,,2:04,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+913,356,04/07/2015,2015,7,,,,,,,,,,,,victima,04/07/2015,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,primavera,Brunno Ponce,1:34,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+914,356,04/07/2015,2015,7,,,,,,,,,,,,agresor,04/07/2015,,,,,,,,,primavera,,1:34,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+911,355,17/06/2015,2015,6,,,,,,,,,,,,victima,17/06/2015,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,primavera,Gloria Clemente,1:04,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+912,355,17/06/2015,2015,6,,,,,,,,,,,,agresor,17/06/2015,,,,,,,,,primavera,,1:04,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+909,354,02/06/2015,2015,6,,,,,,,,,,,,victima,02/06/2015,s/d,s/d,s/d,UFI4,s/d,s/d,s/d,s/d,primavera,Rosa Rosalez,12:34,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+910,354,02/06/2015,2015,6,,,,,,,,,,,,agresor,02/06/2015,,,,,,,,,primavera,,12:34,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+907,353,21/05/2015,2015,5,,,,,,,,,,,,victima,21/05/2015,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,primavera,Carlos Martel,12:04,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+908,353,21/05/2015,2015,5,,,,,,,,,,,,agresor,21/05/2015,,,,,,,,,primavera,,12:04,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+905,352,06/05/2015,2015,5,,,,,,,,,,,,victima,06/05/2015,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,primavera,Lourdes Naranjos,23:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+906,352,06/05/2015,2015,5,,,,,,,,,,,,agresor,06/05/2015,,,,,,,,,primavera,,23:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+903,351,20/04/2015,2015,4,,,,,,,,,,,,victima,20/04/2015,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Jessica Dakotta,23:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+904,351,20/04/2015,2015,4,,,,,,,,,,,,agresor,20/04/2015,,,,,,,,,invierno,,23:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+901,350,05/04/2015,2015,4,,,,,,,,,,,,victima,05/04/2015,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Gabriela Thomas,22:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+902,350,05/04/2015,2015,4,,,,,,,,,,,,agresor,05/04/2015,,,,,,,,,invierno,,22:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+899,349,18/03/2015,2015,3,,,,,,,,,,,,victima,18/03/2015,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,invierno,Emily Johnson,22:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+900,349,18/03/2015,2015,3,,,,,,,,,,,,agresor,18/03/2015,,,,,,,,,invierno,,22:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+897,348,03/03/2015,2015,3,,,,,,,,,,,,victima,03/03/2015,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Xina Ling,21:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+898,348,03/03/2015,2015,3,,,,,,,,,,,,agresor,03/03/2015,,,,,,,,,invierno,,21:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+895,347,22/02/2015,2015,2,,,,,,,,,,,,victima,22/02/2015,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Otto Krausen,21:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+896,347,22/02/2015,2015,2,,,,,,,,,,,,agresor,22/02/2015,,,,,,,,,invierno,,21:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+893,346,07/02/2015,2015,2,,,,,,,,,,,,victima,07/02/2015,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Vanina Peralez,20:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+894,346,07/02/2015,2015,2,,,,,,,,,,,,agresor,07/02/2015,,,,,,,,,invierno,,20:33,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+891,345,20/01/2015,2015,1,,,,,,,,,,,,victima,20/01/2015,s/d,s/d,s/d,UFI6,s/d,s/d,s/d,s/d,invierno,Luis Cacco,20:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+892,345,20/01/2015,2015,1,,,,,,,,,,,,agresor,20/01/2015,,,,,,,,,invierno,,20:03,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+889,344,05/01/2015,2015,1,,,,,,,,,,,,victima,05/01/2015,s/d,s/d,s/d,UFI7,s/d,s/d,s/d,s/d,invierno,Diego Rodillla,19:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+890,344,05/01/2015,2015,1,,,,,,,,,,,,agresor,05/01/2015,,,,,,,,,invierno,,19:33,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+1017,408,23/12/2014,2014,12,,,,,,,,,,,,victima,23/12/2014,,,,,,,,,invierno,,13:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+1018,408,23/12/2014,2014,12,,,,,,,,,,,,agresor,23/12/2014,,,,,,,,,invierno,,13:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+1015,407,13/12/2014,2014,12,,,,,,,,,,,,victima,13/12/2014,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Oscar Morales,13:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+1016,407,13/12/2014,2014,12,,,,,,,,,,,,agresor,13/12/2014,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Oscar Morales,13:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+1013,406,03/12/2014,2014,12,,,,,,,,,,,,victima,03/12/2014,,,,,,,,,invierno,,12:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+1014,406,03/12/2014,2014,12,,,,,,,,,,,,agresor,03/12/2014,,,,,,,,,invierno,,12:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+1011,405,26/11/2014,2014,11,,,,,,,,,,,,victima,26/11/2014,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Isabela Valenzuela,12:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+1012,405,26/11/2014,2014,11,,,,,,,,,,,,agresor,26/11/2014,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Isabela Valenzuela,12:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+1009,404,16/11/2014,2014,11,,,,,,,,,,,,victima,16/11/2014,,,,,,,,,otoño,,8:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+1010,404,16/11/2014,2014,11,,,,,,,,,,,,agresor,16/11/2014,,,,,,,,,otoño,,8:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+1007,403,06/11/2014,2014,11,,,,,,,,,,,,victima,06/11/2014,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Diego Vargas,7:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+1008,403,06/11/2014,2014,11,,,,,,,,,,,,agresor,06/11/2014,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Diego Vargas,7:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+1005,402,29/10/2014,2014,10,,,,,,,,,,,,victima,29/10/2014,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Andrés Morales,5:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1006,402,29/10/2014,2014,10,,,,,,,,,,,,agresor,29/10/2014,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Andrés Morales,5:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1003,401,21/10/2014,2014,10,,,,,,,,,,,,victima,21/10/2014,,,,,,,,,verano,,3:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1004,401,21/10/2014,2014,10,,,,,,,,,,,,agresor,21/10/2014,,,,,,,,,verano,,3:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1001,400,13/10/2014,2014,10,,,,,,,,,,,,victima,13/10/2014,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Sofía Torres,3:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1002,400,13/10/2014,2014,10,,,,,,,,,,,,agresor,13/10/2014,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Sofía Torres,3:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+999,399,05/10/2014,2014,10,,,,,,,,,,,,victima,05/10/2014,,,,,,,,,verano,,3:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1000,399,05/10/2014,2014,10,,,,,,,,,,,,agresor,05/10/2014,,,,,,,,,verano,,3:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+997,398,25/09/2014,2014,9,,,,,,,,,,,,victima,25/09/2014,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Javier Fernández,3:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+998,398,25/09/2014,2014,9,,,,,,,,,,,,agresor,25/09/2014,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,Javier Fernández,3:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+995,397,17/09/2014,2014,9,,,,,,,,,,,,victima,17/09/2014,,,,,,,,,verano,,1:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+996,397,17/09/2014,2014,9,,,,,,,,,,,,agresor,17/09/2014,,,,,,,,,verano,,1:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+993,396,09/09/2014,2014,9,,,,,,,,,,,,victima,09/09/2014,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,verano,Luis Rodríguez,1:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+994,396,09/09/2014,2014,9,,,,,,,,,,,,agresor,09/09/2014,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,verano,Luis Rodríguez,1:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+991,395,01/09/2014,2014,9,,,,,,,,,,,,victima,01/09/2014,,,,,,,,,verano,,12:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+992,395,01/09/2014,2014,9,,,,,,,,,,,,agresor,01/09/2014,,,,,,,,,verano,,12:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+989,394,26/08/2014,2014,8,,,,,,,,,,,,victima,26/08/2014,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,María Gómez,12:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+990,394,26/08/2014,2014,8,,,,,,,,,,,,agresor,26/08/2014,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,verano,María Gómez,12:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+987,393,18/08/2014,2014,8,,,,,,,,,,,,victima,18/08/2014,,,,,,,,,verano,,12:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+988,393,18/08/2014,2014,8,,,,,,,,,,,,agresor,18/08/2014,,,,,,,,,verano,,12:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+985,392,10/08/2014,2014,8,,,,,,,,,,,,victima,10/08/2014,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,verano,Juan Pérez,12:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+986,392,10/08/2014,2014,8,,,,,,,,,,,,agresor,10/08/2014,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,verano,Juan Pérez,12:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+983,391,02/08/2014,2014,8,,,,,,,,,,,,victima,02/08/2014,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,invierno,Hugo Jiménez,3:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+984,391,02/08/2014,2014,8,,,,,,,,,,,,agresor,02/08/2014,,,,,,,,,invierno,,3:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+981,390,27/07/2014,2014,7,,,,,,,,,,,,victima,27/07/2014,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,invierno,Camila Becerra,2:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+982,390,27/07/2014,2014,7,,,,,,,,,,,,agresor,27/07/2014,,,,,,,,,invierno,,2:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+979,389,17/07/2014,2014,7,,,,,,,,,,,,victima,17/07/2014,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Esteban Castro,2:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+980,389,17/07/2014,2014,7,,,,,,,,,,,,agresor,17/07/2014,,,,,,,,,invierno,,2:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+977,388,07/07/2014,2014,7,,,,,,,,,,,,victima,07/07/2014,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Renata Salas,13:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+978,388,07/07/2014,2014,7,,,,,,,,,,,,agresor,07/07/2014,,,,,,,,,invierno,,13:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+975,387,23/06/2014,2014,6,,,,,,,,,,,,victima,23/06/2014,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Oscar Morales,13:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+976,387,23/06/2014,2014,6,,,,,,,,,,,,agresor,23/06/2014,,,,,,,,,invierno,,13:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+973,386,13/06/2014,2014,6,,,,,,,,,,,,victima,13/06/2014,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Isabela Valenzuela,12:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+974,386,13/06/2014,2014,6,,,,,,,,,,,,agresor,13/06/2014,,,,,,,,,invierno,,12:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+971,385,03/06/2014,2014,6,,,,,,,,,,,,victima,03/06/2014,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Cristian Soto,12:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+972,385,03/06/2014,2014,6,,,,,,,,,,,,agresor,03/06/2014,,,,,,,,,invierno,,12:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+969,384,25/05/2014,2014,5,,,,,,,,,,,,victima,25/05/2014,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Lucía Pineda,11:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+970,384,25/05/2014,2014,5,,,,,,,,,,,,agresor,25/05/2014,,,,,,,,,invierno,,11:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+967,383,15/05/2014,2014,5,,,,,,,,,,,,victima,15/05/2014,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,invierno,Alberto Cordero,11:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+968,383,15/05/2014,2014,5,,,,,,,,,,,,agresor,15/05/2014,,,,,,,,,invierno,,11:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+965,382,05/05/2014,2014,5,,,,,,,,,,,,victima,05/05/2014,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,otoño,Juliana Peña,10:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+966,382,05/05/2014,2014,5,,,,,,,,,,,,agresor,05/05/2014,,,,,,,,,otoño,,10:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+963,381,24/04/2014,2014,4,,,,,,,,,,,,victima,24/04/2014,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,otoño,Ricardo Salazar,10:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+964,381,24/04/2014,2014,4,,,,,,,,,,,,agresor,24/04/2014,,,,,,,,,otoño,,10:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+961,380,14/04/2014,2014,4,,,,,,,,,,,,victima,14/04/2014,s/d,s/d,s/d,UFI2,s/d,s/d,s/d,s/d,otoño,Teresa Aguirre,9:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+962,380,14/04/2014,2014,4,,,,,,,,,,,,agresor,14/04/2014,,,,,,,,,otoño,,9:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+959,379,04/04/2014,2014,4,,,,,,,,,,,,victima,04/04/2014,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Samuel Mendoza,9:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+960,379,04/04/2014,2014,4,,,,,,,,,,,,agresor,04/04/2014,,,,,,,,,otoño,,9:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+957,378,26/03/2014,2014,3,,,,,,,,,,,,victima,26/03/2014,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Mariana Romero,8:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+958,378,26/03/2014,2014,3,,,,,,,,,,,,agresor,26/03/2014,,,,,,,,,otoño,,8:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+955,377,16/03/2014,2014,3,,,,,,,,,,,,victima,16/03/2014,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Nicolás Ortega,8:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+956,377,16/03/2014,2014,3,,,,,,,,,,,,agresor,16/03/2014,,,,,,,,,otoño,,8:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+953,376,06/03/2014,2014,3,,,,,,,,,,,,victima,06/03/2014,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Gabriela Ruiz,7:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+954,376,06/03/2014,2014,3,,,,,,,,,,,,agresor,06/03/2014,,,,,,,,,otoño,,7:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+951,375,23/02/2014,2014,2,,,,,,,,,,,,victima,23/02/2014,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Diego Vargas,7:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+952,375,23/02/2014,2014,2,,,,,,,,,,,,agresor,23/02/2014,,,,,,,,,otoño,,7:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+949,374,13/02/2014,2014,2,,,,,,,,,,,,victima,13/02/2014,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Paula Jiménez,6:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+950,374,13/02/2014,2014,2,,,,,,,,,,,,agresor,13/02/2014,,,,,,,,,otoño,,6:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+947,373,03/02/2014,2014,2,,,,,,,,,,,,victima,03/02/2014,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Fernando Ramírez,6:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+948,373,03/02/2014,2014,2,,,,,,,,,,,,agresor,03/02/2014,,,,,,,,,otoño,,6:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+945,372,25/01/2014,2014,1,,,,,,,,,,,,victima,25/01/2014,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Valentina Castro,5:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+946,372,25/01/2014,2014,1,,,,,,,,,,,,agresor,25/01/2014,,,,,,,,,otoño,,5:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+943,371,15/01/2014,2014,1,,,,,,,,,,,,victima,15/01/2014,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Andrés Morales,5:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+944,371,15/01/2014,2014,1,,,,,,,,,,,,agresor,15/01/2014,,,,,,,,,otoño,,5:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+941,370,05/01/2014,2014,1,,,,,,,,,,,,victima,05/01/2014,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,otoño,Clara Herrera,4:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+942,370,05/01/2014,2014,1,,,,,,,,,,,,agresor,05/01/2014,,,,,,,,,otoño,,4:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1057,428,09/12/2013,2013,12,,,,,,,,,,,,agresor,09/12/2013,,,,,,,,,primavera,,20:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1058,428,09/12/2013,2013,12,,,,,,,,,,,,,09/12/2013,,,,,,,,,primavera,,20:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1055,427,11/11/2013,2013,11,,,,,,,,,,,,victima,11/11/2013,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,primavera,Adriana Medina,20:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1056,427,11/11/2013,2013,11,,,,,,,,,,,,agresor,11/11/2013,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,primavera,Adriana Medina,20:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1053,426,15/10/2013,2013,10,,,,,,,,,,,,victima,15/10/2013,,,,,,,,,primavera,,20:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1054,426,15/10/2013,2013,10,,,,,,,,,,,,agresor,15/10/2013,,,,,,,,,primavera,,20:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1051,425,10/09/2013,2013,9,,,,,,,,,,,,victima,10/09/2013,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,primavera,Adriana Medina,20:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1052,425,10/09/2013,2013,9,,,,,,,,,,,,agresor,10/09/2013,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,primavera,Adriana Medina,20:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1049,424,19/08/2013,2013,8,,,,,,,,,,,,victima,19/08/2013,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,primavera,Adriana Medina,20:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1050,424,19/08/2013,2013,8,,,,,,,,,,,,agresor,19/08/2013,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,primavera,Adriana Medina,20:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1047,423,05/08/2013,2013,8,,,,,,,,,,,,victima,05/08/2013,,,,,,,,,primavera,,20:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1048,423,05/08/2013,2013,8,,,,,,,,,,,,agresor,05/08/2013,,,,,,,,,primavera,,20:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1045,422,21/07/2013,2013,7,,,,,,,,,,,,victima,21/07/2013,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,primavera,Adriana Medina,20:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1046,422,21/07/2013,2013,7,,,,,,,,,,,,agresor,21/07/2013,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,primavera,Adriana Medina,20:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1043,421,07/07/2013,2013,7,,,,,,,,,,,,victima,07/07/2013,,,,,,,,,primavera,,20:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1044,421,07/07/2013,2013,7,,,,,,,,,,,,agresor,07/07/2013,,,,,,,,,primavera,,20:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1041,420,17/06/2013,2013,6,,,,,,,,,,,,victima,17/06/2013,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,primavera,Adriana Medina,20:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1042,420,17/06/2013,2013,6,,,,,,,,,,,,agresor,17/06/2013,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,primavera,Adriana Medina,20:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1039,419,03/06/2013,2013,6,,,,,,,,,,,,victima,03/06/2013,,,,,,,,,primavera,,20:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1040,419,03/06/2013,2013,6,,,,,,,,,,,,agresor,03/06/2013,,,,,,,,,primavera,,20:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1037,418,20/05/2013,2013,5,,,,,,,,,,,,victima,20/05/2013,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,primavera,Iván Salgado,20:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1038,418,20/05/2013,2013,5,,,,,,,,,,,,agresor,20/05/2013,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,primavera,Iván Salgado,20:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1035,417,06/05/2013,2013,5,,,,,,,,,,,,victima,06/05/2013,,,,,,,,,primavera,,19:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+1036,417,06/05/2013,2013,5,,,,,,,,,,,,agresor,06/05/2013,,,,,,,,,primavera,,19:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+1033,416,18/04/2013,2013,4,,,,,,,,,,,,victima,18/04/2013,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,primavera,Delfina Vera,19:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+1034,416,18/04/2013,2013,4,,,,,,,,,,,,agresor,18/04/2013,s/d,s/d,s/d,UFI1,s/d,s/d,s/d,s/d,primavera,Delfina Vera,19:30,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+1031,415,04/04/2013,2013,4,,,,,,,,,,,,victima,04/04/2013,,,,,,,,,primavera,,19:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+1032,415,04/04/2013,2013,4,,,,,,,,,,,,agresor,04/04/2013,,,,,,,,,primavera,,19:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+1029,414,22/03/2013,2013,3,,,,,,,,,,,,victima,22/03/2013,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,primavera,Martín Aguayo,19:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+1030,414,22/03/2013,2013,3,,,,,,,,,,,,agresor,22/03/2013,s/d,s/d,s/d,UFI5,s/d,s/d,s/d,s/d,primavera,Martín Aguayo,19:00,s/d,diurno,medio,s/d,s/d,s/d,s/d,s/d
+1027,413,08/03/2013,2013,3,,,,,,,,,,,,victima,08/03/2013,,,,,,,,,primavera,,5:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1028,413,08/03/2013,2013,3,,,,,,,,,,,,agresor,08/03/2013,,,,,,,,,primavera,,5:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1025,412,19/02/2013,2013,2,,,,,,,,,,,,victima,19/02/2013,,,,,,,,,primavera,,4:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1026,412,19/02/2013,2013,2,,,,,,,,,,,,agresor,19/02/2013,,,,,,,,,primavera,,4:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1023,411,05/02/2013,2013,2,,,,,,,,,,,,victima,05/02/2013,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,primavera,Felipe Torres,4:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1024,411,05/02/2013,2013,2,,,,,,,,,,,,agresor,05/02/2013,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,primavera,Felipe Torres,4:00,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1021,410,20/01/2013,2013,1,,,,,,,,,,,,victima,20/01/2013,,,,,,,,,invierno,,3:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1022,410,20/01/2013,2013,1,,,,,,,,,,,,agresor,20/01/2013,,,,,,,,,invierno,,3:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1019,409,06/01/2013,2013,1,,,,,,,,,,,,victima,06/01/2013,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,invierno,Valeria Maldonado,3:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d
+1020,409,06/01/2013,2013,1,,,,,,,,,,,,agresor,06/01/2013,s/d,s/d,s/d,UFI3,s/d,s/d,s/d,s/d,invierno,Valeria Maldonado,3:30,s/d,nocturno,medio,s/d,s/d,s/d,s/d,s/d

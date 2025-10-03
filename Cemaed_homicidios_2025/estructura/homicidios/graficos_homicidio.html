@@ -1,0 +1,70 @@
+{% extends "layout.html" %}
+{% block content %}
+ <div class="barra_superior">
+       <h1 class="titulo_encabezado">Seleccione un área de trabajo</h1>
+          <div class="nav_logo">
+              <img src="/estaticos/img/iconos/cemaed_icono.ico" class="icono_menu">
+              <h3 class="h3_Cemaed">CeMAED</h3>
+          </div>
+          <nav class="menu">
+            <ul class="menu_principal">
+
+              <li class="menu-item">
+                <spam class="titulo_menu"> 🖥️ Homicidios</spam>
+                <ul class="submenu">
+
+                
+                <li><a href="{{ url_for('form_homicidio') }}" class="btn_selector">📝 Carga Homicidio</a></li>
+                <li><a href="{{ url_for('tabla_homicidio') }}" class="btn_selector">🔎 Ver Registros de Homicidios</a></li>
+                <li><a href="{{ url_for('estadisticas_homicidio') }}" class="btn_selector">👁️ Ver Estadísticas de Homicidios</a></li>
+                <li><a href="{{ url_for('graficos_homicidio') }}" class="btn_selector">📊 Gráficas de Homicidios</a></li>
+                </ul>
+              </li>
+
+              <li class="menu-item">
+                <spam class="titulo_menu"> ⚙️ Consultas SQL</spam>
+                <ul class="submenu">
+                  <li><a href="{{ url_for('consultas') }}" class="btn_selector">📄 Realizar Consulta</a></li>
+                  <li><a href="{{ url_for('importar') }}" class="btn_selector">🗂️ Cargar un Archivo a la base</a></li>
+                  
+                  
+                </ul>
+              </li>
+                  <li><a href="{{ url_for('logout') }}" class="btn_selector">🔒 Cerrar sesión</a></li>
+
+            </ul>
+          </nav>
+        
+        
+        <div>
+   
+        </div>
+         
+  </div>
+  
+     {# templates/estadisticas.html #}
+<h2 class="titulo_centrado">Area estadísticas y gráficos</h2>
+<div class="contenedor_horizontal">
+
+  {% for bloque in bloques %}
+  <section class="bloque_estadistica">
+    <div class="contenedor_tabla">
+      <h3>{{ bloque.titulo_tabla }}</h3>
+      <table class="tabla_contendo_grafico">
+        
+        {{ bloque.contenido_tabla | safe }}
+      </table>
+    </div>
+    <div class="contenedor_grafico">
+      <h3>{{ bloque.titulo_grafico }}</h3>
+      {% if bloque.canvas_id %}
+        <div style="overflow-x: auto; width: 1200;">
+          <canvas id="{{ bloque.canvas_id }}" width="1500" height="400" style="background-color:#f1f0f0e0"></canvas>
+        </div>
+      {% endif %}
+    </div>
+  </section>
+  {% endfor %}
+
+</div>
+{% endblock %}

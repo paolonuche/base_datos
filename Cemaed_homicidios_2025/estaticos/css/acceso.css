@@ -1,0 +1,1056 @@
+body{
+    /*background-color: #24436F;*/
+    background-image: url(/estaticos/img/abstracta_ondulacion.png);
+    background-attachment: fixed;
+    background-size: cover;
+    width: 98%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Alfabet-Light';
+}
+
+*{
+  font-family: 'Alfabet-Light';
+}
+
+@font-face {
+  font-family: 'Alfabet-Light';
+  src: url('Alfabet-Light.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+::selection{
+  color:#24436F;
+  background-color: #00b3aa;
+ 
+}
+/*-------------------------------------------------*/
+/*seccion "Acceso"*/
+.titulo_encabezado{
+  font-size: 15px;
+  color: #ffff;
+    text-shadow:
+    1px 1px 2px rgba(0, 0, 0, 0.4),     /* Sombra suave para efecto hundido */
+   -1px -1px 0 rgba(255, 255, 255, 0.6); /* Luz desde arriba para simular volumen */
+}
+/* Centrado del formulario */
+.centrar {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Caja de login */
+.login_div {
+  background-color: rgba(228, 227, 227, 0.3);
+  backdrop-filter: blur(20px);
+  border-radius: 12px;
+  padding: 40px 40px;
+  box-shadow: 0 15px 10px rgba(0,0,0,0.3);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+
+/* Icono y título */
+.icono_menu {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 10px;
+  
+}
+
+
+/* Campos de entrada */
+.login_caja {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.campo_login{
+  width: 100%;
+  padding: 12px 10px;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  background: #f9f9f9;
+  outline: none;
+  font-size: 1em;
+  transition: border 0.3s;
+  cursor: pointer;
+}
+.campo_login:focus {
+  border:2px solid #24436F;
+  background: #e9e7e7;
+  outline: none;
+
+}
+
+.etiqueta_login {
+  position: absolute;
+  top: -20px;
+  left: 10px;
+  font-size: 0.9em;
+  color: #fff;
+  font-weight: 900;
+  text-shadow:
+    1px 1px 2px rgba(0, 0, 0, 0.4),     /* Sombra suave para efecto hundido */
+   -1px -1px 0 rgba(255, 255, 255, 0.6); /* Luz desde arriba para simular volumen */
+}
+.mostrar_contraseña{
+  font-size: 0.9em;
+  color: #fff;
+  font-weight: 900;
+  text-shadow:
+    1px 1px 2px rgba(0, 0, 0, 0.4),     /* Sombra suave para efecto hundido */
+   -1px -1px 0 rgba(255, 255, 255, 0.6); /* Luz desde arriba para simular volumen */
+} 
+
+/*--checkbox--*/
+input[type="checkbox"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #888;
+  border-radius: 4px;
+  outline: none;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+/* Fondo al estar marcado */
+input[type="checkbox"]:checked {
+  background-color: #24436F;
+  border-color: #24436F;
+}
+
+/* Dibujar la palomita (checkmark) */
+input[type="checkbox"]::after {
+  content: "";
+  position: absolute;
+  display: none;
+  left: 6px;
+  top: 2px;
+  width: 5px;
+  height: 10px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+/* Mostrar palomita al marcar */
+input[type="checkbox"]:checked::after {
+  display: block;
+}
+/*------------*/
+/* Botón de ingreso */
+.btn_ingresar {
+  width: 100%;
+  padding: 12px;
+  background-color: #24436F;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background-color 1s;
+  transition:  0.5s ease;
+  box-shadow: 2px 3px 2px #00b3aa;
+}
+.btn_ingresar:hover {
+  background-color: #1b3353;
+  font-weight: 900;
+  color: #00b3aa;
+  box-shadow: 0px 0px 0px #00b3aa;
+}
+
+
+/* Error */
+.error_login {
+  color: #b40000;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* Pie de página */
+.pie {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+  font-size: 0.9em;
+  color: #e9ebee;
+  font-weight: bold;
+  text-shadow: 0 10px 5px rgba(0, 0, 0, 0.479);
+  
+  
+}
+
+/*-------------------------------------------------*/
+/*---------------Barra de navegación--------------------------*/
+.barra_superior {
+  
+  background-color: rgba(228, 227, 227, 0.3);
+  color: #aaa6a6;
+  display: flex;
+  backdrop-filter: blur(20px);
+  width: 100%;            /* mejor 100% para que ocupe todo */
+  align-items: center;
+  justify-content: space-between;
+  padding: 1px 1px;
+  flex-wrap: wrap;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  position: fixed;        /* fijo en la parte superior */
+  top: 0;
+  left: 0;
+  z-index: 100;         /* muy alto para que esté arriba */
+  
+}
+
+.nav_logo {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+
+.h3_Cemaed {
+  font-size: 1.6em;
+  margin: 0;
+  color: #fff;
+  text-shadow:
+    1px 1px 2px rgba(0, 0, 0, 0.4),     /* Sombra suave para efecto hundido */
+   -1px -1px 0 rgba(255, 255, 255, 0.6); /* Luz desde arriba para simular volumen */
+}
+
+.menu_principal {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+.menu-item {
+  position: relative;
+   z-index: 1; 
+   position: relative; /* Permite posicionar el hijo absolutamente */
+}
+
+.menu-item > span {
+  cursor: pointer;
+  font-weight: bold;
+  padding: 10px 15px;
+  display: inline-block;
+  transition: background 1s;
+  
+}
+
+.menu-item:hover > span {
+  background-color: #24436F;
+  border-radius: 10px;
+}
+
+.menu-item .dropdown {
+  position: absolute;
+  top: 100%;       /* Aparece justo debajo del span */
+  left: 0;
+  background: white;
+  border: 1px solid #ccc;
+  z-index: 100;    /* Más alto que el resto del contenido */
+  display: none;   /* Oculta por defecto */
+}
+
+.menu-item:hover .dropdown {
+  display: block;  /* Se muestra al pasar el mouse */
+}
+
+.titulo_menu{
+  border-radius: 10px;
+  padding: 5px;
+  color: #aaa6a6;
+  transition: 1s all;
+  color: #ffff;
+    text-shadow:
+    1px 1px 2px rgba(0, 0, 0, 0.4),     /* Sombra suave para efecto hundido */
+   -1px -1px 0 rgba(255, 255, 255, 0.6); /* Luz desde arriba para simular volumen */
+}
+
+.titulo_menu:hover{
+  text-shadow: 5px -10px 3px rgba(0, 0, 0, 0.3);
+  font-weight: bold;
+}
+
+.submenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: rgba(228, 227, 227, 0.3);
+  backdrop-filter: blur(8px);
+  list-style: none;
+  padding: 10px 0;
+  margin: 0;
+  border-radius: 5px;
+  box-shadow: 0 15px 10px rgba(0,0,0,0.3);
+  min-width: 200px;
+  z-index: 1000;
+  border:3px solid #00b3aa;
+}
+
+.menu-item:hover .submenu {
+  display: block;
+}
+
+.submenu li {
+  padding: 5px 20px;
+  z-index: 1;
+}
+
+.submenu li a {
+  color: #ffff;
+  font-weight: 900;
+  text-decoration: none;
+  display: block;
+  transition: background 1s;
+  transition: 1s all;
+  
+}
+
+.submenu li a:hover {
+  background-color:#00b3aa;
+  border-radius: 5px;
+  color:#ffff;
+  font-weight: 900;
+   position:relative; /* Necesario para posicionar el icono */
+   box-shadow: 0 15px 10px rgba(0,0,0,0.3);
+   text-shadow:
+    1px 1px 2px rgba(0, 0, 0, 0.4),     /* Sombra suave para efecto hundido */
+   -1px -1px 0 rgba(255, 255, 255, 0.6); /* Luz desde arriba para simular volumen */
+   
+   
+}
+
+.btn_selector{
+  text-decoration: none;
+    color: #ffff;
+    text-shadow:
+    1px 1px 2px rgba(0, 0, 0, 0.4),     /* Sombra suave para efecto hundido */
+   -1px -1px 0 rgba(255, 255, 255, 0.6); /* Luz desde arriba para simular volumen */
+    transition: 1s all;
+  
+}
+
+.btn_selector:hover{
+  color: red;
+  font-weight: bold;
+  text-shadow: 0 15px 10px rgba(0,0,0,0.3);
+  
+}
+
+/*-------------------------------------------------*/
+/*----------------Bienvenida-----------------------*/
+.explica{
+  width: 80%;
+  margin: 0 auto;
+  background-color: rgba(228, 227, 227, 0.3);
+  backdrop-filter: blur(20px);
+  border-radius: 12px;
+  box-shadow: 0 15px 10px rgba(0,0,0,0.3);
+  margin-top: 120px;
+  
+}
+
+.explica p {
+  padding: 10px;
+  margin: 0;
+  color: #ffff;
+  text-shadow:
+    1px 1px 2px rgba(0, 0, 0, 0.4),     /* Sombra suave para efecto hundido */
+   -1px -1px 0 rgba(255, 255, 255, 0.6); /* Luz desde arriba para simular volumen */
+   
+}
+
+/*-------------------------------------------------*/
+/*----------------TABLA DE REGISTRO-----------------------*/
+.titulo_centrado{
+  width: 50%;
+  text-align: center;
+    margin: 0 auto;
+    font-size: 20px;
+    margin-bottom: 30px;
+    margin-top: 90px;
+    font-weight: 900;
+    color: #ffff;
+  text-shadow:
+    1px 1px 2px rgba(0, 0, 0, 0.4),     /* Sombra suave para efecto hundido */
+   -1px -1px 0 rgba(255, 255, 255, 0.6); /* Luz desde arriba para simular volumen */
+   
+    
+}
+.tituloh2,h5,h2{
+    width: 50%;
+    text-align: center;
+    margin: 0 auto;
+    font-size: 20px;
+    margin-bottom: 30px;
+    margin-top: 90px;
+    color: #ffff;
+    text-shadow:
+    1px 1px 2px rgba(0, 0, 0, 0.4),     /* Sombra suave para efecto hundido */
+   -1px -1px 0 rgba(255, 255, 255, 0.6); /* Luz desde arriba para simular volumen */
+   
+}
+.aclaracion{
+  text-align: center;
+  margin-top: 1%;
+  color: #ffff;
+    text-shadow:
+    1px 1px 2px rgba(0, 0, 0, 0.4),     /* Sombra suave para efecto hundido */
+   -1px -1px 0 rgba(255, 255, 255, 0.6); /* Luz desde arriba para simular volumen */
+}
+.div_BUscartabla {
+  width: 80%;
+  margin: 0 auto;
+  display:flex;               /* activar flexbox */
+  flex-wrap: wrap;             /* que los elementos bajen */
+  gap: 20px;
+  padding: 20px;
+  justify-content: center;
+  align-items: flex-start;
+  background-color: rgba(228, 227, 227, 0.3);
+  backdrop-filter: blur(8px);
+  box-sizing: border-box;
+  box-shadow: 0 15px 10px rgba(0,0,0,0.3);
+  border-radius: 20px;
+  
+}
+
+/* Cada grupo de campo */
+.campos_filtros {
+   flex: 1 1 calc(50% - 20px); /* ocupa mitad menos espacio para el gap */
+  box-sizing: border-box;
+  display: inline-block;
+  flex-direction: column;
+  margin: 10px;               /* espacio alrededor para separar columnas */
+  
+  
+ }
+.etiqueta_campo_filtro{
+display: block;
+color: #ffff;
+text-shadow:
+    1px 1px 2px rgba(0, 0, 0, 0.4),     /* Sombra suave para efecto hundido */
+   -1px -1px 0 rgba(255, 255, 255, 0.6); /* Luz desde arriba para simular volumen */
+ }
+
+/* Inputs y textarea */
+.campo_busqueda
+ {
+  width: 100%;
+  padding: 5px;
+  font-size: 14px;
+  border: 2px solid #ccc;
+  border-radius: 4px;
+  background-color: #fafafa;
+  transition: 0.5s all;
+  box-sizing: border-box;
+  cursor:pointer;
+ 
+}
+
+.textarea_busqueda {
+  width: 300px;
+  height: 50px;
+  resize: none;
+  padding: 5px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #fafafa;
+  transition: 0.5s all;
+  box-sizing: border-box;
+  cursor: pointer;
+  
+}
+.campo_busqueda:focus,.textarea_busqueda:focus{
+  border:2px solid #007acc;
+  background: #f9f9f9;
+  outline: none;
+
+}
+
+/* Contenedor general reducido */
+.contenedor_tabla_derecha {
+    max-width: 99%; /* Limita el ancho total */
+    overflow: hidden;  /* Oculta desbordes externos */
+    padding: 20px;
+    font-family: 'Alfabet-Light';
+    color: #333;
+    margin: 0 auto; /* Centra horizontalmente */
+}
+
+/* Contenedor con scroll interno solo para la tabla */
+.tabla_registros {
+    display: block; /* Necesario para scroll interno */
+    max-height: 400px; /* Ajusta a tu necesidad */
+    overflow: auto; /* Activa scroll si hay desborde */
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    font-size: 13px;
+    border: 1px solid #ddd;
+    
+}
+
+.tabla_registros td{
+  cursor: pointer;
+}
+
+/* Encabezado fijo (opcional si querés que quede visible) */
+.tabla_registros thead th {
+    position: sticky;
+    top: 0;
+    background-color: #24436F;
+    z-index: 1;
+    color: #fff;
+    
+}
+
+/* Celdas y filas como antes */
+.tabla_sql thead th,
+.tabla_sql tbody td,
+.tabla_registros thead th,
+.tabla_registros tbody td {
+    padding: 1.5px;
+    border: 1px solid #dddddd;
+    text-align: left;
+    white-space: nowrap; /* Evita cortes de texto */
+  /* Para los puntos suspensivos */
+    white-space: nowrap;        /* No hacer salto de línea */
+    overflow: hidden;           /* Ocultar el exceso */
+    text-overflow: ellipsis;    /* Mostrar "..." */
+    max-width: 300px;           /* Ajustá el ancho máximo */
+    
+}
+
+
+/* Filas impares (blancas) */
+.tabla_registros tbody tr:nth-child(odd) {
+    background-color: #c2ced3;
+    font-weight: bolder;
+}
+
+/* Filas pares (azul muy suave) */
+.tabla_registros tbody tr:nth-child(even) {
+    background-color: #f6f6f7;
+    font-weight: bolder;
+}
+
+
+
+/* Firefox */
+.tabla_registros, .tabla_sql {
+    scrollbar-width: thin;   
+               /* grosor */
+    scrollbar-color: #00b3aa #f6f6f7;      /* thumb | track */
+}
+
+
+/*-------------------*/
+
+.caja_boton_filtros{
+  text-align: center;
+}
+
+.boton_buscarTabla{
+  width: 300px;
+  height: 40px;
+  padding: 12px;
+  background-color: #24436F;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1em;
+  cursor: pointer;
+  transition:  0.5s ease;
+  box-shadow: 2px 3px 2px #00b3aa;
+}
+
+.boton_buscarTabla:hover {
+  font-weight: 900;
+  color: #00b3aa;
+  box-shadow: 0px 0px 0px #00b3aa;
+}
+
+.botonera_tabla{
+    display: flex;
+    gap: 8px;                        /* separación entre botones */
+    justify-content: flex-end;       /* alinea a la derecha */
+    background: transparent;                /* fondo para resaltar */
+    padding: 6px 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15); /* efecto elevado */
+    transition: transform 0.2s ease, box-shadow 0.7s ease;
+    margin-left: auto;               /* empuja la botonera hacia el margen derecho */
+    width: fit-content;              /* se ajusta al contenido */
+  
+  
+}
+
+.modificar,.eliminar{
+   background-color: transparent; /* Color de fondo */
+    color: #000;              /* Color del texto */
+    border: none;              /* Sin borde */
+    padding: 1px 20px;        /* Espaciado interno */
+    text-align: center;        /* Centrar texto */
+    text-decoration: none;     /* Sin subrayado */
+    display: inline-block;     /* Se comporta como inline-block */
+    font-size: 16px;           /* Tamaño de fuente */
+    border-radius: 5px;        /* Bordes redondeados */
+    cursor: pointer;           /* Cambia el cursor al pasar sobre el botón */
+    transition:  0.5s all; /* Transición suave al hover */
+    cursor: pointer;
+    box-shadow: 2px 4px 2px #24436F;
+
+}
+
+
+.columnas_tabla{
+  box-shadow: 3px 3px 3px solid #000;
+}
+
+.modificar:hover,
+.eliminar:hover{ 
+  background-color: #24436F; /* Color al pasar el mouse */
+  color: #fff;
+  box-shadow: 0px 0px 0px #121313;
+}
+
+
+#popupCelda{
+  max-width: 80%;
+  border-radius: 20px;
+  border-color: 2px solid #24436F;
+}
+#cerrar_modal{
+width: 100%;
+border-radius: 10px;
+background-color: #24436F;
+ color: #fff;
+ transition: 1s all;
+
+}
+
+#cerrar_modal:hover{
+ background-color: #00b3aa;
+}
+
+/*-------------------------------------------------*/
+/*--------consulas sql e importaciones-------------*/
+/* Contenedor del formulario */
+.consultas_form {
+  width: 50%;
+  margin: 0 auto;
+  background-color: rgba(228, 227, 227, 0.3);
+  backdrop-filter: blur(6px);
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 15px 10px rgba(0,0,0,0.3);
+  
+}
+
+/* Formulario en bloque */
+.form_sql {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Etiquetas */
+.label_sql {
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #ffff;
+    text-shadow:
+    1px 1px 2px rgba(0, 0, 0, 0.4),     /* Sombra suave para efecto hundido */
+   -1px -1px 0 rgba(255, 255, 255, 0.6); /* Luz desde arriba para simular volumen */
+}
+
+/* Select y Textarea */
+.select_sql{
+   width: 30%;
+  padding: 8px;
+  font-size: 14px;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  background-color: #fafafa;
+  resize: vertical;
+  resize: none;
+  transition: 0.5s all;
+}
+.textarea_sql {
+  width: 90%;
+  padding: 8px;
+  font-size: 14px;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  background-color: #fafafa;
+  resize: vertical;
+  resize: none;
+  transition: 0.5s all;
+}
+
+.select_sql:focus,
+.textarea_sql:focus {
+  outline: none;
+  border:2px solid #24436F;
+  background: #e9e7e7;
+  outline: none;
+}
+
+/* Botón ejecutar */
+.btn_consultas {
+  width: 200px;
+  margin: 0 auto;
+  padding: 12px;
+  background-color: #24436F;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition:  0.5s ease;
+  box-shadow: 2px 3px 2px #00b3aa;
+}
+
+.btn_consultas:hover {
+  background-color: #183456;
+  color: #00b3aa;
+  box-shadow: 0px 0px 0px #00b3aa;
+}
+
+/* Tabla resultados */
+.tabla_sql {
+    max-width: 100%;       /* Cambia este valor al ancho máximo que quieras */
+    max-height: 500px;       /* Altura máxima antes de que aparezca scroll vertical */
+    overflow: auto;          /* Scroll vertical y horizontal si el contenido excede el tamaño */
+    border: 1px solid #ccc;  /* Opcional: borde para que se vea el contenedor */
+    padding: 10px;           /* Espaciado interno opcional */
+    margin: 20px auto;       /* Centrado horizontal y separación vertical */
+}
+
+.tabla_sql table {
+    white-space: nowrap;        /* No hacer salto de línea */
+    overflow: hidden;           /* Ocultar el exceso */
+    text-overflow: ellipsis;    /* Mostrar "..." */
+    max-width: 300px;           /* Ajustá el ancho máximo */
+    overflow: auto; /* Activa scroll si hay desborde */
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  font-size: 14px;
+  border: 1px solid #ddd;
+}
+
+.tabla_sql thead th {
+  position: sticky;
+  top: 0;
+  background-color: #24436F;
+  color: #fff;
+  padding: 10px;
+  border: 1px solid #ccc;
+  text-align: left;
+}
+
+.tabla_sql tbody td {
+  max-height: 400px; /* Ajusta a tu necesidad */
+    overflow: auto; /* Activa scroll si hay desborde */
+  padding: 10px;
+  border: 1px solid #c2ced3;
+  white-space: nowrap;
+}
+
+
+
+/* Filas impares (blancas) */
+.tabla_sql tbody tr:nth-child(odd) {
+    background-color: #c2ced3;
+    font-weight: bolder;
+}
+
+/* Filas pares (azul muy suave) */
+.tabla_sql tbody tr:nth-child(even) {
+    background-color: #f6f6f7;
+    font-weight: bolder;
+}
+
+
+/* Mensaje de error o sin resultados */
+.mensaje_sql {
+  text-align: center;
+  font-size: 16px;
+  color: #5fd94f;
+  margin-top: 20px;
+  text-shadow:
+    1px 1px 2px rgba(0, 0, 0, 0.4),     /* Sombra suave para efecto hundido */
+   -1px -1px 0 rgba(255, 255, 255, 0.6); /* Luz desde arriba para simular volumen */
+}
+/*-------------------------------------------------*/
+.input_importar{
+   font-size: 15px;
+   color: #ffff;
+  text-shadow:
+    1px 1px 2px rgba(0, 0, 0, 0.4),     /* Sombra suave para efecto hundido */
+   -1px -1px 0 rgba(255, 255, 255, 0.6); /* Luz desde arriba para simular volumen */
+}
+
+
+/*estadisticas graficos*/
+
+.contenedor_principal {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* o el alto que necesites */
+}
+
+
+
+/*---------------------*/
+.cuadro_estadistico {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    padding: 1.5rem;
+    background-color: rgba(228, 227, 227, 0.3);
+    backdrop-filter: blur(20px);
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    font-family: Arial, sans-serif;
+    text-shadow:
+    1px 1px 2px rgba(0, 0, 0, 0.4),     /* Sombra suave para efecto hundido */
+   -1px -1px 0 rgba(255, 255, 255, 0.6); /* Luz desde arriba para simular volumen */
+}
+
+.cuadro_estadistico > div {
+    background-color: white;
+    padding: 1rem;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    transition: transform 0.2s ease-in-out;
+}
+
+.cuadro_estadistico > div:hover {
+    transform: translateY(-4px);
+}
+
+.titulo_cuadro_estadistico {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: #fff;
+    text-transform: uppercase;
+    background-color: #24436F;
+    text-shadow:
+    1px 1px 2px rgba(0, 0, 0, 0.4),     /* Sombra suave para efecto hundido */
+   -1px -1px 0 rgba(255, 255, 255, 0.6); /* Luz desde arriba para simular volumen */
+    border-radius: 10px;
+    padding: 5px;
+  }
+
+.numero_acumulado_anio_anterior{
+    color: rgb(230, 52, 52); /* color del número en sí */
+    font-weight: bold;
+    font-size: 2rem;
+    
+}
+
+.numero_acumulado_anio_actual,.numero_mes_actual,.numero_mes_anterior{
+  color: #00b3aa;
+  font-weight: bold;
+  font-size: 2rem;
+}
+
+.numero_acumulado_anio_anterior,
+.numero_acumulado_anio_actual,
+.numero_mes_anterior,
+.numero_mes_actual {
+    display: block;
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 0.3rem;
+    
+   
+}
+
+.total_acumulado_anio_anterior {
+    display: block;
+    font-size: 2rem;
+    color: #525050;
+    text-align: right;  /* Esto lo mueve al lado derecho del contenedor */
+    font-weight: bold;
+    
+  }
+
+/*texto explicativo del cuadro de estadistica*/
+.explicacion{
+padding: 10px;
+  margin: 0;
+  color: #ffff;
+  text-shadow:
+    1px 1px 2px rgba(0, 0, 0, 0.4),     /* Sombra suave para efecto hundido */
+   -1px -1px 0 rgba(255, 255, 255, 0.6); /* Luz desde arriba para simular volumen */
+   font-size: 14px;
+   width: 70%;
+   background-color: rgba(228, 227, 227, 0.3);
+  backdrop-filter: blur(6px);
+box-shadow: 0 15px 10px rgba(0,0,0,0.3);
+margin: 0 auto;
+margin-bottom: 20px;
+text-align: center;
+border-radius: 10px;
+    /* Animación */
+    animation: parpadeo 1.5s infinite alternate;
+   
+}
+
+
+
+/*----------------------------------------------------------*/
+
+
+
+.etiqueta_filtro{
+  display: inline-block;
+  background-color: #00b3aa;
+}
+
+/*--Tabla de estadisticas--*/
+.tabla_estadistica_mensual,.filtros_tabla {
+    margin-top: 20px;
+    width: 50%;
+    border-collapse: collapse;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+
+.tabla_estadistica_mensual th,
+.tabla_estadistica_mensual td {
+    padding: 6px 12px;
+    text-align: center;
+}
+
+.tabla_estadistica_mensual th {
+    background-color: #24436F; /* color institucional */
+    color: white;
+}
+
+
+/*-------------------------*/
+
+/*desplegables de los input*/
+
+/* Desplegable */
+.caja_input {
+    position: relative; /* hace que el desplegable se posicione respecto a este contenedor */
+    width: 100%; /* opcional, según tu diseño */
+}
+
+.sugerencias {
+    position: absolute;
+    top: 100%;      /* justo debajo del input */
+    left: 0;
+    width: 100%;
+    background-color: rgba(228, 227, 227, 0.3);
+    backdrop-filter: blur(10px);
+    color: #24436F;
+    border-radius: 5px;
+    box-shadow: 0px 4px 6px rgba(0,0,0,0.2);
+    z-index: 1000;  /* aseguramos que esté por encima del formulario */
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.sugerencia-item {
+    padding: 5px;
+    cursor: pointer;
+    user-select: none;
+}
+
+/* Hover y selección con teclado */
+.sugerencia-item:hover,
+.sugerencia-activa {
+    background-color: #00b3aa;
+    color: #fff;
+    text-shadow:3px 2px 3px #373a3a;
+    font-weight: bold;
+}
+
+/*-------------------------*/
+.contenedor_horizontal{
+  background-color: #00b3aa;
+}
+
+.tabla_estadisticas{
+margin: 0 auto;
+margin-top: 30px;
+}
+.tabla_estadisticas thead th,
+.tabla_estadisticas tbody td
+  {
+    border: 1px solid #ddd;
+    text-align: center;
+     width: 30%;
+    margin: 0 auto; /* <-- centrado real de la tabla */
+    border-collapse: collapse;
+    color: #fff;
+    background-color: #24436F;
+    text-shadow:
+      1px 1px 2px rgba(0, 0, 0, 0.4),     /* Sombra suave para efecto hundido */
+      -1px -1px 0 rgba(255, 255, 255, 0.6); /* Luz desde arriba para simular volumen */
+}
+
+.tabla_estadisticas tbody tr:nth-child(odd) {
+    background-color: #c2ced3;
+    font-weight: bolder;
+}
+
+/* Filas pares (azul muy suave) */
+.tabla_estadisticas tbody tr:nth-child(even) {
+    background-color: #f6f6f7;
+    font-weight: bolder;
+}
+
+
+.contenedor_cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.card_mes {
+    flex: 1 1 220px;
+    padding: 15px;
+    border-radius: 10px;
+    background: #f9f9f9;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+
+.card_mes:hover {
+    transform: translateY(-5px);
+}
+
+.card_mes h3 {
+    margin-bottom: 10px;
+    color: #333;
+}
